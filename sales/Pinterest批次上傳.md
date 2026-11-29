@@ -48,3 +48,14 @@ Pinterest 同時最多只能有 100 張預排 Pin。目前已排 100 張（原�
 | 11/24 下午（上架 10 款之後） | `pinterest-now2-2026-11-24.csv` | 19 | 各模板商品頁 |
 | 11/25 下午（上架 10 款之後） | `pinterest-now2-2026-11-25.csv` | 19 | 各模板商品頁 |
 `pinterest-remaining-1.csv`、`-2.csv` 不用再傳。
+
+---
+
+## 12/3 起新排程：`pinterest-2026-12-03.csv`（40 張，12/3～12/6 每天 10 張，台灣 09:00～23:00）
+- 內容：dental＋新四款（tcm、canton、hair、tutor）各 4 張（a、b、c、e；d 留到下一批，因為同一天同一連結不重複）、Motion 5 款各 2 張（新樣式 h 英文、i 繁中，全放 Animated Website Templates）、10 款舊模板的新樣式 h 各 1 張。
+- 看板：Small Business Website Templates 10、Small Business Website Ideas 10、Animated Website Templates 10、Multilingual Website Templates 5、ホームページ テンプレート 5。
+- **上傳前到「已排程」看數量，要 ≤ 60**（100 − 40）才放得下；不夠就先別傳，跟 Claude 說可用名額，重切一份。
+- 這份已含 `pinterest-dental-2026-12.csv`、`pinterest-new4-2026-12.csv` 的 a／b／c／e 圖；**那兩份不要再傳**，不然會重複。
+- 圖片要等這份合併到 main、GitHub Pages 部署完成後才抓得到。
+- **上傳前也看「已排程」裡 12/3～12/6 還有沒有 `pinterest-bulk-fix.csv` 的 Pin**（那份排到 12/7）；有的話會和這份同日重複連到同款，先跟 Claude 說，再調整。
+- 重產這份 CSV：`python3 scripts/pins/schedule-csv.py`；重產 h／i 圖：`VARIANTS=h,i node scripts/pins/make.js <slug>`（截圖時間固定成週二白天，避免「今日營業」顯示 Closed；motion/restaurant 例外見 make.js 註解）。

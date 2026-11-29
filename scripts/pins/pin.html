@@ -81,17 +81,17 @@ if(v==='a'){ // English feature pin
   phone('cn-mob.jpg',{left:'668px',top:'640px',width:'262px'},'简体中文');
   $('cta').textContent=d.svc_cta;
 } else if(v==='h'){ // one big phone + feature checklist
-  $('h').textContent=d.cat+'\nwebsite, ready to launch'; $('sub').textContent='Buy once · no monthly fees · '+langs;
-  phone('en-mob.jpg',{left:'90px',top:'560px',width:'360px'});
+  $('h').textContent=(d.h_cat||d.cat)+'\nwebsite, ready to launch'; $('sub').textContent='Buy once · no monthly fees · '+langs;
+  phone('en-mob.jpg',{left:'90px',top:'560px',width:'360px',paddingTop:'46px'}); // 截圖往下移，瀏海不遮店名
   const ul=document.createElement('div'); Object.assign(ul.style,{position:'absolute',left:'510px',top:'640px',width:'410px',display:'grid',gap:'26px'});
   ul.innerHTML=d.pills.concat(['Free hosting guide']).map(x=>`<div style="display:flex;gap:16px;align-items:flex-start;font-weight:600;font-size:34px;line-height:1.25"><span style="flex:none;width:42px;height:42px;border-radius:50%;background:var(--acc);color:var(--bg);display:grid;place-items:center;font-size:26px">✓</span>${x}</div>`).join('');
   stage.appendChild(ul);
   $('cta').textContent='Get the template →';
 } else if(v==='i'){ // Traditional Chinese pin
   document.body.classList.add('ja');
-  $('h').innerHTML=d.zh.replace(/・/g,'・<wbr>')+'<br>網站模板'; $('sub').textContent='一次買斷・沒有月費・手機版完整';
+  $('h').innerHTML=d.zh.replace(/・/g,'・<wbr>')+'<br>網站模板'; $('sub').textContent='一次買斷・沒有月費・手機也好用';
   $('p').innerHTML=['中英日多語切換','LINE・電話按鈕','中文教學'].map(x=>`<span>${x}</span>`).join('');
-  laptop('zh-desk.jpg',{left:'150px',top:'790px',width:'790px'}); phone('zh-mob.jpg',{left:'70px',top:'860px',width:'250px'});
+  laptop('zh-desk.jpg',{left:'150px',top:'600px',width:'790px'}); phone('zh-mob.jpg',{left:'70px',top:'670px',width:'250px'});
   $('cta').textContent='看模板 →';
 } else { // Japanese pin
   document.body.classList.add('ja');
@@ -100,5 +100,5 @@ if(v==='a'){ // English feature pin
   laptop('ja-desk.jpg',{left:'150px',top:'790px',width:'790px'}); phone('ja-mob.jpg',{left:'70px',top:'860px',width:'250px'});
   $('cta').textContent='テンプレートを見る →';
 }
-const h=$('h'); document.fonts.ready.then(()=>{let f=parseFloat(getComputedStyle(h).fontSize);while((h.scrollWidth>840||$('top').getBoundingClientRect().bottom>(v==='b'||v==='d'||v==='s'?440:(v==='e'?560:720)))&&f>40){f-=2;h.style.fontSize=f+'px';}if(v==='d'){const w=()=>document.body.dataset.imgs?document.body.dataset.ready='1':setTimeout(w,50);w();}else document.body.dataset.ready='1';});
+const h=$('h'); document.fonts.ready.then(()=>{let f=parseFloat(getComputedStyle(h).fontSize);while((h.scrollWidth>840||$('top').getBoundingClientRect().bottom>(v==='b'||v==='d'||v==='s'?440:(v==='e'?560:(v==='h'?530:720))))&&f>40){f-=2;h.style.fontSize=f+'px';}if(v==='d'){const w=()=>document.body.dataset.imgs?document.body.dataset.ready='1':setTimeout(w,50);w();}else document.body.dataset.ready='1';});
 </script></body></html>
