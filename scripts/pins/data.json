@@ -610,7 +610,8 @@
   "ja": "SaaS（アニメーション版）",
   "es": false,
   "cat": "SaaS Launch Page Motion Edition",
-  "zh": "SaaS 動態版"
+  "zh": "SaaS 動態版",
+  "h_cat": "Animated SaaS"
  },
  {
   "slug": "motion/portfolio",
@@ -628,7 +629,8 @@
   "ja": "ポートフォリオ（アニメーション版）",
   "es": false,
   "cat": "Creative Portfolio Motion Edition",
-  "zh": "作品集動態版"
+  "zh": "作品集動態版",
+  "h_cat": "Animated Portfolio"
  },
  {
   "slug": "motion/restaurant",
@@ -646,7 +648,8 @@
   "ja": "レストラン（アニメーション版）",
   "es": false,
   "cat": "Fine Dining Motion Edition",
-  "zh": "餐廳動態版"
+  "zh": "餐廳動態版",
+  "h_cat": "Animated Fine Dining"
  },
  {
   "slug": "motion/wedding",
@@ -665,7 +668,8 @@
   "ja": "結婚式（アニメーション版）",
   "es": false,
   "cat": "Wedding Website Motion Edition",
-  "zh": "婚禮動態版"
+  "zh": "婚禮動態版",
+  "h_cat": "Animated Wedding"
  },
  {
   "slug": "motion/realestate",
@@ -683,6 +687,7 @@
   "ja": "高級住宅（アニメーション版）",
   "es": false,
   "cat": "Luxury Residences Motion Edition",
-  "zh": "豪宅動態版"
+  "zh": "豪宅動態版",
+  "h_cat": "Animated Luxury Residences"
  }
 ]

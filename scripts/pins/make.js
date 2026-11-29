@@ -8,6 +8,9 @@ const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'data.json'), 'utf8
 const only = process.argv.slice(2);
 const VARS = (process.env.VARIANTS || 'a,b,c').split(',');
 const out = path.join(root, 'sales/pins'); fs.mkdirSync(out, { recursive: true });
+// 截圖時的時區與時間：英文版店家多用美西時間判斷營業中，固定成週二 11:45（美西）＝各款「今日營業」都在營業時段。
+// 例外：motion/restaurant 晚上才營業，h 圖用 PIN_TIME=2026-12-02T19:00:00-08:00、i 圖用 PIN_TIME=2026-12-01T19:00:00+08:00 分開產。
+const TZ = process.env.PIN_TZ || 'America/Los_Angeles', FIXED = new Date(process.env.PIN_TIME || '2026-12-01T11:45:00-08:00');
 const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'pins-'));
 
 const shots = [
@@ -25,14 +28,17 @@ const shots = [
     const name = d.slug.replace(/\//g, '-');
     const dir = path.join(tmp, name); fs.mkdirSync(dir);
     for (const [file, base, vp, mob] of shots) {
-      const c = await b.newContext({ viewport: vp, deviceScaleFactor: 2, isMobile: mob, hasTouch: mob });
+      const c = await b.newContext({ viewport: vp, deviceScaleFactor: 2, isMobile: mob, hasTouch: mob, timezoneId: TZ });
+      // 「今日營業」看板依今天日期顯示：固定成平日白天，避免週日截到整排 Closed
+      await c.clock.setFixedTime(FIXED);
       const p = await c.newPage();
       await p.goto('file://' + path.join(root, base, d.slug, 'index.html'), { waitUntil: 'networkidle' });
       await p.waitForTimeout(d.wait || 1800);
       await p.screenshot({ path: path.join(dir, file), type: 'jpeg', quality: 88 });
       if (file === 'en-mob.jpg' && VARS.includes('d')) {
         // 整頁截圖：用「減少動態效果」讓捲動淡入的內容直接顯示
-        const c2 = await b.newContext({ viewport: vp, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
+        const c2 = await b.newContext({ viewport: vp, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: 'reduce', timezoneId: TZ });
+        await c2.clock.setFixedTime(FIXED);
         const p2 = await c2.newPage(); await p2.goto('file://' + path.join(root, base, d.slug, 'index.html'), { waitUntil: 'networkidle' });
         for (let y = 0; y < 20000; y += 600) { await p2.evaluate(y => window.scrollTo(0, y), y); await p2.waitForTimeout(60); }
         await p2.evaluate(() => window.scrollTo(0, 0)); await p2.waitForTimeout(600);

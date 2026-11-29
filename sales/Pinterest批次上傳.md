@@ -57,3 +57,5 @@ Pinterest 同時最多只能有 100 張預排 Pin。目前已排 100 張（原�
 - **上傳前到「已排程」看數量，要 ≤ 60**（100 − 40）才放得下；不夠就先別傳，跟 Claude 說可用名額，重切一份。
 - 這份已含 `pinterest-dental-2026-12.csv`、`pinterest-new4-2026-12.csv` 的 a／b／c／e 圖；**那兩份不要再傳**，不然會重複。
 - 圖片要等這份合併到 main、GitHub Pages 部署完成後才抓得到。
+- **上傳前也看「已排程」裡 12/3～12/6 還有沒有 `pinterest-bulk-fix.csv` 的 Pin**（那份排到 12/7）；有的話會和這份同日重複連到同款，先跟 Claude 說，再調整。
+- 重產這份 CSV：`python3 scripts/pins/schedule-csv.py`；重產 h／i 圖：`VARIANTS=h,i node scripts/pins/make.js <slug>`（截圖時間固定成週二白天，避免「今日營業」顯示 Closed；motion/restaurant 例外見 make.js 註解）。
