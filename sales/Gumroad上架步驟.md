@@ -7,6 +7,9 @@
 
 ---
 
+## 上架必做（11/30 使用者指示）
+- **每個新商品都要設類別（Category）和標籤（Tags）**，不然 Gumroad Discover 搜不到。類別選最接近網站模板的（例如 Design › UI & Web），標籤用 `website template`、`html template`、`small business website`、`multilingual website`＋行業詞。細節見 `擴充功能上架.md` 第 9 條。
+
 ## 0. 上架前準備（只做一次）
 
 ### 0-1. 開啟線上 Demo
