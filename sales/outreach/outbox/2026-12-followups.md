@@ -85,7 +85,7 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 
 | 編號 | 店名 | 收件人 | 網址 |
 |---|---|---|---|
-| L0003 | Alley 41 / 蜀巷 | allalley41official@gmail.com | https://polyglotpages.github.io/demo/alley-41-flushing/ |
+<!-- L0003 Alley 41：11/30 退信（信箱不存在），不追問 -->
 | L0066 | ZS Dental Care / 致尚牙科 | zsdentalcare@gmail.com | https://polyglotpages.github.io/demo/zs-dental-care-flushing/ |
 | L0067 | Lemon Tree Dental / 柠檬树牙科 | LemonTreeDental@gmail.com | https://polyglotpages.github.io/demo/lemon-tree-dental-flushing/ |
 | L0068 | Accelerate Academy | info@accelerateacademyny.com | https://polyglotpages.github.io/demo/accelerate-academy-flushing/ |
@@ -101,7 +101,7 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 |---|---|---|---|---|
 | L0004 | Jing Xu DDS Family Dentistry / 许静牙医 | xujingdds@gmail.com | https://polyglotpages.github.io/demo/jing-xu-dds-family-dentistry-san-gabriel/ | A |
 | L0007 | DIAO CHAN Hair & Beauty Salon / 貂蝉时尚 | diaochanstudio@icloud.com | https://polyglotpages.github.io/demo/diao-chan-hair-beauty-salon-rowland-heights/ | A |
-| L0064 | Chang Le Acupuncture & Herbs / 常乐中医针灸诊所 | andychang815@gmail.com | https://polyglotpages.github.io/demo/chang-le-acupuncture-herbs-san-gabriel/ | A |
+<!-- L0064 Chang Le：11/30 回 no thanks（optout），不追問 -->
 | L0065 | Quality Dental Group | qualitydentalgroup@hotmail.com | https://polyglotpages.github.io/demo/quality-dental-group-san-gabriel/ | B |
 | L0069 | Hongyun Art | inbox@hongyunart.com | https://polyglotpages.github.io/demo/hongyun-art-cupertino/ | A |
 | L0072 | Can Art Studio / 灿画室 | canartstudious@gmail.com | https://polyglotpages.github.io/demo/can-art-studio-fremont/ | A |
