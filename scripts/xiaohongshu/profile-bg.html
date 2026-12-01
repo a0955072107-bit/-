@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;height:1080px;overflow:hidden}
+body{background:#FFF8F1;color:#1F2A44;font-family:"Noto Sans SC",sans-serif;position:relative}
+.l{position:absolute;left:96px;top:330px;width:640px}
+.tag{display:inline-block;background:#E8743B;color:#fff;font-weight:700;font-size:34px;padding:10px 24px;border-radius:12px}
+h1{font-weight:900;font-size:72px;line-height:1.25;margin-top:36px;white-space:nowrap}
+h1 em{font-style:normal;color:#E8743B}
+.sub{font-weight:700;font-size:40px;color:#E8743B;margin-top:30px}
+.r{position:absolute;right:60px;top:200px;display:flex;gap:26px;align-items:flex-start}
+.ph{width:200px;border:7px solid #1F2A44;border-radius:28px;overflow:hidden;background:#fff}
+.ph:nth-child(2){margin-top:-40px}
+.ph img{width:100%;height:440px;object-fit:cover;object-position:top;display:block}
+.note{position:absolute;right:60px;top:700px;width:652px;text-align:center;font-size:24px;color:#6b7280;font-weight:500}
+</style></head><body>
+<div class="l"><div class="tag">建站干货分享</div><h1>不懂技术<br>也能有<em>自己的网站</em></h1><div class="sub">小店 · 工作室 · 个人品牌</div></div>
+<div class="r" id="r"></div><div class="note">图中店家皆为虚构示范</div>
+<script>
+const imgs = JSON.parse(decodeURIComponent(new URLSearchParams(location.search).get('i')));
+document.getElementById('r').innerHTML = imgs.map(s => `<div class="ph"><img src="${s}"></div>`).join('');
+Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 0 : new Promise(r => i.onload = i.onerror = r))]).then(() => document.body.dataset.ready = 1);
+</script></body></html>
