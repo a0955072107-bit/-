@@ -4,10 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<!-- 示范用底稿（Polyglot Pages 主动开发用），不是贩售的模板。
-     scripts/demo/make-demo.py 会用 sales/outreach/leads.csv 的数据填入每个双大括号的字段。
-     标记 IF:dental 的区块给牙医用，标记 IF:tcm 的区块给中医针灸用。
-     医疗广告：不放病患评价，不写「最好」「无痛」「保证」，不放价格或优惠。 -->
+<!-- Polyglot Pages 帮顾氏经络推拿做的免费预览。内容是手动修改的（scripts/demo/fixes/gu-acupressure.py），不要用 make-demo 重新产生。 -->
 <title>顾氏经络推拿｜休士顿推拿与穴位按摩</title>
 <meta name="description" content="顾氏经络推拿是位于休士顿（TX）的推拿与穴位按摩店。推拿、穴位按摩与拔罐，三十五年以上的手法经验。营业时间、地址与交通信息。">
 <meta property="og:title" content="顾氏经络推拿｜休士顿推拿与穴位按摩">
@@ -40,7 +37,7 @@
    主题设置：改这里就能换整站配色与字体
    ============================================================ */
 :root {
-  --brand: #0f766e;          /* 品牌主色（按钮、重点文本），换科别可改成医疗蓝 #1d4ed8 */
+  --brand: #0f766e;          /* 品牌主色（按钮、重点文本） */
   --brand-ink: #f7fdfc;      /* 在品牌色上的文本颜色 */
   --brand-deep: #134e4a;     /* 品牌深色（hover、深色区块背景） */
   --brand-soft: #e3f3f1;     /* 品牌浅色（图标底、标签底） */
@@ -113,8 +110,7 @@ a:not(.btn):active { opacity: .7; }
 }
 
 /* ---------- 艺术占位图 ---------- */
-/* 换成照片：.img-hero { background: url(images/clinic.jpg) center/cover; } */
-/* 换成照片：.img-doc1 { background: url(images/doctor-1.jpg) center/cover; }（.img-doc2、.img-doc3 同理） */
+/* 换成照片：.img-hero { background: url(images/studio.jpg) center/cover; } */
 .img { position: relative; overflow: hidden; background-color: var(--brand-soft); }
 .img-hero {
   border-radius: 32px; aspect-ratio: 4 / 4.4;
@@ -124,7 +120,6 @@ a:not(.btn):active { opacity: .7; }
     radial-gradient(circle at 85% 90%, color-mix(in srgb, var(--sky) 90%, transparent) 0 30%, transparent 30.5%),
     linear-gradient(155deg, var(--sky), var(--aqua) 55%, color-mix(in srgb, var(--brand) 55%, var(--aqua)));
 }
-/* 置中的牙齿曲线与十字图样 */
 .img-hero::before { content: ""; position: absolute; inset: 22% 24% 26%; border-radius: 46% 46% 40% 40% / 38% 38% 62% 62%; border: 3px solid color-mix(in srgb, var(--surface) 75%, transparent); background: color-mix(in srgb, var(--surface) 22%, transparent); }
 .img-hero::after { content: ""; position: absolute; left: 50%; top: 42%; width: 64px; height: 64px; translate: -50% -50%;
   background: linear-gradient(var(--surface), var(--surface)) center/20px 64px no-repeat, linear-gradient(var(--surface), var(--surface)) center/64px 20px no-repeat; opacity: .9; border-radius: 6px; }
@@ -165,7 +160,7 @@ a:not(.btn):active { opacity: .7; }
 /* ---------- 卡片通用 ---------- */
 .card { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--line); }
 
-/* ---------- 诊疗项目 ---------- */
+/* ---------- 服务项目 ---------- */
 .svc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .svc { padding: 1.75rem; transition: transform .3s, box-shadow .3s; }
 .svc:hover { transform: translateY(-4px); }
@@ -176,7 +171,7 @@ a:not(.btn):active { opacity: .7; }
 @media (max-width: 960px) { .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } }
 
-/* ---------- 医师团队 ---------- */
+/* ---------- 团队（未使用） ---------- */
 .team { background: var(--surface); }
 .doc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 .doc { overflow: hidden; background: var(--bg); box-shadow: none; }
@@ -190,7 +185,7 @@ a:not(.btn):active { opacity: .7; }
 @media (max-width: 960px) { .doc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .doc-grid { grid-template-columns: minmax(0, 1fr); } }
 
-/* ---------- 门诊时间表 ---------- */
+/* ---------- 营业时间表 ---------- */
 .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: var(--radius); }
 .schedule { width: 100%; min-width: 720px; border-collapse: separate; border-spacing: 0; text-align: center; font-size: .95rem; }
 .schedule th, .schedule td { padding: 1rem .6rem; border-bottom: 1px solid var(--line); }
@@ -206,7 +201,7 @@ a:not(.btn):active { opacity: .7; }
 .scroll-hint { display: none; font-size: .82rem; color: var(--muted); margin-bottom: .5rem; }
 @media (max-width: 760px) { .scroll-hint { display: block; } }
 
-/* ---------- 就诊须知 + 常见问题 ---------- */
+/* ---------- 第一次来 + 常见问题 ---------- */
 .guide { background: var(--surface); }
 .guide-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
 .checklist { padding: 1.75rem; background: var(--bg); box-shadow: none; }
@@ -352,7 +347,7 @@ body { padding-top: var(--demo-h); }
 .demo-note { display: block; width: fit-content; max-width: 42rem; padding: .45rem .8rem; border: 1px dashed color-mix(in srgb, var(--muted) 55%, transparent); border-radius: 10px; color: var(--muted); font-size: .88rem; line-height: 1.6; }
 .center .demo-note, .sec-head.center .demo-note { margin-inline: auto; }
 .site-footer .demo-note, .reserve .demo-note, .trial .demo-note { color: inherit; border-color: currentColor; }
-.img-hero::after { display: none; } /* L0151: massage studio, no medical cross */
+.img-hero::before, .img-hero::after { display: none; }
 </style>
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -545,7 +540,7 @@ body { padding-top: var(--demo-h); }
       <div class="card access-info reveal">
         <div><h3>地址</h3><p><strong>9211 Bellaire Blvd #138, Houston, TX 77036</strong></p></div>
         <div><h3>电话</h3><p><a href="tel:+13467729330">(346) 772-9330</a></p></div>
-        <div><h3>评价</h3><p>到 <a href="https://www.google.com/maps/search/Gu&#x27;s+Acupressure+Massage+Houston" target="_blank" rel="noopener">Google 地图</a>和 <a href="https://www.yelp.com/search?find_desc=Gu%27s+Acupressure+Massage&amp;find_loc=Houston%2C+TX" target="_blank" rel="noopener">Yelp</a> 看看病人的评价。</p></div>
+        <div><h3>评价</h3><p>到 <a href="https://www.google.com/maps/search/Gu&#x27;s+Acupressure+Massage+Houston" target="_blank" rel="noopener">Google 地图</a>和 <a href="https://www.yelp.com/search?find_desc=Gu%27s+Acupressure+Massage&amp;find_loc=Houston%2C+TX" target="_blank" rel="noopener">Yelp</a> 看看客人的评价。</p></div>
         <div><h3>微信 WeChat</h3><p class="demo-note">示例：这里可以放贵店的微信号或 QR Code。</p></div>
       </div>
       <div class="card access-cta reveal">

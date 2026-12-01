@@ -4,10 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<!-- Demo base page (Polyglot Pages outreach). Not a sellable template.
-     scripts/demo/make-demo.py fills every placeholder in double curly braces from a row in sales/outreach/leads.csv.
-     Blocks marked IF:dental are kept for dental leads, blocks marked IF:tcm for Chinese medicine (TCM) leads.
-     Healthcare advertising: no testimonials, no "best", "painless" or "guaranteed", no prices or offers. -->
+<!-- Free preview made by Polyglot Pages for Gu's Acupressure Massage. Edited by hand (scripts/demo/fixes/gu-acupressure.py); do not regenerate with make-demo. -->
 <title>Gu&#x27;s Acupressure Massage | Tui Na and Acupressure Massage in Houston, TX</title>
 <meta name="description" content="Gu&#x27;s Acupressure Massage is a Tui Na and acupressure massage studio in Houston, TX. Tui Na, acupressure massage and cupping, with more than 35 years of hands-on experience. Hours, address and directions.">
 <meta property="og:title" content="Gu&#x27;s Acupressure Massage | Tui Na and Acupressure Massage in Houston, TX">
@@ -39,7 +36,7 @@
    THEME SETTINGS — change these to restyle the whole site
    ============================================================ */
 :root {
-  --brand: #0f766e;          /* Brand color (buttons, key text); for a different specialty try medical blue #1d4ed8 */
+  --brand: #0f766e;          /* Brand color (buttons, key text); */
   --brand-ink: #f7fdfc;      /* Text color on top of the brand color */
   --brand-deep: #134e4a;     /* Deep brand shade (hover states, dark panels) */
   --brand-soft: #e3f3f1;     /* Light brand tint (icon backgrounds, chips) */
@@ -112,8 +109,7 @@ a:not(.btn):active { opacity: .7; }
 }
 
 /* ---------- Placeholder art ---------- */
-/* Replace with a photo: .img-hero { background: url(images/clinic.jpg) center/cover; } */
-/* Replace with a photo: .img-doc1 { background: url(images/doctor-1.jpg) center/cover; } (same for .img-doc2 and .img-doc3) */
+/* Replace with a photo: .img-hero { background: url(images/studio.jpg) center/cover; } */
 .img { position: relative; overflow: hidden; background-color: var(--brand-soft); }
 .img-hero {
   border-radius: 32px; aspect-ratio: 4 / 4.4;
@@ -123,7 +119,6 @@ a:not(.btn):active { opacity: .7; }
     radial-gradient(circle at 85% 90%, color-mix(in srgb, var(--sky) 90%, transparent) 0 30%, transparent 30.5%),
     linear-gradient(155deg, var(--sky), var(--aqua) 55%, color-mix(in srgb, var(--brand) 55%, var(--aqua)));
 }
-/* Centered tooth outline and cross motif */
 .img-hero::before { content: ""; position: absolute; inset: 22% 24% 26%; border-radius: 46% 46% 40% 40% / 38% 38% 62% 62%; border: 3px solid color-mix(in srgb, var(--surface) 75%, transparent); background: color-mix(in srgb, var(--surface) 22%, transparent); }
 .img-hero::after { content: ""; position: absolute; left: 50%; top: 42%; width: 64px; height: 64px; translate: -50% -50%;
   background: linear-gradient(var(--surface), var(--surface)) center/20px 64px no-repeat, linear-gradient(var(--surface), var(--surface)) center/64px 20px no-repeat; opacity: .9; border-radius: 6px; }
@@ -175,7 +170,7 @@ a:not(.btn):active { opacity: .7; }
 @media (max-width: 960px) { .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .svc-grid { grid-template-columns: minmax(0, 1fr); } }
 
-/* ---------- Our dentists ---------- */
+/* ---------- Team (unused) ---------- */
 .team { background: var(--surface); }
 .doc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 .doc { overflow: hidden; background: var(--bg); box-shadow: none; }
@@ -351,7 +346,7 @@ body { padding-top: var(--demo-h); }
 .demo-note { display: block; width: fit-content; max-width: 42rem; padding: .45rem .8rem; border: 1px dashed color-mix(in srgb, var(--muted) 55%, transparent); border-radius: 10px; color: var(--muted); font-size: .88rem; line-height: 1.6; }
 .center .demo-note, .sec-head.center .demo-note { margin-inline: auto; }
 .site-footer .demo-note, .reserve .demo-note, .trial .demo-note { color: inherit; border-color: currentColor; }
-.img-hero::after { display: none; } /* L0151: massage studio, no medical cross */
+.img-hero::before, .img-hero::after { display: none; }
 </style>
 <script>document.documentElement.classList.add('js');</script>
 </head>
