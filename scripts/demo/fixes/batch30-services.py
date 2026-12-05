@@ -1,6 +1,6 @@
 """第 30 批（L0251～L0253，澳洲 3）預覽修正：服務卡只放對方官網列的服務；澳洲頁改保險說法、拿掉 Yelp 和評價卡。
 用法：python3 scripts/demo/fixes/batch30-services.py [slug ...]。重跑 make-demo 後要再跑一次。
-服務出處（12/5 查官網）：909 Health 針灸、中藥、拔罐、刮痧、整脊、助孕、按摩；Healthway 針灸、中藥、按摩、中式按摩／穴位按壓、拔罐；
+服務出處（12/5 查官網）：909 Health 針灸、中藥、拔罐、刮痧、整脊、助孕、按摩；Healthway 針灸、艾灸、拔罐、中藥（FAQ、收費頁；按摩只在 meta keywords，不放）；
 Chinese Medicine Brisbane 中藥、針灸、艾灸、推拿與拔罐、治療性按摩與乾針。
 """
 import pathlib, re, sys
@@ -16,6 +16,7 @@ CLINIC = {
         ('Wellness visits', '日常養生'): ('Fertility support', 'Acupuncture and herbs alongside your fertility care, explained before your session.', '助孕調理', '配合您的助孕療程安排針灸和中藥，治療前先說明。'),
     },
     'healthway-acupuncture-chinese-medicine-clinic-templestowe-lower': {
+        ('Tui na massage', '推拿'): ('Moxibustion', 'Moxibustion alongside acupuncture, explained before your session.', '艾灸', '搭配針灸的艾灸，治療前先說明。'),
         ('Pain and sports care', '痠痛與運動傷害'): None,
         ('Wellness visits', '日常養生'): None,
     },
@@ -24,7 +25,9 @@ CLINIC = {
         ('Wellness visits', '日常養生'): ('Remedial massage and dry needling', 'Remedial massage and dry needling at the same clinic.', '治療性按摩與乾針', '同一間診所提供治療性按摩和乾針。'),
     },
 }
-TEXT = {}
+_NOMASSAGE = {'en': [('Often combined with acupuncture or massage during the same visit.', 'Often combined with acupuncture during the same visit.')], 'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸安排在同一次療程。')]}
+_TUINA = {'en': [('Chinese therapeutic massage for tight muscles and stiff joints.', 'Chinese massage (tui na), explained before your session.')], 'zh-TW': [('舒緩肌肉緊繃和關節僵硬。', '中式推拿，治療前先說明。')]}
+TEXT = {'healthway-acupuncture-chinese-medicine-clinic-templestowe-lower': _NOMASSAGE, 'chinese-medicine-brisbane-new-farm': _TUINA}
 # 澳紐頁（12/5 查核部）：模板的保險說法是照美國寫的、Yelp 在澳紐少人用 → 改中性說法、只留 Google 地圖
 AUNZ = tuple(CLINIC)
 # 紐西蘭：health fund 是澳洲說法 → 改 ACC 或保險（12/5 審查部）
