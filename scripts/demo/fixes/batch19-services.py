@@ -1,5 +1,5 @@
 """第 19 批（L0194～L0199，美國）預覽修正：服務卡只放對方官網列的服務。
-用法：python3 scripts/demo/fixes/batch18-services.py [slug ...]。重跑 make-demo 後要再跑一次。
+用法：python3 scripts/demo/fixes/batch19-services.py [slug ...]。重跑 make-demo 後要再跑一次。
 服務出處（12/5 查官網）：Troy 針灸、中藥；Yi 針灸、中藥、拔罐、刮痧、艾灸、臉部回春；Sharon 針灸、刮痧／推拿／拔罐、痠痛、食療（沒列中藥）；
 Wellife 針灸、中藥、艾灸、拔罐、推拿；Shan Kong 針灸、中藥、美容針灸、拔罐、艾灸；NC 針灸、美容針灸、小兒按摩。
 """
