@@ -197,3 +197,39 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 合計 75 封（54＋補排 21）。
 
 > **12/5 第二次改期的 24 小時合計**（美國 12/15 起上限 40）：12/15 03:10～12/16 04:05 最多 4（本組紐約）＋13（第 12、13 批追問，最多 13 封）＋12（本組加州）＝29；不跟第 10、11 批追問（台灣 12/14 22:30～12/15 03:00）重疊。第一次改期（12/11～12/12）作廢：#118 已把第 12、13 批排到同一段，合計會超過 30。
+## 台灣 12/14（一）22:30 起每 5 分鐘（23:10 寄完）（紐約週一早上；第 10、11 批美東）（9 封）
+> 12/5 排（Claude 寄；12/14 22:20 有喚醒）。寄前逐家查 Gmail，有回信／退信的跳過；reply 在原信件串；信尾加「--」和實體地址。12/14 是 12/8～12/14 那週最後一天，上限 30：台灣 12/14 22:30～12/15 22:30 這 24 小時本組 9＋下面 16＝25 封，加上 12/15 22:30 那組紐約追問的第 1 封也在 30 內。
+
+| 編號 | 店名 | 收件人 | 網址 | 版本 |
+|---|---|---|---|---|
+| L0108 | Citi Tax and Accounting / 新城会计师事务所 | cpa-office@cititaxcpa.com | https://polyglotpages.github.io/demo/citi-tax-and-accounting-flushing/ | A |
+| L0109 | TanTanCheng Accounting, Tax & Advisory | info@tantancheng.com | https://polyglotpages.github.io/demo/tantancheng-accounting-tax-advisory-flushing/ | A |
+| L0111 | APG Insurance | garyliang@apginsus.com | https://polyglotpages.github.io/demo/apg-insurance-flushing/ | A |
+| L0123 | JuneNYC Team (June Chang) | junechangrealestate@gmail.com | https://polyglotpages.github.io/demo/junenyc-team-june-chang-flushing/ | A |
+| L0124 | ZY Accounting / 致远注册会计事务所 | info.zy@yahoo.com | https://polyglotpages.github.io/demo/zy-accounting-flushing/ | A |
+| L0126 | Century Max Insurance Agency / 麒麟保险 | Asze@centurymax.com | https://polyglotpages.github.io/demo/century-max-insurance-agency-flushing/ | A |
+| L0128 | CPRE Elite Realty | info@cpregroup.com | https://polyglotpages.github.io/demo/cpre-elite-realty-flushing/ | A |
+| L0137 | Jet Tax Service | tax@jettaxinc.com | （不放連結：用「不放連結」追問句） | A |
+| L0138 | Sophia Yao Team | sophiayao@chasegr.com | https://polyglotpages.github.io/demo/sophia-yao-team-flushing/ | A |
+
+## 台灣 12/15（二）01:30 起每 5 分鐘（02:45 寄完）（加州／華盛頓州週一早上；第 10、11 批西岸）（16 封）
+> 12/5 排（Claude 寄；12/14 那次喚醒寄完紐約後再排 01:25 喚醒）。規則同上。
+
+| 編號 | 店名 | 收件人 | 網址 | 版本 |
+|---|---|---|---|---|
+| L0112 | Law Office of Tsung Hsi Liu | georgeliuatty@gmail.com | https://polyglotpages.github.io/demo/law-office-of-tsung-hsi-liu-san-gabriel/ | A |
+| L0113 | Bobby Chung, US Immigration Lawyer | contact@e2visalawyer.net | https://polyglotpages.github.io/demo/bobby-chung-us-immigration-lawyer-san-gabriel/ | A |
+| L0115 | Wang Brothers Real Estate (Edward Wang) | edwardwangsocal@gmail.com | https://polyglotpages.github.io/demo/wang-brothers-real-estate-edward-wang-arcadia/ | A |
+| L0116 | JH Group CPA (Jeff Huang) | info@jhgroupcpa.com | https://polyglotpages.github.io/demo/jh-group-cpa-jeff-huang-alhambra/ | A |
+| L0120 | Mei Yang Real Estate | mei@meiyangrealestate.com | https://polyglotpages.github.io/demo/mei-yang-real-estate-bellevue/ | A |
+| L0127 | The Chou Team (Mike Chou) | info@thechouteam.com | https://polyglotpages.github.io/demo/the-chou-team-mike-chou-alhambra/ | A |
+| L0129 | Sinopuncture Health Center | sinopuncture@gmail.com | （不放連結：用「不放連結」追問句） | A |
+| L0130 | Vivian Wang, Realtor | vivian.wang@cbrealty.com | https://polyglotpages.github.io/demo/vivian-wang-realtor-cupertino/ | A |
+| L0133 | Exact Tax Inc. | info@exacttaxinc.com | （不放連結：用「不放連結」追問句） | A |
+| L0135 | Authentic Chinese Acupuncture | info@authenticchineseacu.com | https://polyglotpages.github.io/demo/authentic-chinese-acupuncture-bellevue/ | A |
+| L0139 | Breanna Yali Chen Real Estate | breanna@breannachen.com | （不放連結：用「不放連結」追問句） | A |
+| L0140 | Ivy Liang Group | ivy.warmhome@gmail.com | https://polyglotpages.github.io/demo/ivy-liang-group-cupertino/ | A |
+| L0141 | Hoi Wing Ng, Realtor / 吳愷榮 | hng@intero.com | （不放連結：用「不放連結」追問句） | A |
+| L0131 | Grace Tsang Real Estate | gtsang@interorealestate.com | https://polyglotpages.github.io/demo/grace-tsang-real-estate-cupertino/ | A |
+| L0132 | Yvette Teng, Realtor | yvette@everhomere.com | （不放連結：用「不放連結」追問句） | A |
+| L0134 | Yin's Acupuncture, Massage & Chinese Medicine Center | info@yinclinic.com | https://polyglotpages.github.io/demo/yin-s-acupuncture-massage-chinese-medicine-center-bellevue/ | A |
