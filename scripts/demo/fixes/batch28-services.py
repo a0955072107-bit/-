@@ -1,7 +1,7 @@
 """第 28 批（L0242～L0246，紐西蘭 2、澳洲 3）預覽修正：服務卡只放對方官網列的服務；澳紐頁改保險說法、拿掉 Yelp 和評價卡。
 用法：python3 scripts/demo/fixes/batch28-services.py [slug ...]。重跑 make-demo 後要再跑一次。
-服務出處（12/5 查官網）：Chinza 針灸艾灸、中藥、生活飲食建議；Centre of Balance 針灸、中藥、痠痛、婦女健康；
-Zen 針灸、中藥、拔罐、多種按摩、足底按摩、乾針；Sun TCM 針灸、中藥；Golden Bridge 針灸、中藥、物理治療、舒緩按摩、氣功、水療。
+服務出處（12/5 查官網）：Chinza 針灸艾灸、中藥、生活飲食建議；Centre of Balance 針灸、中藥、婦女健康（痠痛卡照第 16 批拿掉）；
+Zen 針灸、中藥、拔罐、多種按摩、足底按摩、乾針；Sun TCM 針灸、中藥、拔罐；Golden Bridge 針灸、中藥、物理治療、舒緩按摩、氣功、水療。
 """
 import pathlib, re, sys
 import opencc
@@ -19,7 +19,7 @@ CLINIC = {
     'centre-of-balance-hamilton': {
         ('Cupping', '拔罐'): None,
         ('Tui na massage', '推拿'): None,
-        ('Pain and sports care', '痠痛與運動傷害'): ('Pain relief', 'Acupuncture for pain, explained at your first visit.', '痠痛調理', '針對痠痛的針灸，初診時先說明。'),
+        ('Pain and sports care', '痠痛與運動傷害'): None,
         ('Wellness visits', '日常養生'): ("Women's health", "Acupuncture and herbs for women's health, explained before your session.", '婦女健康', '針對婦女健康的針灸和中藥，治療前先說明。'),
     },
     'zen-chinese-medicine-moonah': {
@@ -28,7 +28,6 @@ CLINIC = {
         ('Wellness visits', '日常養生'): ('Reflexology', 'Reflexology and foot-focused remedial massage.', '足底按摩', '足底反射和足部舒緩按摩。'),
     },
     'sun-tcm-queanbeyan': {
-        ('Cupping', '拔罐'): None,
         ('Tui na massage', '推拿'): None,
         ('Pain and sports care', '痠痛與運動傷害'): None,
         ('Wellness visits', '日常養生'): None,
@@ -40,7 +39,9 @@ CLINIC = {
         ('Wellness visits', '日常養生'): ('Qi Gong therapy', 'Qi Gong therapy, explained before your session.', '氣功療法', '氣功療法，治療前先說明。'),
     },
 }
-TEXT = {}
+_NOMASSAGE = {'en': [('Often combined with acupuncture or massage during the same visit.', 'Often combined with acupuncture during the same visit.')], 'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸安排在同一次療程。')]}
+_MASSAGE = {'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸或按摩安排在同一次療程。')]}
+TEXT = {'sun-tcm-queanbeyan': _NOMASSAGE, 'zen-chinese-medicine-moonah': _MASSAGE}
 # 澳紐頁（12/5 查核部）：模板的保險說法是照美國寫的、Yelp 在澳紐少人用 → 改中性說法、只留 Google 地圖
 AUNZ = tuple(CLINIC)
 AUNZ_TEXT = {
