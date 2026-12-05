@@ -32,7 +32,8 @@ CLINIC = {
     },
 }
 _NOMASSAGE = {'en': [('Often combined with acupuncture or massage during the same visit.', 'Often combined with acupuncture during the same visit.')], 'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸安排在同一次療程。')]}
-TEXT = {'long-life-health-acupuncture-and-herbal-medicine-moonee-ponds': _NOMASSAGE, 'ru-xin-chinese-medicine-west-melbourne': _NOMASSAGE}
+_MASSAGE = {'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸或按摩安排在同一次療程。')]}
+TEXT = {'john-acupuncture-clinic-vermont': _MASSAGE, '5-elements-acupuncture-chinese-medicine-clinic-carlton': _MASSAGE, 'long-life-health-acupuncture-and-herbal-medicine-moonee-ponds': _NOMASSAGE, 'ru-xin-chinese-medicine-west-melbourne': _NOMASSAGE}
 # 澳紐頁（12/5 查核部）：模板的保險說法是照美國寫的、Yelp 在澳紐少人用 → 改中性說法、只留 Google 地圖
 AUNZ = tuple(CLINIC)
 # 紐西蘭：health fund 是澳洲說法 → 改 ACC 或保險（12/5 審查部）
