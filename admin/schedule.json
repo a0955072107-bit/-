@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 14:56",
+ "generated": "2026-12-05 15:35",
  "tz": "Asia/Taipei",
  "range": [
   "2026-11-23",
@@ -733,14 +733,14 @@
   "lost": 2
  },
  "leads": {
-  "total": 177,
+  "total": 183,
   "sent": 94,
   "scheduled": 0,
   "replied": 2,
   "won": 0,
   "lost": 2,
   "hold": 28,
-  "todo": 55,
+  "todo": 61,
   "channel": {
    "email": 74,
    "form": 9,
@@ -2243,6 +2243,20 @@
    "emails": 3
   },
   {
+   "id": "2026-12-17-send0645",
+   "date": "2026-12-17",
+   "time": "06:45",
+   "title": "Claude 寄出：【店家】開發信 第 16 批雪梨＋阿德雷德＋布里斯本 4 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-17-batch16.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 4
+  },
+  {
    "id": "2026-12-17-video",
    "date": "2026-12-17",
    "time": "08:31",
@@ -2253,6 +2267,20 @@
    "files": [
     "sales/videos/t-florist.txt"
    ]
+  },
+  {
+   "id": "2026-12-17-send0945",
+   "date": "2026-12-17",
+   "time": "09:45",
+   "title": "Claude 寄出：【店家】開發信 第 16 批珀斯 2 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-17-batch16.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 2
   },
   {
    "id": "2026-12-17-linkedin",
