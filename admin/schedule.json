@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 20:06",
+ "generated": "2026-12-05 20:35",
  "tz": "Asia/Taipei",
  "range": [
   "2026-11-23",
@@ -733,14 +733,14 @@
   "lost": 2
  },
  "leads": {
-  "total": 228,
+  "total": 233,
   "sent": 94,
   "scheduled": 0,
   "replied": 2,
   "won": 0,
   "lost": 2,
   "hold": 28,
-  "todo": 106,
+  "todo": 111,
   "channel": {
    "email": 74,
    "form": 9,
@@ -3516,6 +3516,20 @@
     "sales/outreach/leads.csv"
    ],
    "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
+  },
+  {
+   "id": "2027-01-07-send2245",
+   "date": "2027-01-07",
+   "time": "22:45",
+   "title": "Claude 寄出：【店家】開發信 第 25 批美東 5 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2027-01-07-batch25.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 5
   },
   {
    "id": "2027-01-08-friday",
