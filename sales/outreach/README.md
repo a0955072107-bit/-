@@ -11,8 +11,8 @@
 | 1. 找名單 | 擴充功能 | 照 `擴充功能找名單.md` 在 Google 地圖找店，寫進 `leads.csv`（只查，不送訊息） |
 | 2. 做示範 | Claude | `python3 scripts/demo/make-demo.py <lead_id>`，產生三語示範站，上傳到 Demo 網站的 `demo/<店>/` |
 | 3. 寫信 | Claude | 依 `訊息範本.md` 為每家寫好一封，放進 `outbox/日期.md` |
-| 4. 送出 | 你 | 從 polyglotpages.studio@gmail.com 複製貼上寄出 |
-| 5. 追問 | 你 | 4 天沒回覆追問一次，之後不再聯絡 |
+| 4. 送出 | Claude（12/5 起） | 查核部＋審查部看過沒問題，Claude 從 polyglotpages.studio@gmail.com 直接寄（Gmail 連接器；信尾自己加實體地址，API 不會自動帶簽名）。使用者不用再排 |
+| 5. 追問 | Claude（12/5 起） | 4 天沒回覆追問一次（在原信件串回覆），之後不再聯絡 |
 | 6. 記錄 | 你／Claude | 更新 `leads.csv` 的 status |
 
 ## 每天的量
