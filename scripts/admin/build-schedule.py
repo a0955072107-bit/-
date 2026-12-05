@@ -324,6 +324,7 @@ CLAUDE_SENDS = [
     (dt.date(2027, 1, 26), '01:45', '第 35 批莫列塔 CA', 1, ['2027-01-25-batch35.md']),
     (dt.date(2027, 1, 26), '22:45', '第 36 批埃佩克斯、薩拉索塔、那不勒斯', 3, ['2027-01-26-batch36.md']),
     (dt.date(2027, 1, 26), '23:45', '第 36 批奧斯汀、喬治城', 3, ['2027-01-26-batch36.md']),
+    (dt.date(2027, 1, 27), '22:45', '第 37 批南佛州', 4, ['2027-01-27-batch37.md']),
 ]
 for day, t, label, n, fs in CLAUDE_SENDS:
     add(day, t, f'Claude 寄出：【店家】開發信 {label} {n} 封', 'Claude', '開發', note=CLAUDE_NOTE,
