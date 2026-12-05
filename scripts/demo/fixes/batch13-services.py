@@ -4,13 +4,15 @@
 各家服務的出處（12/5 查）：
 - L0154 Baldwin Louie：官網 Services 列 crowns/veneers、cleanings & exams、root canals、dentures、digital X-rays、whitening、implant restoration、tooth colored fillings
 - L0155 Dream Dental：官網列 implants、Invisalign、gum grafts、crowns & bridges、veneers、root canals、whitening、pediatric dentistry 等
-- L0156 Wang Insurance：官網列 business insurance、employee benefits、private clients（home、car）、各產業保險
-- L0157 Jessica Liu：官網列 auto、property（home、renters…）、business、health（含 ACA）、life → 底稿的保險卡本來就一致，不改
-- L0158 C.H. Wong：官網列 auto、home、commercial、life & health
-- L0159 Lin Law Group：官網擋自動程式，照名單：immigration、personal injury、business、family（寄前請使用者在官網看一下）
-- L0160 Christy Orthodontics：官網擋自動程式，照名單：traditional braces、clear braces、clear aligners、免費初診諮詢（寄前請使用者看一下）
+- L0157 Jessica Liu：官網列 auto、property（home、renters…）、business、health（含 ACA）、life → 底稿 6 張卡裡的「保單健檢」官網沒有，
+  12/5 審查部：拿掉，只留 5 張；人壽卡不寫 term and permanent
+- L0158 C.H. Wong：官網列 auto、home、commercial、life & health（12/5 審查部：拿掉「保單健檢」）
+- L0159 Lin Law Group：immigration、personal injury、business、family（12/5 查核部已核對官網）；
+  另外中文頁尾「過去的案件結果不保證類似的結果」改成「不代表未來會有類似結果」
 - L0161 J. Michael Su：官網 Services 列 fillings、root canals、crowns、bridges、teeth whitening
-- L0162 ACU4U、L0163 AQure：針灸、中藥、拔罐、推拿，跟中醫底稿一致，不改
+- L0162 ACU4U：官網列 acupuncture、herbal medicine、cupping、tui-na → 拿掉底稿的「痠痛與運動傷害」「日常養生」
+- （L0156 Wang、L0160 Christy、L0163 AQure 12/5 查核後不寄，預覽已刪）
+- L0154 Baldwin Louie、L0159 Lin Law 的中文名查不到官網出處，leads.csv 店名改成只有英文，預覽中文頁標題也是英文名
 """
 import pathlib, re, sys
 import opencc
@@ -48,52 +50,26 @@ CLINIC = {
         ('Orthodontics', '矯正'): ('Crowns', 'Crowns to protect and repair damaged teeth.',
                                  '牙冠', '保護和修復受損的牙齒。'),
     },
-    'christy-orthodontics-sugar-land': {
-        ('Checkups and cleanings', '檢查與洗牙'): ('Free first consultation', 'An exam and a talk about your options before you decide on treatment.',
-                                               '免費初診諮詢', '先檢查、說明可以怎麼做，您再決定要不要開始。'),
-        ('Children’s dentistry', '兒童牙科'): ('Traditional braces', 'Metal brackets and wires, with the treatment plan explained first.',
-                                           '傳統矯正器', '金屬矯正器，開始前先說明治療計畫。'),
-        ('Fillings and crowns', '補牙與牙冠'): ('Clear braces', 'Tooth-colored brackets that are less noticeable than metal ones.',
-                                            '透明矯正器', '顏色接近牙齒的矯正器，比金屬的不明顯。'),
-        ('Implants', '植牙'): ('Clear aligners', 'Removable clear trays that move teeth step by step.',
-                             '隱形牙套', '可以拿下來的透明牙套，一步一步移動牙齒。'),
-        ('Orthodontics', '矯正'): None,
-        ('Whitening', '美白'): None,
+    'acu4u-acupuncture-sugar-land': {
+        ('Pain and sports care', '痠痛與運動傷害'): None,
+        ('Wellness visits', '日常養生'): None,
     },
 }
 # other text on the orthodontist page
 TEXT = {
-    'christy-orthodontics-sugar-land': {
-        'en': [
-            ('| Dentist in Sugar Land, TX', '| Orthodontist in Sugar Land, TX'),
-            ('is a dental office in Sugar Land', 'is an orthodontic office in Sugar Land'),
-            ('<summary>How often should I have a cleaning?</summary>\n          <p>Many adults come in every six months. Your dentist will recommend a schedule based on your exam.</p>',
-             '<summary>How long does treatment take?</summary>\n          <p>It depends on your teeth and the option you choose. We explain the expected timeline at your consultation.</p>'),
-            ('<summary>When should my child first see a dentist?</summary>\n          <p>The American Dental Association suggests a first visit by age one, or within six months of the first tooth.</p>',
-             '<summary>When should my child first see an orthodontist?</summary>\n          <p>The American Association of Orthodontists suggests a first orthodontic check by age 7.</p>'),
-        ],
-        'zh-TW': [
-            ('糖城牙醫診所 Dentist', '糖城牙齒矯正診所 Orthodontist'),
-            ('糖城牙醫診所', '糖城牙齒矯正診所'),
-            ('的牙醫診所。', '的牙齒矯正診所。'),
-            ('糖城的牙醫診所，洗牙、檢查或有任何問題，歡迎來電預約。', '糖城的牙齒矯正診所，傳統矯正器、透明矯正器和隱形牙套，歡迎來電預約諮詢。'),
-            ('<summary>多久洗一次牙比較好？</summary>\n          <p>很多成人每六個月洗一次。醫師會依檢查結果建議適合您的頻率。</p>',
-             '<summary>矯正要多久？</summary>\n          <p>要看牙齒狀況和您選的方式，諮詢時會先說明大概需要多久。</p>'),
-            ('<summary>小朋友幾歲開始看牙醫？</summary>\n          <p>美國牙醫協會（ADA）建議在一歲前，或長出第一顆牙後六個月內第一次看牙醫。</p>',
-             '<summary>小朋友幾歲可以做矯正檢查？</summary>\n          <p>美國齒顎矯正學會（AAO）建議 7 歲前做第一次矯正檢查。</p>'),
-        ],
+    'lin-law-group-las-vegas': {
+        'zh-TW': [('過去的案件結果不保證類似的結果', '過去的案件結果不代表未來會有類似結果')],
     },
 }
 
 # ---- consulting (law / insurance) cards: list of (en h3, en p, zh-TW h3, zh-TW p); replaces all cards in order
 CONSULTING = {
-    'wang-insurance-san-francisco': [
-        ('Business insurance', 'Coverage planned around your business and the risks it faces.', '商業保險', '依您的生意和風險規劃保障。'),
-        ('Employee benefits', 'Benefit plans for your team, set up and reviewed with you.', '員工福利', '幫您規劃和檢視團隊的福利方案。'),
-        ('Industry coverage', 'Insurance for restaurants, retail, real estate, nonprofits and technology companies.', '產業保險', '餐飲、零售、房地產、非營利組織和科技公司的保險。'),
+    'jessica-liu-insurance-san-francisco': [
         ('Auto insurance', 'Coverage for your cars and the drivers in your family, with your options explained clearly.', '汽車保險', '保障您的車和家中的駕駛人，把可選的方案說明清楚。'),
-        ('Home insurance', 'Protection for your home and the things inside it.', '房屋保險', '保障您的房子和屋裡的物品。'),
-        ('Policy review', 'We look at your coverage again when your business or your life changes.', '保單健檢', '生意或生活有變化時，再一起檢視保障。'),
+        ('Home and renters insurance', 'Protection for your house or apartment and the things inside it.', '房屋與租屋保險', '保障您的房子或公寓，以及屋裡的物品。'),
+        ('Life insurance', 'Life insurance options to help protect your family.', '人壽保險', '人壽保險方案，替家人多一份保障。'),
+        ('Health insurance', 'Help comparing individual and family health plans, including Marketplace plans.', '健康保險', '協助比較個人與家庭的健康保險方案，包括 Marketplace 方案。'),
+        ('Business insurance', 'General liability, commercial property and workers’ compensation for small businesses.', '商業保險', '小型企業的一般責任險、商業財產險和員工工傷險。'),
     ],
     'ch-wong-insurance-las-vegas': [
         ('Auto insurance', 'Coverage for your cars and the drivers in your family, with your options explained clearly.', '汽車保險', '保障您的車和家中的駕駛人，把可選的方案說明清楚。'),
@@ -101,7 +77,6 @@ CONSULTING = {
         ('Commercial insurance', 'Coverage for small businesses and other commercial ventures.', '商業保險', '小型企業和其他商業經營的保險。'),
         ('Life insurance', 'Life insurance options to help protect your family.', '人壽保險', '人壽保險方案，替家人多一份保障。'),
         ('Health insurance', 'Health insurance options for you and your family.', '健康保險', '個人與家庭的健康保險方案。'),
-        ('Policy review', 'Bring the policies you already have and we can go over what they cover.', '保單健檢', '帶著您現有的保單來，我們可以一起看看保障了哪些項目。'),
     ],
     'lin-law-group-las-vegas': [
         ('Immigration', 'Visa, green card and citizenship questions.', '移民', '簽證、綠卡和入籍相關問題。'),
