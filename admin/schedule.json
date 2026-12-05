@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 12:38",
+ "generated": "2026-12-05 13:29",
  "tz": "Asia/Taipei",
  "range": [
   "2026-11-23",
@@ -2057,6 +2057,32 @@
     "sales/outreach/linkedin.csv"
    ],
    "note": "接受的人傳第一則訊息（不放連結），7 天後只追一次；大公司的業務員用「介紹夥伴」說法。記在 linkedin.csv。每週合計 ≤100；出現邀請上限或驗證就停一週"
+  },
+  {
+   "id": "2026-12-14-followup2230",
+   "date": "2026-12-14",
+   "time": "22:30",
+   "title": "Claude 寄出：【店家】追問信 9 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 9
+  },
+  {
+   "id": "2026-12-15-followup0130",
+   "date": "2026-12-15",
+   "time": "01:30",
+   "title": "Claude 寄出：【店家】追問信 16 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 16
   },
   {
    "id": "2026-12-15-video",
