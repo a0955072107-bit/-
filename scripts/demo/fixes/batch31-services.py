@@ -12,7 +12,7 @@ TW2SP = opencc.OpenCC('tw2sp')
 CLINIC = {
     'hornsby-acupuncture-herbal-medicine-clinic-hornsby': {
         ('Cupping', '拔罐'): None,
-        ('Tui na massage', '推拿'): ('Chinese massage', 'Chinese massage, explained before your session.', '中式按摩', '中式按摩，治療前先說明。'),
+        ('Tui na massage', '推拿'): ('Chinese massage', 'Chinese massage at the same clinic.', '中式按摩', '同一間診所提供中式按摩。'),
         ('Pain and sports care', '痠痛與運動傷害'): None,
         ('Wellness visits', '日常養生'): None,
     },
