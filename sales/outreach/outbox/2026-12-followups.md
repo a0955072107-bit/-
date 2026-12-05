@@ -80,8 +80,8 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 | L0001 | Jiang Nan | info@jiangnanus.com | https://polyglotpages.github.io/demo/jiang-nan-flushing/ |
 | L0002 | Che Li / 浙里 | cheli.press@gmail.com | https://polyglotpages.github.io/demo/che-li-flushing/ |
 
-## 台灣 12/4（五）22:30 起（紐約週五早上）（8 封）
-> 12/4（五）早上排
+## 台灣 12/11（五）22:30 起（紐約週五早上）（7 封）——原訂 12/4，因工作階段中斷沒排到，12/5 改期
+> 12/11（五）早上排（12/7 22:30 或 12/8 會超過 24 小時上限 30；12/11 這段 24 小時合計約 20 封）
 
 | 編號 | 店名 | 收件人 | 網址 |
 |---|---|---|---|
