@@ -87,7 +87,7 @@ CITY_ZH = {
     'seattle': '西雅圖', 'bellevue': '貝爾維尤', 'redmond': '雷德蒙德', 'houston': '休士頓', 'sugar land': '糖城', 'katy': '凱蒂',
     'boston': '波士頓', 'quincy': '昆西', 'chicago': '芝加哥', 'philadelphia': '費城', 'las vegas': '拉斯維加斯',
     'richardson': '理查森', 'plano': '普萊諾', 'dallas': '達拉斯',
-    'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北',
+    'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北', 'penshurst': '彭斯赫斯特', 'eight mile plains': '八里平原', 'perth': '珀斯', 'shenton park': '申頓公園', 'goodwood': '古德伍德', 'somerton park': '薩默頓公園',
     'auckland': '奧克蘭',
 }
 DAYS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
@@ -130,7 +130,7 @@ def parse_address(addr, city):
     if m:
         return m['street'], m['city'], m['state'], m['zip']
     # Australia: "Unit 5/341 Victoria Ave, Chatswood NSW 2067, Australia"
-    m = re.match(r'^(?P<street>.+?),\s*(?P<city>[^,]+?)\s+(?P<state>NSW|VIC|QLD|SA|TAS|ACT|NT)\s+(?P<zip>\d{4})(?:,\s*Australia)?$', addr)
+    m = re.match(r'^(?P<street>.+?),\s*(?P<city>[^,]+?)\s+(?P<state>NSW|VIC|QLD|SA|WA|TAS|ACT|NT)\s+(?P<zip>\d{4})(?:,\s*Australia)?$', addr)
     if m:
         return m['street'], m['city'], m['state'], m['zip']
     # New Zealand: "1958 Great North Road, Avondale, Auckland 1026, New Zealand"
@@ -464,8 +464,8 @@ def prepare(row, notes_zh_arg=None):
     address = ' '.join((row.get('address') or '').split())
     lead = dict(name_en=name_en, name_zh=name_zh, street=street, city=city, state=state or '', zip=zipc, address=address,
                 phone=phone, tel=tel, notes_en=notes_en, notes_zh=notes_zh, week=parse_hours(row.get('hours', '')),
-                tz=TZ.get(state, 'America/Los_Angeles'),
-                country=('AU' if state in ('NSW', 'VIC', 'QLD', 'SA', 'TAS', 'ACT', 'NT') else 'NZ' if state == 'NZ' else 'US'))
+                tz=(TZ['WA_AU'] if state == 'WA' and len(zipc) == 4 else TZ.get(state, 'America/Los_Angeles')),
+                country=('AU' if len(zipc) == 4 and state != 'NZ' else 'NZ' if state == 'NZ' else 'US'))
     lead['maps'] = safe_maps_url(row.get('google_maps_url', ''), address)
     lead['yelp'] = 'https://www.yelp.com/search?' + urllib.parse.urlencode({'find_desc': name_en, 'find_loc': f'{city}, {state}'.strip(', ')})
     return slug, variant, lead

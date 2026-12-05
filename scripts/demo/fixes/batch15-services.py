@@ -72,6 +72,7 @@ AUNZ_TEXT = {
               ('保险涵盖针灸吗？', '看诊可以申请保险报销吗？'),
               ('有些保险计划涵盖针灸。请来电告诉我们计划名称，我们帮您查询。', '要看您的保险内容。看诊前请来电，我们帮您确认可以申请哪些报销。')],
 }
+REVIEWS = re.compile(r'        <div><h3>[^<]*(?:Reviews|評價|评价)[^<]*</h3><p>.*?</p></div>\n')  # AHPRA：澳洲醫療廣告不放病患評價（12/5 審查部）
 YELP = re.compile(r'(?: and |、|和 ?|及 ?)?<a href="https://www\.yelp\.com/[^"]*"[^>]*>Yelp</a>')
 # 中文說明誤帶進名單的內部備註（12/5 審查部）：把「內部：」到句尾整段拿掉
 LEAK = re.compile(r'(?:／\s*)?[內内]部：[^<"。]*')
@@ -134,6 +135,7 @@ def fix(slug):
             head, body = head.replace(a, b), body.replace(a, b)
         if slug in AUNZ:
             body = YELP.sub('', body)
+            body = REVIEWS.sub('', body)
             for a, c in AUNZ_TEXT[lang]:
                 if a not in body:
                     sys.exit(f'{slug} {lang}: 找不到 {a[:30]!r}')
