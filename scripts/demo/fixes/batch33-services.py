@@ -28,7 +28,14 @@ CLINIC = {
     },
 }
 _TUINA = {'en': [('Chinese therapeutic massage for tight muscles and stiff joints.', 'Chinese massage (tui na), explained before your session.')], 'zh-TW': [('舒緩肌肉緊繃和關節僵硬。', '中式推拿，治療前先說明。')]}
-TEXT = {'long-health-care-dianella': _TUINA}
+_LONG = {
+    'en': _TUINA['en'] + [('<th scope="row">Sunday</th><td class="closed">Closed</td>', '<th scope="row">Sunday</th><td>By appointment</td>'),
+                          ('<br>Sun Closed</p>', '<br>Sun by appointment</p>')],
+    'zh-TW': _TUINA['zh-TW'] + [('<th scope="row">星期日</th><td class="closed">休診</td>', '<th scope="row">星期日</th><td>需預約</td>'),
+                                ('<br>週日 休診</p>', '<br>週日 需預約</p>')],
+}
+# 官網週日「By appointment」，make-demo 讀不懂 → leads.csv 先寫 closed，這裡改回（12/5 查核部、審查部）
+TEXT = {'long-health-care-dianella': _LONG}
 # 澳紐頁（12/5 查核部）：模板的保險說法是照美國寫的、Yelp 在澳紐少人用 → 改中性說法、只留 Google 地圖
 AUNZ = tuple(CLINIC)
 # 紐西蘭：health fund 是澳洲說法 → 改 ACC 或保險（12/5 審查部）
