@@ -257,7 +257,7 @@ SENDS = [
     (dt.date(2026, 12, 5), '01:30', '第 9 批加州', 10, ['2026-12-05-batch9.md']),
 ]
 for day, t, label, n, fs in SENDS:
-    add(day, t, f'Gmail 自動寄出：{label} {n} 封', '自動', '開發',
+    add(day, t, f'Gmail 自動寄出：【店家】{label} {n} 封', '自動', '開發',
         note='已在 Gmail 排好，不用做事。起床後看收件匣：有回信照 sales/outreach/回信範本.md 當天回；有退信告訴 Claude',
         files=[OB + f for f in fs] + ['sales/outreach/回信範本.md'], key='send', emails=n)
 
@@ -273,8 +273,13 @@ CLAUDE_SENDS = [
     (dt.date(2026, 12, 12), '01:40', '第 12 批爾灣、第 13 批舊金山／拉斯維加斯', 5, ['2026-12-15-batch12.md', '2026-12-17-batch13.md']),
 ]
 for day, t, label, n, fs in CLAUDE_SENDS:
-    add(day, t, f'Claude 寄出：{label} {n} 封', 'Claude', '開發', note=CLAUDE_NOTE,
+    add(day, t, f'Claude 寄出：【店家】開發信 {label} {n} 封', 'Claude', '開發', note=CLAUDE_NOTE,
         files=[OB + f for f in fs] + ['sales/outreach/回信範本.md'], key='send' + t.replace(':', ''), emails=n)
+
+# 聯盟邀請信（給創作者，不是店家）：12/5 第一輪 6 家，4 封 Email 由你在對話裡按卡片寄、2 家填表單
+add(dt.date(2026, 12, 5), '12:00', '【聯盟】邀請信 6 家（Email 4 封按卡片寄、表單 2 家：Josh Hall、領先時代）', '你', '開發',
+    note='12/6 22:30 前寄完（之後會跟 12/7～12/8 的店家追問擠在同一個 24 小時）。內容在專案對話裡；寄完那幾天每天到 Gumroad 後台 Affiliates 看有沒有申請',
+    files=['sales/outreach/聯盟邀請信.md'], key='affiliate1', emails=4)
 
 
 # 追問信：2026-12-followups.md 每一組的「台灣 M/D（週）HH:MM …（N 封）」和下一行「> M/D … 排」
@@ -306,10 +311,10 @@ for on, groups in sorted(by_on.items()):
             note += f'。注意：總表寫「{g["moved"].month}/{g["moved"].day} 早上排」，但這組台灣 {md(g["send"])} {g["time"]} 就要寄，所以放在今天；請跟 Claude 確認'
     if min(g['send'] for g in groups) >= CLAUDE_FROM:
         for g in groups:
-            add(g['send'], g['time'], f'Claude 寄出：追問信 {g["n"]} 封', 'Claude', '開發', note=CLAUDE_NOTE,
+            add(g['send'], g['time'], f'Claude 寄出：【店家】追問信 {g["n"]} 封', 'Claude', '開發', note=CLAUDE_NOTE,
                 files=[OB + '2026-12-followups.md'], key=f'followup{g["time"].replace(":", "")}', emails=g['n'])
         continue
-    add(on, '09:33', f'排追問信 {n} 封（台灣 {when} 寄）', '擴充功能', '開發',
+    add(on, '09:33', f'排【店家】追問信 {n} 封（台灣 {when} 寄）', '擴充功能', '開發',
         prompt=(f'照 {GH}{OB}2026-12-followups.md 排追問信：{names}。'
                 '先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。'
                 '在原本那封信的信件串按「回覆」（不要開新信），貼上總表的追問內文，只換店名和網址，用「排定傳送時間」排在那組寫的台灣時間，每 5 分鐘一封。'
