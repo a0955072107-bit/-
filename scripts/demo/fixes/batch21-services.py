@@ -17,6 +17,7 @@ CLINIC = {
     },
     'florida-sun-medical-center-shang-clinic-south-miami': {
         ('Cupping', '拔罐'): None,
+        ('Pain and sports care', '痠痛與運動傷害'): ('Pain management', 'Acupuncture and tui na for back, neck and sciatic pain, explained before your session.', '痠痛調理', '針對背痛、頸痛和坐骨神經痛的針灸與推拿，治療前先說明。'),
         ('Wellness visits', '日常養生'): ('Fertility acupuncture', 'Acupuncture alongside your fertility care, explained before your session.', '助孕針灸', '配合您的助孕療程安排針灸，治療前先說明。'),
     },
     'tcm-acupuncture-miami-miami': {
