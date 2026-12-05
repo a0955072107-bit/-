@@ -30,7 +30,7 @@
   "telephone": "+12036377720",
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Rehabilitation+Medicine+%26+Acupuncture+1171+E+Putnam+Ave%2C+Building+1%2C+Riverside%2C+CT+06878",
   "address": {"@type": "PostalAddress", "streetAddress": "1171 E Putnam Ave, Building 1", "addressLocality": "Riverside", "addressRegion": "CT", "postalCode": "06878", "addressCountry": "US"},
-  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}]
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "14:00", "closes": "18:00"}]
 }
 </script>
 <style>
@@ -462,11 +462,11 @@ body { padding-top: var(--demo-h); }
     <div class="table-scroll card reveal hours-card">
       <table class="hours" aria-label="Weekly office hours">
         <tbody>
-              <tr data-day="1"><th scope="row">Monday</th><td>9:00 AM–6:00 PM</td></tr>
-              <tr data-day="2"><th scope="row">Tuesday</th><td>9:00 AM–6:00 PM</td></tr>
-              <tr data-day="3"><th scope="row">Wednesday</th><td>9:00 AM–6:00 PM</td></tr>
-              <tr data-day="4"><th scope="row">Thursday</th><td>9:00 AM–6:00 PM</td></tr>
-              <tr data-day="5"><th scope="row">Friday</th><td>9:00 AM–6:00 PM</td></tr>
+              <tr data-day="1"><th scope="row">Monday</th><td>9:00 AM–1:00 PM, 2:00 PM–6:00 PM</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>9:00 AM–1:00 PM, 2:00 PM–6:00 PM</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>9:00 AM–1:00 PM, 2:00 PM–6:00 PM</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>9:00 AM–1:00 PM, 2:00 PM–6:00 PM</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>9:00 AM–1:00 PM, 2:00 PM–6:00 PM</td></tr>
               <tr data-day="6"><th scope="row">Saturday</th><td class="closed">Closed</td></tr>
               <tr data-day="0"><th scope="row">Sunday</th><td class="closed">Closed</td></tr>
         </tbody>
@@ -560,7 +560,7 @@ body { padding-top: var(--demo-h); }
       </div>
       <div>
         <h2>Office hours</h2>
-        <p>Mon to Fri 9:00 AM–6:00 PM<br>Sat and Sun Closed</p>
+        <p>Mon to Fri 9:00 AM–1:00 PM, 2:00 PM–6:00 PM<br>Sat and Sun Closed</p>
       </div>
       <div>
         <h2>Quick links</h2>
@@ -608,7 +608,7 @@ links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMe
 // Office hours: highlight today and build the "Today's hours" card.
 // HOURS: weekday (0 = Sunday) -> list of [opens, closes] in 24-hour time, null = closed. null overall = unknown.
 const TZ = "America/New_York";
-const HOURS = {"1": [["09:00", "18:00"]], "2": [["09:00", "18:00"]], "3": [["09:00", "18:00"]], "4": [["09:00", "18:00"]], "5": [["09:00", "18:00"]], "6": null, "0": null};
+const HOURS = {"1": [["09:00", "13:00"], ["14:00", "18:00"]], "2": [["09:00", "13:00"], ["14:00", "18:00"]], "3": [["09:00", "13:00"], ["14:00", "18:00"]], "4": [["09:00", "13:00"], ["14:00", "18:00"]], "5": [["09:00", "13:00"], ["14:00", "18:00"]], "6": null, "0": null};
 const now = new Date(new Date().toLocaleString('en-US', { timeZone: TZ }));
 const day = now.getDay(), nowMin = now.getHours() * 60 + now.getMinutes();
 const toMin = t => { const [h, m] = t.split(':'); return h * 60 + +m; };
