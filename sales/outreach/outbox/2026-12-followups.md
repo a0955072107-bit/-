@@ -72,8 +72,8 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 | L0024 | Del Mar Health Clinic | info@xie-acupuncture.com | https://polyglotpages.github.io/demo/del-mar-health-clinic-rosemead/ |
 | L0025 | 4EVER SMILE Dental Group | 4everSmileDental@gmail.com | https://polyglotpages.github.io/demo/4ever-smile-dental-group-rosemead/ |
 
-## 台灣 12/3（四）22:30 起（紐約週四早上）（2 封）
-> 12/3（四）提醒排（已有提醒）
+## 台灣 12/11（五）23:05 起（紐約週五早上）（2 封）——原訂 12/3，沒寄出（12/5 查 Gmail 寄件備份確認），12/5 使用者同意改期
+> 12/11（五）早上排，接在 12/11 22:30 那組 7 封之後（22:30～23:00）
 
 | 編號 | 店名 | 收件人 | 網址 |
 |---|---|---|---|
@@ -149,8 +149,8 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 
 > 這些首封在美國 11/24～11/26 寄出，追問日原本落在週末，所以和下面幾組一起排。L0063 首封是走預約表單，不確定有沒有收到 Email，先不追。
 
-### 台灣 12/3（四）03:30 起（加州週三上午，接在 FB 4 封之後）（12 封）
-> 12/2 早上排（先看回信；03:30 就寄出，所以前一天排）
+### 台灣 12/12（六）02:20 起每 5 分鐘（03:15 寄完）（加州週五早上）（12 封）——原訂 12/3，沒寄出（12/5 查 Gmail 寄件備份確認），12/5 使用者同意改期
+> 12/11（五）白天排（先看回信；第 11 批西岸最後一封 12/11 02:15，所以從 02:20 起）
 
 | 編號 | 店名 | 收件人 | 網址 |
 |---|---|---|---|
@@ -167,8 +167,8 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 | L0053 | Diamond Creek Dental | diamondcreekdental@gmail.com | https://polyglotpages.github.io/demo/diamond-creek-dental-diamond-bar/ |
 | L0054 | East West Dental | wecare@eastwestdental.com | https://polyglotpages.github.io/demo/east-west-dental-monterey-park/ |
 
-### 台灣 12/3（四）22:40 起（紐約週四早上，接在江南、浙里之後）（2 封）
-> 12/3 早上排
+### 台灣 12/11（五）23:15 起（紐約週五早上，接在江南、浙里之後）（2 封）——原訂 12/3，沒寄出，12/5 改期
+> 12/11（五）早上排
 
 | 編號 | 店名 | 收件人 | 網址 |
 |---|---|---|---|
@@ -194,4 +194,6 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 | L0058 | Brian Y. Kuo DDS | bkuo.dds@gmail.com | https://polyglotpages.github.io/demo/brian-y-kuo-dds-arcadia/ | B |
 | L0062 | Irvine Integrative Medicine | info@irvineintegrativemedicine.com | https://polyglotpages.github.io/demo/irvine-integrative-medicine-irvine/ | B |
 
-合計 75 封（54＋補排 21）。各組 24 小時內合計（含首封）都在上限內：12/3 那段 4＋12＋2＋2＝20。
+合計 75 封（54＋補排 21）。
+
+> **12/5 改期後的 24 小時合計**（12/8 起上限 30）：12/10 22:30～12/11 23:20 最多 3＋10＋7＋4＝24；12/11 02:20～12/12 03:15 最多 7＋4＋12＝23。第 10、11 批的追問在美國 12/14（台灣 12/14 22:30 起），跟這段不重疊。
