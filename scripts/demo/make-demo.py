@@ -87,7 +87,7 @@ CITY_ZH = {
     'seattle': '西雅圖', 'bellevue': '貝爾維尤', 'redmond': '雷德蒙德', 'houston': '休士頓', 'sugar land': '糖城', 'katy': '凱蒂',
     'boston': '波士頓', 'quincy': '昆西', 'chicago': '芝加哥', 'philadelphia': '費城', 'las vegas': '拉斯維加斯',
     'richardson': '理查森', 'plano': '普萊諾', 'dallas': '達拉斯',
-    'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北', 'penshurst': '彭斯赫斯特', 'eight mile plains': '八里平原', 'perth': '珀斯', 'shenton park': '申頓公園', 'goodwood': '古德伍德', 'somerton park': '薩默頓公園',
+    'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北', 'penshurst': '彭斯赫斯特', 'eight mile plains': '八里平原', 'perth': '珀斯', 'shenton park': '申頓公園', 'goodwood': '古德伍德', 'somerton park': '薩默頓公園', 'st georges': '聖喬治', 'adelaide': '阿德雷德', 'austin': '奧斯汀', 'denver': '丹佛', 'lakewood': '雷克伍德',
     'auckland': '奧克蘭',
 }
 DAYS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
