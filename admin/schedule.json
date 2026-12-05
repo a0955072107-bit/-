@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 03:07",
+ "generated": "2026-12-06 04:32",
  "tz": "Asia/Taipei",
  "range": [
   "2026-11-23",
@@ -733,14 +733,14 @@
   "lost": 2
  },
  "leads": {
-  "total": 261,
+  "total": 264,
   "sent": 94,
   "scheduled": 0,
   "replied": 2,
   "won": 0,
   "lost": 2,
   "hold": 28,
-  "todo": 139,
+  "todo": 142,
   "channel": {
    "email": 74,
    "form": 9,
@@ -4080,6 +4080,34 @@
     "sales/outreach/leads.csv"
    ],
    "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
+  },
+  {
+   "id": "2027-01-20-send0745",
+   "date": "2027-01-20",
+   "time": "07:45",
+   "title": "Claude 寄出：【店家】開發信 第 33 批布里斯本 2 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2027-01-20-batch33.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 2
+  },
+  {
+   "id": "2027-01-20-send0945",
+   "date": "2027-01-20",
+   "time": "09:45",
+   "title": "Claude 寄出：【店家】開發信 第 33 批伯斯 1 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2027-01-20-batch33.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 1
   },
   {
    "id": "2027-01-20-linkedin",
