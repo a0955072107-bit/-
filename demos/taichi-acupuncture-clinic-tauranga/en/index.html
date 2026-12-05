@@ -8,9 +8,9 @@
      scripts/demo/make-demo.py fills every placeholder in double curly braces from a row in sales/outreach/leads.csv.
      Blocks marked IF:dental are kept for dental leads, blocks marked IF:tcm for Chinese medicine (TCM) leads.
      Healthcare advertising: no testimonials, no "best", "painless" or "guaranteed", no prices or offers. -->
-<title>Taichi Acupuncture Clinic | Acupuncture and Chinese Medicine in Tauranga, </title>
-<meta name="description" content="Taichi Acupuncture Clinic is a Chinese medicine and acupuncture clinic in Tauranga, . Acupuncture, tui na, cupping, Chinese herbal medicine and Tai Chi and Qigong guidance in Bethlehem, Tauranga, with Hailong (Jack) Hu. Hours, address and directions.">
-<meta property="og:title" content="Taichi Acupuncture Clinic | Acupuncture and Chinese Medicine in Tauranga, ">
+<title>Taichi Acupuncture Clinic | Acupuncture and Chinese Medicine in Tauranga, NZ</title>
+<meta name="description" content="Taichi Acupuncture Clinic is a Chinese medicine and acupuncture clinic in Tauranga, NZ. Acupuncture, tui na, cupping, Chinese herbal medicine and Tai Chi and Qigong guidance in Bethlehem, Tauranga, with Hailong (Jack) Hu. Hours, address and directions.">
+<meta property="og:title" content="Taichi Acupuncture Clinic | Acupuncture and Chinese Medicine in Tauranga, NZ">
 <meta property="og:description" content="Acupuncture, tui na, cupping, Chinese herbal medicine and Tai Chi and Qigong guidance in Bethlehem, Tauranga, with Hailong (Jack) Hu. See office hours, address and directions.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0f766e">
@@ -29,7 +29,7 @@
   "description": "Acupuncture, tui na, cupping, Chinese herbal medicine and Tai Chi and Qigong guidance in Bethlehem, Tauranga, with Hailong (Jack) Hu.",
   "telephone": "+64212676643",
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Taichi+Acupuncture+Clinic+2+Pembroke+Drive%2C+Bethlehem%2C+Tauranga+3110",
-  "address": {"@type": "PostalAddress", "streetAddress": "2 Pembroke Drive, Bethlehem, Tauranga 3110", "addressLocality": "Tauranga", "addressRegion": "", "postalCode": "", "addressCountry": "US"},
+  "address": {"@type": "PostalAddress", "streetAddress": "2 Pembroke Drive, Bethlehem", "addressLocality": "Tauranga", "addressRegion": "Tauranga", "postalCode": "3110", "addressCountry": "NZ"},
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}]
 }
 </script>
@@ -401,7 +401,7 @@ body { padding-top: var(--demo-h); }
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Get directions</a>
       </div>
       <ul class="hero-facts">
-        <li>Tauranga, </li>
+        <li>Tauranga, NZ</li>
         <li>Open Mon to Fri</li>
         <li>Book by phone</li>
       </ul>
@@ -450,7 +450,7 @@ body { padding-top: var(--demo-h); }
       <article class="card svc reveal">
         <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a4.5 4.5 0 0 1 0 9 4.5 4.5 0 0 0 0 9"/></svg></div>
         <h3>Tai Chi and Qigong guidance</h3>
-        <p>Tai Chi and Qigong guidance as part of your recovery.</p>
+        <p>Tai Chi and Qigong guidance alongside your treatment.</p>
       </article>
 
     </div>
@@ -491,7 +491,7 @@ body { padding-top: var(--demo-h); }
       <div class="card checklist reveal">
         <h3>What to bring</h3>
         <ul>
-          <li><div>Health fund or claim details<small>If you have them, so we can tell you what you can claim.</small></div></li>
+          <li><div>ACC or health insurance details<small>If you have them, so we can tell you what you can claim.</small></div></li>
           <li><div>Photo ID<small>A parent or guardian should come with children.</small></div></li>
           <li><div>A list of current medications<small>Including blood thinners, supplements and herbal products.</small></div></li>
           <li><div>Medical history and allergies<small>Heart conditions, diabetes, pregnancy or drug allergies.</small></div></li>
@@ -559,7 +559,7 @@ body { padding-top: var(--demo-h); }
     <div class="foot-grid">
       <div>
         <div class="logo"><span class="logo-text">Taichi Acupuncture Clinic</span></div>
-        <p>2 Pembroke Drive, Bethlehem, Tauranga 3110<br>Tauranga<br>Phone: <a href="tel:+64212676643">+64 21 267 6643</a></p>
+        <p>2 Pembroke Drive, Bethlehem<br>Tauranga, NZ 3110<br>Phone: <a href="tel:+64212676643">+64 21 267 6643</a></p>
         <div class="social"><a href="https://www.google.com/maps/search/?api=1&amp;query=Taichi+Acupuncture+Clinic+2+Pembroke+Drive%2C+Bethlehem%2C+Tauranga+3110" target="_blank" rel="noopener">Google Maps</a></div>
       </div>
       <div>
@@ -611,7 +611,7 @@ links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMe
 
 // Office hours: highlight today and build the "Today's hours" card.
 // HOURS: weekday (0 = Sunday) -> list of [opens, closes] in 24-hour time, null = closed. null overall = unknown.
-const TZ = "America/Los_Angeles";
+const TZ = "Pacific/Auckland";
 const HOURS = {"1": [["09:00", "18:00"]], "2": [["09:00", "18:00"]], "3": [["09:00", "18:00"]], "4": [["09:00", "18:00"]], "5": [["09:00", "18:00"]], "6": null, "0": null};
 const now = new Date(new Date().toLocaleString('en-US', { timeZone: TZ }));
 const day = now.getDay(), nowMin = now.getHours() * 60 + now.getMinutes();

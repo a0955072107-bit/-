@@ -138,7 +138,7 @@ def parse_address(addr, city):
     if m:
         return m['street'], m['city'], m['state'], m['zip']
     # New Zealand: "1958 Great North Road, Avondale, Auckland 1026, New Zealand"
-    m = re.match(r'^(?P<street>.+?),\s*(?:(?P<suburb>[^,]+?),\s*)?(?P<city>Auckland|Wellington|Christchurch|Hamilton)\s+(?P<zip>\d{4})(?:,\s*New Zealand)?$', addr)
+    m = re.match(r'^(?P<street>.+?),\s*(?:(?P<suburb>[^,]+?),\s*)?(?P<city>Auckland|Wellington|Christchurch|Hamilton|Tauranga|Dunedin|Palmerston North|Nelson|Napier|Rotorua)\s+(?P<zip>\d{4})(?:,\s*New Zealand)?$', addr)
     if m:
         street = m['street'] + (f', {m["suburb"]}' if m['suburb'] else '')
         return street, m['city'], 'NZ', m['zip']
