@@ -9,7 +9,7 @@
      标记 IF:dental 的区块给牙医用，标记 IF:tcm 的区块给中医针灸用。
      医疗广告：不放病患评价，不写「最好」「无痛」「保证」，不放价格或优惠。 -->
 <title>Taichi Acupuncture Clinic｜陶朗加中医针灸 Acupuncture</title>
-<meta name="description" content="Taichi Acupuncture Clinic 是位于陶朗加（）的中医针灸诊所。欢迎来电预约。看诊时间、地址与交通信息。">
+<meta name="description" content="Taichi Acupuncture Clinic 是位于陶朗加（NZ）的中医针灸诊所。欢迎来电预约。看诊时间、地址与交通信息。">
 <meta property="og:title" content="Taichi Acupuncture Clinic｜陶朗加中医针灸">
 <meta property="og:description" content="欢迎来电预约。查看看诊时间、地址与路线。">
 <meta property="og:type" content="website">
@@ -30,7 +30,7 @@
   "description": "陶朗加的中医针灸诊所。",
   "telephone": "+64212676643",
   "hasMap": "https://www.google.com/maps/search/?api=1&query=Taichi+Acupuncture+Clinic+2+Pembroke+Drive%2C+Bethlehem%2C+Tauranga+3110",
-  "address": {"@type": "PostalAddress", "streetAddress": "2 Pembroke Drive, Bethlehem, Tauranga 3110", "addressLocality": "Tauranga", "addressRegion": "", "postalCode": "", "addressCountry": "US"},
+  "address": {"@type": "PostalAddress", "streetAddress": "2 Pembroke Drive, Bethlehem", "addressLocality": "Tauranga", "addressRegion": "Tauranga", "postalCode": "3110", "addressCountry": "NZ"},
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}]
 }
 </script>
@@ -402,7 +402,7 @@ body { padding-top: var(--demo-h); }
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Google 地图导航</a>
       </div>
       <ul class="hero-facts">
-        <li>陶朗加，</li>
+        <li>陶朗加，NZ</li>
         <li>周一至周五看诊</li>
         <li>电话预约</li>
       </ul>
@@ -451,7 +451,7 @@ body { padding-top: var(--demo-h); }
       <article class="card svc reveal">
         <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a4.5 4.5 0 0 1 0 9 4.5 4.5 0 0 0 0 9"/></svg></div>
         <h3>太极与气功指导</h3>
-        <p>复健时搭配太极和气功指导。</p>
+        <p>治疗之外搭配太极和气功指导。</p>
       </article>
 
     </div>
@@ -492,7 +492,7 @@ body { padding-top: var(--demo-h); }
       <div class="card checklist reveal">
         <h3>请携带</h3>
         <ul>
-          <li><div>保险或理赔资料<small>有的话请带来，方便我们告诉您可以申请哪些报销。</small></div></li>
+          <li><div>ACC 或保险资料<small>有的话请带来，方便我们告诉您可以申请哪些报销。</small></div></li>
           <li><div>有照片的证件 Photo ID<small>小朋友请由家长或监护人陪同。</small></div></li>
           <li><div>目前服用的药物清单<small>包括抗凝血药、保健食品和中草药。</small></div></li>
           <li><div>病史与过敏记录<small>心脏病、糖尿病、怀孕或药物过敏。</small></div></li>
@@ -560,7 +560,7 @@ body { padding-top: var(--demo-h); }
     <div class="foot-grid">
       <div>
         <div class="logo"><span class="logo-text">Taichi Acupuncture Clinic</span></div>
-        <p>2 Pembroke Drive, Bethlehem, Tauranga 3110<br>Tauranga<br>电话：<a href="tel:+64212676643">+64 21 267 6643</a></p>
+        <p>2 Pembroke Drive, Bethlehem<br>Tauranga, NZ 3110<br>电话：<a href="tel:+64212676643">+64 21 267 6643</a></p>
         <div class="social"><a href="https://www.google.com/maps/search/?api=1&amp;query=Taichi+Acupuncture+Clinic+2+Pembroke+Drive%2C+Bethlehem%2C+Tauranga+3110" target="_blank" rel="noopener">Google 地图</a></div>
       </div>
       <div>
@@ -612,7 +612,7 @@ links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMe
 
 // 看诊时间：标出今天，并产生「今日看诊」卡
 // HOURS：星期（0 = 周日）对应 [开始, 结束] 的清单，24 小时制；null = 休诊；整个是 null = 时间不明
-const TZ = "America/Los_Angeles";
+const TZ = "Pacific/Auckland";
 const HOURS = {"1": [["09:00", "18:00"]], "2": [["09:00", "18:00"]], "3": [["09:00", "18:00"]], "4": [["09:00", "18:00"]], "5": [["09:00", "18:00"]], "6": null, "0": null};
 const now = new Date(new Date().toLocaleString('en-US', { timeZone: TZ }));
 const day = now.getDay(), nowMin = now.getHours() * 60 + now.getMinutes();

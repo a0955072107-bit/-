@@ -12,7 +12,7 @@ TW2SP = opencc.OpenCC('tw2sp')
 CLINIC = {
     'taichi-acupuncture-clinic-tauranga': {
         ('Pain and sports care', '痠痛與運動傷害'): None,
-        ('Wellness visits', '日常養生'): ('Tai Chi and Qigong guidance', 'Tai Chi and Qigong guidance as part of your recovery.', '太極與氣功指導', '復健時搭配太極和氣功指導。'),
+        ('Wellness visits', '日常養生'): ('Tai Chi and Qigong guidance', 'Tai Chi and Qigong guidance alongside your treatment.', '太極與氣功指導', '治療之外搭配太極和氣功指導。'),
     },
     'greenhills-acupuncture-and-herbal-medicine-clinic-east-maitland': {
         ('Tui na massage', '推拿'): ('Moxibustion', 'Moxibustion alongside acupuncture, explained before your session.', '艾灸', '搭配針灸的艾灸，治療前先說明。'),
@@ -26,7 +26,7 @@ CLINIC = {
     },
     'kc-health-clinic-oxenford': {
         ('Cupping', '拔罐'): None,
-        ('Tui na massage', '推拿'): ('Remedial massage', 'Remedial and relaxation massage at the same clinic.', '舒緩按摩', '同一間診所提供舒緩和放鬆按摩。'),
+        ('Tui na massage', '推拿'): ('Remedial massage', 'Remedial and relaxation massage at the same clinic.', '治療性按摩', '同一間診所提供治療性和放鬆按摩。'),
         ('Pain and sports care', '痠痛與運動傷害'): None,
         ('Wellness visits', '日常養生'): ('Counselling', 'Counselling with another practitioner at the clinic.', '心理諮商', '由診所其他專業人員提供心理諮商。'),
     },
@@ -35,6 +35,13 @@ _NOMASSAGE = {'en': [('Often combined with acupuncture or massage during the sam
 TEXT = {'greenhills-acupuncture-and-herbal-medicine-clinic-east-maitland': _NOMASSAGE, 'acuholistics-chinese-medicine-corrimal': _NOMASSAGE}
 # 澳紐頁（12/5 查核部）：模板的保險說法是照美國寫的、Yelp 在澳紐少人用 → 改中性說法、只留 Google 地圖
 AUNZ = tuple(CLINIC)
+# 紐西蘭：health fund 是澳洲說法 → 改 ACC 或保險（12/5 審查部）
+NZ = ('taichi-acupuncture-clinic-tauranga',)
+NZ_TEXT = {
+    'en': [('Health fund or claim details<small>', 'ACC or health insurance details<small>')],
+    'zh-TW': [('保險或理賠資料<small>', 'ACC 或保險資料<small>')],
+    'zh-CN': [('保险或理赔资料<small>', 'ACC 或保险资料<small>')],
+}
 AUNZ_TEXT = {
     'en': [('Insurance card<small>If you have one, so we can check your coverage before your visit.</small>',
             'Health fund or claim details<small>If you have them, so we can tell you what you can claim.</small>'),
@@ -118,6 +125,10 @@ def fix(slug):
                 if a not in body:
                     sys.exit(f'{slug} {lang}: 找不到 {a[:30]!r}')
                 body = body.replace(a, c)
+        for a, b in NZ_TEXT.get(lang, []) if slug in NZ else []:
+            if a not in body:
+                sys.exit(f'{slug} {lang}: 找不到 {a[:30]!r}')
+            body = body.replace(a, b)
         if lang != 'en':
             head, body = LEAK.sub('', head), LEAK.sub('', body)
         p.write_text(head + '</style>' + body, encoding='utf-8')
