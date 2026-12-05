@@ -92,7 +92,7 @@ CITY_ZH = {
     'troy': '特洛伊', 'altamonte springs': '阿爾塔蒙特斯普林斯', 'orlando': '奧蘭多', 'ballwin': '博爾溫', 'ann arbor': '安娜堡', 'huntersville': '杭特斯維爾',
     'pittsburgh': '匹茲堡', 'mason': '梅森', 'louisville': '路易斯維爾', 'madison': '麥迪遜', 'fitchburg': '菲奇堡',
     'boca raton': '博卡拉頓', 'south miami': '南邁阿密', 'miami': '邁阿密', 'plainsboro': '普蘭斯伯勒', 'san antonio': '聖安東尼奧', 'kansas city': '堪薩斯城',
-    'west chester': '西徹斯特', 'rockville': '羅克維爾', 'cambridge': '劍橋', 'vienna': '維也納', 'keller': '凱勒', 'tampa': '坦帕', 'milwaukee': '密爾瓦基', 'omaha': '奧馬哈', 'seattle': '西雅圖', 'portland': '波特蘭', 'albany': '奧爾巴尼', 'charlotte': '夏洛特', 'westport': '韋斯特波特', 'naperville': '內珀維爾', 'aurora': '奧羅拉',
+    'west chester': '西徹斯特', 'rockville': '羅克維爾', 'cambridge': '劍橋', 'vienna': '維也納', 'keller': '凱勒', 'tampa': '坦帕', 'milwaukee': '密爾瓦基', 'omaha': '奧馬哈', 'seattle': '西雅圖', 'portland': '波特蘭', 'albany': '奧爾巴尼', 'charlotte': '夏洛特', 'westport': '韋斯特波特', 'naperville': '內珀維爾', 'aurora': '奧羅拉', 'ellicott city': '埃利科特城', 'voorhees': '沃爾希斯', 'durham': '德罕', 'hicksville': '希克斯維爾', 'riverside': '里弗賽德', 'colorado springs': '科羅拉多泉', 'gardena': '加迪納', 'walnut creek': '核桃溪',
 }
 DAYS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 DAYS_EN3 = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
