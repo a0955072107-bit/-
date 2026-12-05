@@ -28,7 +28,11 @@ CLINIC = {
 }
 _NOMASSAGE = {'en': [('Often combined with acupuncture or massage during the same visit.', 'Often combined with acupuncture during the same visit.')], 'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸安排在同一次療程。')]}
 _TUINA = {'en': [('Chinese therapeutic massage for tight muscles and stiff joints.', 'Chinese massage (tui na), explained before your session.')], 'zh-TW': [('舒緩肌肉緊繃和關節僵硬。', '中式推拿，治療前先說明。')]}
-TEXT = {'miracle-tcm-clinic-epsom': _TUINA, 'daisy-acupuncture-highland-park': _NOMASSAGE, 'new-lynn-acupuncture-new-lynn': _NOMASSAGE}
+# 奧克蘭的區名被當成 addressRegion、頁尾少了 Auckland → 改回（12/5 審查部）
+def _akl(sub, pc, base):
+    loc = [('"addressRegion": "%s"' % sub, '"addressRegion": "Auckland"'), ('%s, NZ %s' % (sub, pc), '%s, Auckland %s' % (sub, pc))]
+    return {'en': base['en'] + loc, 'zh-TW': base['zh-TW'] + loc, 'zh-CN': [(TW2SP.convert(a), TW2SP.convert(b)) for a, b in base['zh-TW']] + loc}
+TEXT = {'miracle-tcm-clinic-epsom': _akl('Epsom', '1023', _TUINA), 'daisy-acupuncture-highland-park': _akl('Highland Park', '2010', _NOMASSAGE), 'new-lynn-acupuncture-new-lynn': _akl('New Lynn', '0600', _NOMASSAGE)}
 # 澳紐頁（12/5 查核部）：模板的保險說法是照美國寫的、Yelp 在澳紐少人用 → 改中性說法、只留 Google 地圖
 AUNZ = tuple(CLINIC)
 # 紐西蘭：health fund 是澳洲說法 → 改 ACC 或保險（12/5 審查部）
