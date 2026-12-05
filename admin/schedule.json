@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27 19:02",
+ "generated": "2026-12-05 12:05",
  "tz": "Asia/Taipei",
  "range": [
   "2026-11-23",
@@ -669,6 +669,30 @@
    "time": "08:00",
    "file": "t-dental.mp4",
    "what": "Dental Clinic Forest Edition 模板展示（牙醫第二款「森林診間」）"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "08:00",
+   "file": "t-tcm.mp4",
+   "what": "Acupuncture & TCM Clinic 模板展示（中醫／針灸診所）"
+  },
+  {
+   "date": "2027-01-04",
+   "time": "08:00",
+   "file": "t-canton.mp4",
+   "what": "Cantonese Restaurant 模板展示（粵菜館，餐廳第二款）"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "08:00",
+   "file": "t-hair.mp4",
+   "what": "Hair Studio 模板展示（髮型沙龍，美髮第二款）"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "08:00",
+   "file": "t-tutor.mp4",
+   "what": "Learning Center 模板展示（補習班第二款「年級選擇器」）"
   }
  ],
  "plan": {
@@ -702,32 +726,32 @@
   "replyRate": "3～5%"
  },
  "outreachSeed": {
-  "sent": 42,
-  "replied": 0,
+  "sent": 94,
+  "replied": 2,
   "demo": 0,
   "won": 0,
-  "lost": 0
+  "lost": 2
  },
  "leads": {
-  "total": 127,
-  "sent": 42,
-  "scheduled": 47,
-  "replied": 0,
+  "total": 163,
+  "sent": 94,
+  "scheduled": 0,
+  "replied": 2,
   "won": 0,
-  "lost": 0,
-  "hold": 10,
-  "todo": 28,
+  "lost": 2,
+  "hold": 26,
+  "todo": 43,
   "channel": {
-   "email": 29,
-   "form": 7,
-   "instagram": 6,
-   "linkedin": 14
+   "email": 74,
+   "form": 9,
+   "instagram": 11,
+   "linkedin": 0
   },
   "linkedin": {
-   "invited": 14,
+   "invited": 0,
    "accepted": 0
   },
-  "asOf": "2026-11-27"
+  "asOf": "2026-12-04"
  },
  "milestones": [
   [
@@ -776,7 +800,7 @@
   ],
   [
    "2026-12-08",
-   "Email 暖身上限 30 封／天；排第 10 批（新行業 12 封）"
+   "Email 暖身上限 30 封／天；第 10 批（新行業 12 封）12/9 起由 Claude 寄"
   ],
   [
    "2026-12-09",
@@ -807,8 +831,8 @@
    "Gumroad 滿 30 天：可以改用 Commission"
   ],
   [
-   "2027-01-02",
-   "最後 1 支已做好的短影片（t-dental.mp4）"
+   "2027-01-06",
+   "最後 1 支已做好的短影片（t-tutor.mp4）"
   ],
   [
    "2027-01-22",
@@ -1337,20 +1361,6 @@
    ]
   },
   {
-   "id": "2026-12-02-followup",
-   "date": "2026-12-02",
-   "time": "09:33",
-   "title": "排追問信 12 封（台灣 12/3 03:30 寄）",
-   "who": "擴充功能",
-   "cat": "開發",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/outreach/outbox/2026-12-followups.md 排追問信：「台灣 12/3（四）03:30」那組 12 封。先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。在原本那封信的信件串按「回覆」（不要開新信），貼上總表的追問內文，只換店名和網址，用「排定傳送時間」排在那組寫的台灣時間，每 5 分鐘一封。用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。",
-   "files": [
-    "sales/outreach/outbox/2026-12-followups.md"
-   ],
-   "note": "排之前你先看收件匣：已經回信、退信、自動回覆換信箱的不要追。追問只做一次。注意：總表寫「12/3 早上排」，但這組台灣 12/3（四） 03:30 就要寄，所以放在今天；請跟 Claude 確認",
-   "emails": 12
-  },
-  {
    "id": "2026-12-02-linkedin",
    "date": "2026-12-02",
    "time": "11:07",
@@ -1375,20 +1385,6 @@
     "sales/outreach/回信範本.md"
    ],
    "note": "已在 Gmail 排好，不用做事。起床後看收件匣：有回信照 sales/outreach/回信範本.md 當天回；有退信告訴 Claude",
-   "emails": 4
-  },
-  {
-   "id": "2026-12-03-followup",
-   "date": "2026-12-03",
-   "time": "09:33",
-   "title": "排追問信 4 封（台灣 12/3 22:30、12/3 22:40 寄）",
-   "who": "擴充功能",
-   "cat": "開發",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/outreach/outbox/2026-12-followups.md 排追問信：「台灣 12/3（四）22:30」那組 2 封、「台灣 12/3（四）22:40」那組 2 封。先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。在原本那封信的信件串按「回覆」（不要開新信），貼上總表的追問內文，只換店名和網址，用「排定傳送時間」排在那組寫的台灣時間，每 5 分鐘一封。用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。",
-   "files": [
-    "sales/outreach/outbox/2026-12-followups.md"
-   ],
-   "note": "排之前你先看收件匣：已經回信、退信、自動回覆換信箱的不要追。追問只做一次",
    "emails": 4
   },
   {
@@ -1427,20 +1423,6 @@
    "files": [
     "sales/videos/t-beauty.txt"
    ]
-  },
-  {
-   "id": "2026-12-04-followup",
-   "date": "2026-12-04",
-   "time": "09:33",
-   "title": "排追問信 8 封（台灣 12/4 22:30 寄）",
-   "who": "擴充功能",
-   "cat": "開發",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/outreach/outbox/2026-12-followups.md 排追問信：「台灣 12/4（五）22:30」那組 8 封。先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。在原本那封信的信件串按「回覆」（不要開新信），貼上總表的追問內文，只換店名和網址，用「排定傳送時間」排在那組寫的台灣時間，每 5 分鐘一封。用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。",
-   "files": [
-    "sales/outreach/outbox/2026-12-followups.md"
-   ],
-   "note": "排之前你先看收件匣：已經回信、退信、自動回覆換信箱的不要追。追問只做一次",
-   "emails": 8
   },
   {
    "id": "2026-12-04-friday",
@@ -1602,20 +1584,6 @@
    "note": "按「複製提示」會自動帶入你在後台記的數字"
   },
   {
-   "id": "2026-12-07-followup",
-   "date": "2026-12-07",
-   "time": "09:33",
-   "title": "排追問信 29 封（台灣 12/7 22:30、12/8 01:30 寄）",
-   "who": "擴充功能",
-   "cat": "開發",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/outreach/outbox/2026-12-followups.md 排追問信：「台灣 12/7（一）22:30」那組 1 封、「台灣 12/8（二）01:30」那組 28 封。先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。在原本那封信的信件串按「回覆」（不要開新信），貼上總表的追問內文，只換店名和網址，用「排定傳送時間」排在那組寫的台灣時間，每 5 分鐘一封。用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。",
-   "files": [
-    "sales/outreach/outbox/2026-12-followups.md"
-   ],
-   "note": "排之前你先看收件匣：已經回信、退信、自動回覆換信箱的不要追。追問只做一次",
-   "emails": 29
-  },
-  {
    "id": "2026-12-07-buyers",
    "date": "2026-12-07",
    "time": "10:07",
@@ -1641,6 +1609,32 @@
    "note": "接受的人傳第一則訊息（不放連結），7 天後只追一次；大公司的業務員用「介紹夥伴」說法。記在 linkedin.csv。每週合計 ≤100；出現邀請上限或驗證就停一週"
   },
   {
+   "id": "2026-12-07-followup2230",
+   "date": "2026-12-07",
+   "time": "22:30",
+   "title": "Claude 寄出：追問信 1 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 1
+  },
+  {
+   "id": "2026-12-08-followup0130",
+   "date": "2026-12-08",
+   "time": "01:30",
+   "title": "Claude 寄出：追問信 28 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 28
+  },
+  {
    "id": "2026-12-08-video",
    "date": "2026-12-08",
    "time": "08:31",
@@ -1651,33 +1645,6 @@
    "files": [
     "sales/videos/t-bnb.txt"
    ]
-  },
-  {
-   "id": "2026-12-08-followup",
-   "date": "2026-12-08",
-   "time": "09:33",
-   "title": "排追問信 10 封（台灣 12/9 01:30 寄）",
-   "who": "擴充功能",
-   "cat": "開發",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/outreach/outbox/2026-12-followups.md 排追問信：「台灣 12/9（三）01:30」那組 10 封。先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。在原本那封信的信件串按「回覆」（不要開新信），貼上總表的追問內文，只換店名和網址，用「排定傳送時間」排在那組寫的台灣時間，每 5 分鐘一封。用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。",
-   "files": [
-    "sales/outreach/outbox/2026-12-followups.md"
-   ],
-   "note": "排之前你先看收件匣：已經回信、退信、自動回覆換信箱的不要追。追問只做一次",
-   "emails": 10
-  },
-  {
-   "id": "2026-12-08-batch10",
-   "date": "2026-12-08",
-   "time": "09:43",
-   "title": "排第 10 批開發信 12 封（紐約 6、加州＋華盛頓州 6）",
-   "who": "擴充功能",
-   "cat": "開發",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/outreach/outbox/2026-12-09-batch10.md，在品牌 Gmail 用「排定傳送時間」排這批 12 封：紐約 6 封從台灣 12/9（三）22:30 起、加州＋華盛頓州 6 封從台灣 12/10（四）02:00 起，每 5 分鐘一封。標題和內文一字不改，確認信件最下面有簽名的地址。用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。",
-   "files": [
-    "sales/outreach/outbox/2026-12-09-batch10.md"
-   ],
-   "note": "12/8 起上限 30 封；跟追問信合計不要超過"
   },
   {
    "id": "2026-12-08-linkedin",
@@ -1705,6 +1672,19 @@
    "note": "已用 Schedule 排在台灣 22:00（美東早上 9 點）的話不用做事；發出後看一眼有沒有上線"
   },
   {
+   "id": "2026-12-09-followup0130",
+   "date": "2026-12-09",
+   "time": "01:30",
+   "title": "Claude 寄出：追問信 10 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 10
+  },
+  {
    "id": "2026-12-09-video",
    "date": "2026-12-09",
    "time": "08:31",
@@ -1715,20 +1695,6 @@
    "files": [
     "sales/videos/t-photographer.txt"
    ]
-  },
-  {
-   "id": "2026-12-09-followup",
-   "date": "2026-12-09",
-   "time": "09:33",
-   "title": "排追問信 6 封（台灣 12/10 01:30 寄）",
-   "who": "擴充功能",
-   "cat": "開發",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/outreach/outbox/2026-12-followups.md 排追問信：「台灣 12/10（四）01:30」那組 6 封。先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。在原本那封信的信件串按「回覆」（不要開新信），貼上總表的追問內文，只換店名和網址，用「排定傳送時間」排在那組寫的台灣時間，每 5 分鐘一封。用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。",
-   "files": [
-    "sales/outreach/outbox/2026-12-followups.md"
-   ],
-   "note": "排之前你先看收件匣：已經回信、退信、自動回覆換信箱的不要追。追問只做一次",
-   "emails": 6
   },
   {
    "id": "2026-12-09-linkedin",
@@ -1759,31 +1725,44 @@
    "note": "按「複製提示」會自動帶入你在後台記的數字"
   },
   {
-   "id": "2026-12-09-send",
+   "id": "2026-12-09-send2230",
    "date": "2026-12-09",
    "time": "22:30",
-   "title": "Gmail 自動寄出：第 10 批紐約 6 封",
-   "who": "自動",
+   "title": "Claude 寄出：第 10 批紐約 6 封",
+   "who": "Claude",
    "cat": "開發",
    "files": [
     "sales/outreach/outbox/2026-12-09-batch10.md",
     "sales/outreach/回信範本.md"
    ],
-   "note": "12/8 排好的話不用做事。起床後看收件匣：有回信照 sales/outreach/回信範本.md 當天回；有退信告訴 Claude",
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
    "emails": 6
   },
   {
-   "id": "2026-12-10-send",
+   "id": "2026-12-10-followup0130",
+   "date": "2026-12-10",
+   "time": "01:30",
+   "title": "Claude 寄出：追問信 6 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 6
+  },
+  {
+   "id": "2026-12-10-send0200",
    "date": "2026-12-10",
    "time": "02:00",
-   "title": "Gmail 自動寄出：第 10 批加州＋華盛頓州 6 封",
-   "who": "自動",
+   "title": "Claude 寄出：第 10 批加州＋華盛頓州 6 封",
+   "who": "Claude",
    "cat": "開發",
    "files": [
     "sales/outreach/outbox/2026-12-09-batch10.md",
     "sales/outreach/回信範本.md"
    ],
-   "note": "12/8 排好的話不用做事。起床後看收件匣：有回信照 sales/outreach/回信範本.md 當天回；有退信告訴 Claude",
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
    "emails": 6
   },
   {
@@ -1810,6 +1789,34 @@
     "sales/outreach/linkedin.csv"
    ],
    "note": "接受的人傳第一則訊息（不放連結），7 天後只追一次；大公司的業務員用「介紹夥伴」說法。記在 linkedin.csv。每週合計 ≤100；出現邀請上限或驗證就停一週"
+  },
+  {
+   "id": "2026-12-10-send2230",
+   "date": "2026-12-10",
+   "time": "22:30",
+   "title": "Claude 寄出：第 11 批紐約 3 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-11-batch11.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 3
+  },
+  {
+   "id": "2026-12-11-send0130",
+   "date": "2026-12-11",
+   "time": "01:30",
+   "title": "Claude 寄出：第 11 批西岸 10 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-11-batch11.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 10
   },
   {
    "id": "2026-12-11-video",
@@ -1884,19 +1891,6 @@
    "note": "接受的人傳第一則訊息（不放連結），7 天後只追一次；大公司的業務員用「介紹夥伴」說法。記在 linkedin.csv。每週合計 ≤100；出現邀請上限或驗證就停一週"
   },
   {
-   "id": "2026-12-11-outreach",
-   "date": "2026-12-11",
-   "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 ≤30 封）",
-   "who": "你",
-   "cat": "開發",
-   "files": [
-    "sales/outreach/README.md",
-    "sales/outreach/leads.csv"
-   ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
-  },
-  {
    "id": "2026-12-11-post",
    "date": "2026-12-11",
    "time": "22:00",
@@ -1907,6 +1901,49 @@
     "sales/substack/posts/04-template-drop-restaurant.md"
    ],
    "note": "已用 Schedule 排在台灣 22:00（美東早上 9 點）的話不用做事；發出後看一眼有沒有上線"
+  },
+  {
+   "id": "2026-12-11-followup2230",
+   "date": "2026-12-11",
+   "time": "22:30",
+   "title": "Claude 寄出：追問信 7 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 7
+  },
+  {
+   "id": "2026-12-11-send2305",
+   "date": "2026-12-11",
+   "time": "23:05",
+   "title": "Claude 寄出：第 12 批美東＋美中、第 13 批糖城 8 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-15-batch12.md",
+    "sales/outreach/outbox/2026-12-17-batch13.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 8
+  },
+  {
+   "id": "2026-12-12-send0140",
+   "date": "2026-12-12",
+   "time": "01:40",
+   "title": "Claude 寄出：第 12 批爾灣、第 13 批舊金山／拉斯維加斯 5 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-15-batch12.md",
+    "sales/outreach/outbox/2026-12-17-batch13.md",
+    "sales/outreach/回信範本.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 5
   },
   {
    "id": "2026-12-12-video",
@@ -2009,19 +2046,6 @@
    "note": "接受的人傳第一則訊息（不放連結），7 天後只追一次；大公司的業務員用「介紹夥伴」說法。記在 linkedin.csv。每週合計 ≤100；出現邀請上限或驗證就停一週"
   },
   {
-   "id": "2026-12-14-outreach",
-   "date": "2026-12-14",
-   "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 ≤30 封）",
-   "who": "你",
-   "cat": "開發",
-   "files": [
-    "sales/outreach/README.md",
-    "sales/outreach/leads.csv"
-   ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
-  },
-  {
    "id": "2026-12-15-video",
    "date": "2026-12-15",
    "time": "08:31",
@@ -2047,19 +2071,6 @@
    "note": "接受的人傳第一則訊息（不放連結），7 天後只追一次；大公司的業務員用「介紹夥伴」說法。記在 linkedin.csv。每週合計 ≤100；出現邀請上限或驗證就停一週"
   },
   {
-   "id": "2026-12-15-outreach",
-   "date": "2026-12-15",
-   "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
-   "who": "你",
-   "cat": "開發",
-   "files": [
-    "sales/outreach/README.md",
-    "sales/outreach/leads.csv"
-   ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
-  },
-  {
    "id": "2026-12-15-post",
    "date": "2026-12-15",
    "time": "22:00",
@@ -2070,6 +2081,45 @@
     "sales/substack/posts/07-google-profile-and-website.md"
    ],
    "note": "已用 Schedule 排在台灣 22:00（美東早上 9 點）的話不用做事；發出後看一眼有沒有上線"
+  },
+  {
+   "id": "2026-12-15-followup2230",
+   "date": "2026-12-15",
+   "time": "22:30",
+   "title": "Claude 寄出：追問信 2 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 2
+  },
+  {
+   "id": "2026-12-15-followup2240",
+   "date": "2026-12-15",
+   "time": "22:40",
+   "title": "Claude 寄出：追問信 2 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 2
+  },
+  {
+   "id": "2026-12-16-followup0310",
+   "date": "2026-12-16",
+   "time": "03:10",
+   "title": "Claude 寄出：追問信 12 封",
+   "who": "Claude",
+   "cat": "開發",
+   "files": [
+    "sales/outreach/outbox/2026-12-followups.md"
+   ],
+   "note": "Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude",
+   "emails": 12
   },
   {
    "id": "2026-12-16-video",
@@ -2100,14 +2150,14 @@
    "id": "2026-12-16-outreach",
    "date": "2026-12-16",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-17-video",
@@ -2138,14 +2188,14 @@
    "id": "2026-12-17-outreach",
    "date": "2026-12-17",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-18-video",
@@ -2209,14 +2259,14 @@
    "id": "2026-12-18-outreach",
    "date": "2026-12-18",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-18-post",
@@ -2320,14 +2370,14 @@
    "id": "2026-12-21-outreach",
    "date": "2026-12-21",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-22-video",
@@ -2358,14 +2408,14 @@
    "id": "2026-12-22-outreach",
    "date": "2026-12-22",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-22-post",
@@ -2422,14 +2472,14 @@
    "id": "2026-12-23-outreach",
    "date": "2026-12-23",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-23-gate",
@@ -2475,14 +2525,14 @@
    "id": "2026-12-24-outreach",
    "date": "2026-12-24",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-25-video",
@@ -2509,23 +2559,24 @@
     "sales/substack/README.md",
     "sales/行銷計畫.md"
    ],
-   "note": "這週要排：TikTok 6 支；小紅書 7 篇（README 的稿只排到 12/7，之後的要先請 Claude 寫）；Substack Notes（28 則 12/21 發完，之後的要先請 Claude 寫）。另外每週 1 篇「代做網站」內容（虛構範例店），TikTok／小紅書／Pinterest 各一"
+   "note": "這週要排：TikTok 7 支；小紅書 7 篇（README 的稿只排到 12/7，之後的要先請 Claude 寫）；Substack Notes（28 則 12/21 發完，之後的要先請 Claude 寫）。另外每週 1 篇「代做網站」內容（虛構範例店），TikTok／小紅書／Pinterest 各一"
   },
   {
    "id": "2026-12-25-tiktok",
    "date": "2026-12-25",
    "time": "10:37",
-   "title": "TikTok 預排下週 6 支（12/28（一）～1/2（六））",
+   "title": "TikTok 預排下週 7 支（12/28（一）～1/3（日））",
    "who": "擴充功能",
    "cat": "影片",
-   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/videos/發片時程.md，在電腦版 TikTok Studio 預排下面 6 支影片（台灣時間）。影片檔要我拖進上傳框，每支開始前告訴我檔名，等我說好再填。說明文字一字不改貼上，加一首平台內建音樂並把音量調低。不要改帳號設定，遇到驗證就停下來問。每排好一支回報一行。\n\n1. 12/28（一） 08:00　t-motion-saas.mp4（SaaS Launch Page Motion Edition 模板展示）\n說明文字：\nAnimated SaaS launch page template with WebGL hero, scroll story and pricing animation built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #saas #landingpage #webanimation #webgl #multilingualwebsite\n\n2. 12/29（二） 08:00　t-motion-portfolio.mp4（Creative Portfolio Motion Edition 模板展示）\n說明文字：\nAnimated creative portfolio template with letter assembly, cursor previews and flow-field canvas built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #portfoliowebsite #creativeportfolio #webanimation #motiondesign #multilingualwebsite\n\n3. 12/30（三） 08:00　t-motion-restaurant.mp4（Fine Dining Motion Edition 模板展示）\n說明文字：\nAnimated fine-dining website template with ember particles, course scrollytelling and iris reveals built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #finedining #restaurantwebsite #webanimation #chefsofinstagram #multilingualwebsite\n\n4. 12/31（四） 08:00　t-motion-wedding.mp4（Wedding Website Motion Edition 模板展示）\n說明文字：\nAnimated wedding website template with envelope intro, drawn story path and flip countdown built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #weddingwebsite #weddingrsvp #webanimation #weddinginvitation #multilingualwebsite\n\n5. 1/1（五） 08:00　t-motion-realestate.mp4（Luxury Residences Motion Edition 模板展示）\n說明文字：\nAnimated luxury-residences website template with self-drawing facade, pinned floor plan and map pin drops built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #luxuryrealestate #realestatewebsite #webanimation #propertymarketing #multilingualwebsite\n\n6. 1/2（六） 08:00　t-dental.mp4（Dental Clinic Forest Edition 模板展示（牙醫第二款「森林診間」））\n說明文字：\nDental Clinic website template, Forest Edition: our second dental style, with first-visit steps, dentist profiles and a \"Today\" hours board that updates itself.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #dentalwebsite #dentistwebsite #dentalclinic #clinicwebsite #multilingualwebsite",
+   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/videos/發片時程.md，在電腦版 TikTok Studio 預排下面 7 支影片（台灣時間）。影片檔要我拖進上傳框，每支開始前告訴我檔名，等我說好再填。說明文字一字不改貼上，加一首平台內建音樂並把音量調低。不要改帳號設定，遇到驗證就停下來問。每排好一支回報一行。\n\n1. 12/28（一） 08:00　t-motion-saas.mp4（SaaS Launch Page Motion Edition 模板展示）\n說明文字：\nAnimated SaaS launch page template with WebGL hero, scroll story and pricing animation built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #saas #landingpage #webanimation #webgl #multilingualwebsite\n\n2. 12/29（二） 08:00　t-motion-portfolio.mp4（Creative Portfolio Motion Edition 模板展示）\n說明文字：\nAnimated creative portfolio template with letter assembly, cursor previews and flow-field canvas built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #portfoliowebsite #creativeportfolio #webanimation #motiondesign #multilingualwebsite\n\n3. 12/30（三） 08:00　t-motion-restaurant.mp4（Fine Dining Motion Edition 模板展示）\n說明文字：\nAnimated fine-dining website template with ember particles, course scrollytelling and iris reveals built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #finedining #restaurantwebsite #webanimation #chefsofinstagram #multilingualwebsite\n\n4. 12/31（四） 08:00　t-motion-wedding.mp4（Wedding Website Motion Edition 模板展示）\n說明文字：\nAnimated wedding website template with envelope intro, drawn story path and flip countdown built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #weddingwebsite #weddingrsvp #webanimation #weddinginvitation #multilingualwebsite\n\n5. 1/1（五） 08:00　t-motion-realestate.mp4（Luxury Residences Motion Edition 模板展示）\n說明文字：\nAnimated luxury-residences website template with self-drawing facade, pinned floor plan and map pin drops built in.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. Pure HTML/CSS/JS, no libraries. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #luxuryrealestate #realestatewebsite #webanimation #propertymarketing #multilingualwebsite\n\n6. 1/2（六） 08:00　t-dental.mp4（Dental Clinic Forest Edition 模板展示（牙醫第二款「森林診間」））\n說明文字：\nDental Clinic website template, Forest Edition: our second dental style, with first-visit steps, dentist profiles and a \"Today\" hours board that updates itself.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #dentalwebsite #dentistwebsite #dentalclinic #clinicwebsite #multilingualwebsite\n\n7. 1/3（日） 08:00　t-tcm.mp4（Acupuncture & TCM Clinic 模板展示（中醫／針灸診所））\n說明文字：\nAcupuncture & TCM clinic website template: a four-step first visit, practitioner profiles and a weekly schedule with a \"Today\" board that updates itself.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #acupuncture #acupuncturist #tcm #clinicwebsite #multilingualwebsite",
    "files": [
     "sales/videos/t-motion-saas.mp4",
     "sales/videos/t-motion-portfolio.mp4",
     "sales/videos/t-motion-restaurant.mp4",
     "sales/videos/t-motion-wedding.mp4",
     "sales/videos/t-motion-realestate.mp4",
-    "sales/videos/t-dental.mp4"
+    "sales/videos/t-dental.mp4",
+    "sales/videos/t-tcm.mp4"
    ]
   },
   {
@@ -2545,14 +2596,14 @@
    "id": "2026-12-25-outreach",
    "date": "2026-12-25",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-26-video",
@@ -2644,14 +2695,14 @@
    "id": "2026-12-28-outreach",
    "date": "2026-12-28",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-29-video",
@@ -2682,14 +2733,14 @@
    "id": "2026-12-29-outreach",
    "date": "2026-12-29",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-30-video",
@@ -2720,14 +2771,14 @@
    "id": "2026-12-30-outreach",
    "date": "2026-12-30",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2026-12-31-video",
@@ -2758,14 +2809,14 @@
    "id": "2026-12-31-outreach",
    "date": "2026-12-31",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-01-video",
@@ -2792,7 +2843,21 @@
     "sales/substack/README.md",
     "sales/行銷計畫.md"
    ],
-   "note": "這週要排：小紅書 7 篇（README 的稿只排到 12/7，之後的要先請 Claude 寫）；Substack Notes（28 則 12/21 發完，之後的要先請 Claude 寫）；短影片（已做好的 1/2 發完，之後的要先做）。另外每週 1 篇「代做網站」內容（虛構範例店），TikTok／小紅書／Pinterest 各一"
+   "note": "這週要排：TikTok 3 支；小紅書 7 篇（README 的稿只排到 12/7，之後的要先請 Claude 寫）；Substack Notes（28 則 12/21 發完，之後的要先請 Claude 寫）。另外每週 1 篇「代做網站」內容（虛構範例店），TikTok／小紅書／Pinterest 各一"
+  },
+  {
+   "id": "2027-01-01-tiktok",
+   "date": "2027-01-01",
+   "time": "10:37",
+   "title": "TikTok 預排下週 3 支（1/4（一）～1/6（三））",
+   "who": "擴充功能",
+   "cat": "影片",
+   "prompt": "照 https://github.com/a0955072107-bit/-/blob/main/sales/videos/發片時程.md，在電腦版 TikTok Studio 預排下面 3 支影片（台灣時間）。影片檔要我拖進上傳框，每支開始前告訴我檔名，等我說好再填。說明文字一字不改貼上，加一首平台內建音樂並把音量調低。不要改帳號設定，遇到驗證就停下來問。每排好一支回報一行。\n\n1. 1/4（一） 08:00　t-canton.mp4（Cantonese Restaurant 模板展示（粵菜館，餐廳第二款））\n說明文字：\nCantonese restaurant website template: the full menu in tabs with Chinese and English dish names, banquets and catering, and a pickup order form.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #restaurantwebsite #chineserestaurant #cantonesefood #restaurantowner #multilingualwebsite\n\n2. 1/5（二） 08:00　t-hair.mp4（Hair Studio 模板展示（髮型沙龍，美髮第二款））\n說明文字：\nHair studio website template: a price list in large type, stylists with their own booking buttons and a lookbook you can swipe.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #hairsalon #hairstylist #salonwebsite #salonowner #multilingualwebsite\n\n3. 1/6（三） 08:00　t-tutor.mp4（Learning Center 模板展示（補習班第二款「年級選擇器」））\n說明文字：\nLearning center website template: classes and tuition filtered by grade, a three-step \"assessment, plan, weekly update\" section and the year's calendar.\nShips in English, Chinese (Traditional & Simplified) and Japanese, switchable in one tap. No monthly fees, you own the files.\n\n#websitetemplate #smallbusiness #tutoring #tutoringcenter #learningcenter #afterschool #multilingualwebsite",
+   "files": [
+    "sales/videos/t-canton.mp4",
+    "sales/videos/t-hair.mp4",
+    "sales/videos/t-tutor.mp4"
+   ]
   },
   {
    "id": "2027-01-01-linkedin",
@@ -2811,14 +2876,14 @@
    "id": "2027-01-01-outreach",
    "date": "2027-01-01",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-02-video",
@@ -2830,6 +2895,18 @@
    "prompt": "到 TikTok 和 YouTube Shorts，找今天 08:00 發出的影片（t-dental.mp4，Dental Clinic Forest Edition 模板展示（牙醫第二款「森林診間」）），留言貼上下面這段，然後把這則留言置頂：\nTemplate & live demo: https://polyglotpages.gumroad.com/l/dental-clinic-forest-template",
    "files": [
     "sales/videos/t-dental.txt"
+   ]
+  },
+  {
+   "id": "2027-01-03-video",
+   "date": "2027-01-03",
+   "time": "08:31",
+   "title": "影片置頂留言：Acupuncture & TCM Clinic 模板展示（中醫／針灸診所）",
+   "who": "擴充功能",
+   "cat": "影片",
+   "prompt": "到 TikTok 和 YouTube Shorts，找今天 08:00 發出的影片（t-tcm.mp4，Acupuncture & TCM Clinic 模板展示（中醫／針灸診所）），留言貼上下面這段，然後把這則留言置頂：\nTemplate & live demo: https://polyglotpages.gumroad.com/l/tcm-acupuncture-clinic-template",
+   "files": [
+    "sales/videos/t-tcm.txt"
    ]
   },
   {
@@ -2845,6 +2922,18 @@
     "templates/SPEC.md"
    ],
    "note": "PR 合併後，週一照上架文案上架這 1 款"
+  },
+  {
+   "id": "2027-01-04-video",
+   "date": "2027-01-04",
+   "time": "08:31",
+   "title": "影片置頂留言：Cantonese Restaurant 模板展示（粵菜館，餐廳第二款）",
+   "who": "擴充功能",
+   "cat": "影片",
+   "prompt": "到 TikTok 和 YouTube Shorts，找今天 08:00 發出的影片（t-canton.mp4，Cantonese Restaurant 模板展示（粵菜館，餐廳第二款）），留言貼上下面這段，然後把這則留言置頂：\nTemplate & live demo: https://polyglotpages.gumroad.com/l/cantonese-restaurant-template",
+   "files": [
+    "sales/videos/t-canton.txt"
+   ]
   },
   {
    "id": "2027-01-04-weekly",
@@ -2886,14 +2975,26 @@
    "id": "2027-01-04-outreach",
    "date": "2027-01-04",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
+  },
+  {
+   "id": "2027-01-05-video",
+   "date": "2027-01-05",
+   "time": "08:31",
+   "title": "影片置頂留言：Hair Studio 模板展示（髮型沙龍，美髮第二款）",
+   "who": "擴充功能",
+   "cat": "影片",
+   "prompt": "到 TikTok 和 YouTube Shorts，找今天 08:00 發出的影片（t-hair.mp4，Hair Studio 模板展示（髮型沙龍，美髮第二款）），留言貼上下面這段，然後把這則留言置頂：\nTemplate & live demo: https://polyglotpages.gumroad.com/l/hair-studio-template",
+   "files": [
+    "sales/videos/t-hair.txt"
+   ]
   },
   {
    "id": "2027-01-05-linkedin",
@@ -2912,14 +3013,26 @@
    "id": "2027-01-05-outreach",
    "date": "2027-01-05",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
+  },
+  {
+   "id": "2027-01-06-video",
+   "date": "2027-01-06",
+   "time": "08:31",
+   "title": "影片置頂留言：Learning Center 模板展示（補習班第二款「年級選擇器」）",
+   "who": "擴充功能",
+   "cat": "影片",
+   "prompt": "到 TikTok 和 YouTube Shorts，找今天 08:00 發出的影片（t-tutor.mp4，Learning Center 模板展示（補習班第二款「年級選擇器」）），留言貼上下面這段，然後把這則留言置頂：\nTemplate & live demo: https://polyglotpages.gumroad.com/l/tutoring-center-template",
+   "files": [
+    "sales/videos/t-tutor.txt"
+   ]
   },
   {
    "id": "2027-01-06-linkedin",
@@ -2938,14 +3051,14 @@
    "id": "2027-01-06-outreach",
    "date": "2027-01-06",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-07-linkedin",
@@ -2964,14 +3077,14 @@
    "id": "2027-01-07-outreach",
    "date": "2027-01-07",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-08-friday",
@@ -3005,14 +3118,14 @@
    "id": "2027-01-08-outreach",
    "date": "2027-01-08",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-10-template",
@@ -3068,14 +3181,14 @@
    "id": "2027-01-11-outreach",
    "date": "2027-01-11",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-12-linkedin",
@@ -3094,14 +3207,14 @@
    "id": "2027-01-12-outreach",
    "date": "2027-01-12",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-13-linkedin",
@@ -3120,14 +3233,14 @@
    "id": "2027-01-13-outreach",
    "date": "2027-01-13",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-14-linkedin",
@@ -3146,14 +3259,14 @@
    "id": "2027-01-14-outreach",
    "date": "2027-01-14",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-15-friday",
@@ -3187,14 +3300,14 @@
    "id": "2027-01-15-outreach",
    "date": "2027-01-15",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-17-template",
@@ -3250,14 +3363,14 @@
    "id": "2027-01-18-outreach",
    "date": "2027-01-18",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-19-linkedin",
@@ -3276,14 +3389,14 @@
    "id": "2027-01-19-outreach",
    "date": "2027-01-19",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-20-linkedin",
@@ -3302,14 +3415,14 @@
    "id": "2027-01-20-outreach",
    "date": "2027-01-20",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-21-linkedin",
@@ -3328,14 +3441,14 @@
    "id": "2027-01-21-outreach",
    "date": "2027-01-21",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-22-friday",
@@ -3369,14 +3482,14 @@
    "id": "2027-01-22-outreach",
    "date": "2027-01-22",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-22-growth",
@@ -3446,14 +3559,14 @@
    "id": "2027-01-25-outreach",
    "date": "2027-01-25",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-26-linkedin",
@@ -3472,14 +3585,14 @@
    "id": "2027-01-26-outreach",
    "date": "2027-01-26",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-27-linkedin",
@@ -3498,14 +3611,14 @@
    "id": "2027-01-27-outreach",
    "date": "2027-01-27",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-28-linkedin",
@@ -3524,14 +3637,14 @@
    "id": "2027-01-28-outreach",
    "date": "2027-01-28",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-29-friday",
@@ -3565,14 +3678,14 @@
    "id": "2027-01-29-outreach",
    "date": "2027-01-29",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-01-31-template",
@@ -3628,14 +3741,14 @@
    "id": "2027-02-01-outreach",
    "date": "2027-02-01",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-02-linkedin",
@@ -3654,14 +3767,14 @@
    "id": "2027-02-02-outreach",
    "date": "2027-02-02",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-03-linkedin",
@@ -3680,14 +3793,14 @@
    "id": "2027-02-03-outreach",
    "date": "2027-02-03",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-04-linkedin",
@@ -3706,14 +3819,14 @@
    "id": "2027-02-04-outreach",
    "date": "2027-02-04",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-05-friday",
@@ -3747,14 +3860,14 @@
    "id": "2027-02-05-outreach",
    "date": "2027-02-05",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-07-template",
@@ -3810,14 +3923,14 @@
    "id": "2027-02-08-outreach",
    "date": "2027-02-08",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-09-linkedin",
@@ -3836,14 +3949,14 @@
    "id": "2027-02-09-outreach",
    "date": "2027-02-09",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-10-linkedin",
@@ -3862,14 +3975,14 @@
    "id": "2027-02-10-outreach",
    "date": "2027-02-10",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-11-linkedin",
@@ -3888,14 +4001,14 @@
    "id": "2027-02-11-outreach",
    "date": "2027-02-11",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-12-friday",
@@ -3929,14 +4042,14 @@
    "id": "2027-02-12-outreach",
    "date": "2027-02-12",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-14-template",
@@ -3992,14 +4105,14 @@
    "id": "2027-02-15-outreach",
    "date": "2027-02-15",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-16-linkedin",
@@ -4018,14 +4131,14 @@
    "id": "2027-02-16-outreach",
    "date": "2027-02-16",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-17-linkedin",
@@ -4044,14 +4157,14 @@
    "id": "2027-02-17-outreach",
    "date": "2027-02-17",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-18-linkedin",
@@ -4070,14 +4183,14 @@
    "id": "2027-02-18-outreach",
    "date": "2027-02-18",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-19-friday",
@@ -4111,14 +4224,14 @@
    "id": "2027-02-19-outreach",
    "date": "2027-02-19",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-21-template",
@@ -4188,14 +4301,14 @@
    "id": "2027-02-22-outreach",
    "date": "2027-02-22",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-23-linkedin",
@@ -4214,14 +4327,14 @@
    "id": "2027-02-23-outreach",
    "date": "2027-02-23",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-24-linkedin",
@@ -4240,14 +4353,14 @@
    "id": "2027-02-24-outreach",
    "date": "2027-02-24",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-25-linkedin",
@@ -4266,14 +4379,14 @@
    "id": "2027-02-25-outreach",
    "date": "2027-02-25",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-26-friday",
@@ -4307,14 +4420,14 @@
    "id": "2027-02-26-outreach",
    "date": "2027-02-26",
    "time": "13:07",
-   "title": "排今天的開發信＋追問信（24 小時內合計 40～50 封）",
+   "title": "看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 40～50 封）",
    "who": "你",
    "cat": "開發",
    "files": [
     "sales/outreach/README.md",
     "sales/outreach/leads.csv"
    ],
-   "note": "追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。排追問前先看收件匣；寄完把數字加到「開發」頁"
+   "note": "12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；表單（一天 10～15）、IG（一天 ≤3）另計"
   },
   {
    "id": "2027-02-28-template",

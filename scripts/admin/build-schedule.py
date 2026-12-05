@@ -261,23 +261,27 @@ for day, t, label, n, fs in SENDS:
         note='已在 Gmail 排好，不用做事。起床後看收件匣：有回信照 sales/outreach/回信範本.md 當天回；有退信告訴 Claude',
         files=[OB + f for f in fs] + ['sales/outreach/回信範本.md'], key='send', emails=n)
 
-# 第 10 批（新行業：會計、保險、移民律師、地產）：12/8 排，12/9 晚上～12/10 凌晨寄
-add(dt.date(2026, 12, 8), '09:43', '排第 10 批開發信 12 封（紐約 6、加州＋華盛頓州 6）', '擴充功能', '開發',
-    prompt=(f'照 {GH}{OB}2026-12-09-batch10.md，在品牌 Gmail 用「排定傳送時間」排這批 12 封：紐約 6 封從台灣 12/9（三）22:30 起、'
-            '加州＋華盛頓州 6 封從台灣 12/10（四）02:00 起，每 5 分鐘一封。標題和內文一字不改，確認信件最下面有簽名的地址。'
-            '用元素定位、按之前先截圖；第 1 封排好先停下來給我看；畫面出現「已寄出」立刻停下來告訴我。'),
-    files=[OB + '2026-12-09-batch10.md'], key='batch10', note='12/8 起上限 30 封；跟追問信合計不要超過')
-for day, t, label, n in ((dt.date(2026, 12, 9), '22:30', '第 10 批紐約', 6), (dt.date(2026, 12, 10), '02:00', '第 10 批加州＋華盛頓州', 6)):
-    add(day, t, f'Gmail 自動寄出：{label} {n} 封', '自動', '開發',
-        note='12/8 排好的話不用做事。起床後看收件匣：有回信照 sales/outreach/回信範本.md 當天回；有退信告訴 Claude',
-        files=[OB + '2026-12-09-batch10.md', 'sales/outreach/回信範本.md'], key='send', emails=n)
+# 12/5 起：開發信和追問信都由 Claude 從品牌信箱直接寄（使用者 12/5 決定），使用者不用再排
+CLAUDE_FROM = dt.date(2026, 12, 5)
+CLAUDE_NOTE = 'Claude 直接從品牌信箱寄，你不用排、也不要自己排（免得重複）。起床後看收件匣：有回信照 sales/outreach/回信範本.md 回，或告訴 Claude'
+CLAUDE_SENDS = [
+    (dt.date(2026, 12, 9), '22:30', '第 10 批紐約', 6, ['2026-12-09-batch10.md']),
+    (dt.date(2026, 12, 10), '02:00', '第 10 批加州＋華盛頓州', 6, ['2026-12-09-batch10.md']),
+    (dt.date(2026, 12, 10), '22:30', '第 11 批紐約', 3, ['2026-12-11-batch11.md']),
+    (dt.date(2026, 12, 11), '01:30', '第 11 批西岸', 10, ['2026-12-11-batch11.md']),
+    (dt.date(2026, 12, 11), '23:05', '第 12 批美東＋美中、第 13 批糖城', 8, ['2026-12-15-batch12.md', '2026-12-17-batch13.md']),
+    (dt.date(2026, 12, 12), '01:40', '第 12 批爾灣、第 13 批舊金山／拉斯維加斯', 5, ['2026-12-15-batch12.md', '2026-12-17-batch13.md']),
+]
+for day, t, label, n, fs in CLAUDE_SENDS:
+    add(day, t, f'Claude 寄出：{label} {n} 封', 'Claude', '開發', note=CLAUDE_NOTE,
+        files=[OB + f for f in fs] + ['sales/outreach/回信範本.md'], key='send' + t.replace(':', ''), emails=n)
 
 
 # 追問信：2026-12-followups.md 每一組的「台灣 M/D（週）HH:MM …（N 封）」和下一行「> M/D … 排」
 def parse_followups():
     text = (SALES / 'outreach' / 'outbox' / '2026-12-followups.md').read_text(encoding='utf-8')
     out = []
-    for m in re.finditer(r'^#{2,3} 台灣 (\d+)/(\d+)（.）(\d\d:\d\d)[^\n]*（(\d+) 封）\n> (\d+)/(\d+)', text, re.M):
+    for m in re.finditer(r'^#{2,3} 台灣 (\d+)/(\d+)（.）(\d\d:\d\d)[^\n]*?（(\d+) 封）[^\n]*\n> (\d+)/(\d+)', text, re.M):
         send = dt.date(2026, int(m[1]), int(m[2]))
         on = dt.date(2026, int(m[5]), int(m[6]))
         moved = None
@@ -300,6 +304,11 @@ for on, groups in sorted(by_on.items()):
     for g in groups:
         if g['moved']:
             note += f'。注意：總表寫「{g["moved"].month}/{g["moved"].day} 早上排」，但這組台灣 {md(g["send"])} {g["time"]} 就要寄，所以放在今天；請跟 Claude 確認'
+    if min(g['send'] for g in groups) >= CLAUDE_FROM:
+        for g in groups:
+            add(g['send'], g['time'], f'Claude 寄出：追問信 {g["n"]} 封', 'Claude', '開發', note=CLAUDE_NOTE,
+                files=[OB + '2026-12-followups.md'], key=f'followup{g["time"].replace(":", "")}', emails=g['n'])
+        continue
     add(on, '09:33', f'排追問信 {n} 封（台灣 {when} 寄）', '擴充功能', '開發',
         prompt=(f'照 {GH}{OB}2026-12-followups.md 排追問信：{names}。'
                 '先看 Gmail 收件匣，對方已經回信（包括說不用了）、退信、或自動回覆說換信箱的，跳過並告訴我。'
@@ -330,9 +339,9 @@ d = DATED_TO + dt.timedelta(days=1)
 while d <= END:
     if d.weekday() < 5:
         cap = '≤30 封' if d < dt.date(2026, 12, 15) else '40～50 封'
-        add(d, '13:07', f'排今天的開發信＋追問信（24 小時內合計 {cap}）', '你', '開發',
-            note=('追問信約佔一半，新開發信大約是上限的一半；前提是沒有 Gmail 警告、退信率 <2%。表單（一天 10～15）、IG（一天 ≤3）另計。'
-                  '排追問前先看收件匣；寄完把數字加到「開發」頁'),
+        add(d, '13:07', f'看收件匣回信（開發信＋追問由 Claude 寄，24 小時內合計 {cap}）', '你', '開發',
+            note=('12/5 起開發信和追問信由 Claude 找名單、審查後直接寄，你不用排。你只要看收件匣：有回信照回信範本回或告訴 Claude；'
+                  '表單（一天 10～15）、IG（一天 ≤3）另計'),
             files=['sales/outreach/README.md', 'sales/outreach/leads.csv'], key='outreach')
     d += dt.timedelta(days=1)
 
@@ -467,7 +476,7 @@ MILESTONES = [
     ('2026-12-01', 'Email 暖身上限 20 封／天（含追問）'),
     ('2026-12-03', '日文版短影片（19:00 發）'),
     ('2026-12-07', '小紅書每天 1 篇、Substack Notes 已排到今天（之後每週五排下一週）'),
-    ('2026-12-08', 'Email 暖身上限 30 封／天；排第 10 批（新行業 12 封）'),
+    ('2026-12-08', 'Email 暖身上限 30 封／天；第 10 批（新行業 12 封）12/9 起由 Claude 寄'),
     ('2026-12-09', '數據檢討（A/B 只檢查資料，不用來定價）'),
     ('2026-12-12', '提早警訊：回覆率 <1% 就先改開發信開頭'),
     ('2026-12-15', 'Email 暖身上限 40～50 封／天（沒有 Gmail 警告、退信率 <2% 才加）'),
