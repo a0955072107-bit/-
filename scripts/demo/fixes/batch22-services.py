@@ -1,7 +1,7 @@
 """第 22 批（L0212～L0217，美國）預覽修正：服務卡只放對方官網列的服務。
 用法：python3 scripts/demo/fixes/batch22-services.py [slug ...]。重跑 make-demo 後要再跑一次。
 服務出處（12/5 查官網）：Dr. Yan Chen 針灸、拔罐、艾灸、精油、按摩；All Natural 針灸、中藥；Zhao 針灸、中藥、穴位按壓、艾灸、拔罐；
-Balance Art 針灸、中藥、拔罐、按摩、美容針灸、助孕；Dr. Xu 針灸、美容針灸、中藥、按摩等；Kong 只列適應症 → 只放針灸。
+Balance Art 針灸、中藥、拔罐、按摩、美容針灸、助孕；Dr. Xu 針灸、美容針灸、中藥、按摩等；Kong 針灸、中藥（Chinese Herbal Medicine 頁）。
 """
 import pathlib, re, sys
 import opencc
@@ -39,7 +39,6 @@ CLINIC = {
         ('Wellness visits', '日常養生'): None,
     },
     'kong-s-acupuncture-oriental-medicine-keller': {
-        ('Chinese herbal medicine', '中藥調理'): None,
         ('Cupping', '拔罐'): None,
         ('Tui na massage', '推拿'): None,
         ('Pain and sports care', '痠痛與運動傷害'): None,
