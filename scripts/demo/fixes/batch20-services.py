@@ -1,7 +1,7 @@
 """第 20 批（L0200～L0205，美國）預覽修正：服務卡只放對方官網列的服務。
 用法：python3 scripts/demo/fixes/batch20-services.py [slug ...]。重跑 make-demo 後要再跑一次。
-服務出處（12/5 查官網）：TCL 只寫針灸；Mason（Dr. Yang）中藥、臉部回春、痠痛、婦科等；Yangming 針灸、艾灸、拔罐、中藥、刮痧、美容針灸；
-AHWC 針灸、中藥、拔罐、按摩、刮痧、臉部回春；China Spring 針灸、中藥、拔罐刮痧、艾灸、推拿、美容針灸；Dr. Wang（Fitchburg）只寫針灸。
+服務出處（12/5 查官網）：TCL 針灸、拔罐；Mason（Dr. Yang）中藥、臉部回春、痠痛、婦科等；Yangming 針灸、艾灸、拔罐、中藥、刮痧、美容針灸；
+AHWC 針灸、中藥、拔罐、按摩、刮痧、臉部回春；China Spring 針灸、中藥、拔罐刮痧、艾灸、推拿、美容針灸；Dr. Wang（Fitchburg）Services 頁：針灸、推拿、中藥、刮痧、拔罐、耳穴、營養。
 """
 import pathlib, re, sys
 import opencc
@@ -12,7 +12,6 @@ TW2SP = opencc.OpenCC('tw2sp')
 CLINIC = {
     'tcl-acupuncture-wellness-center-pittsburgh': {
         ('Chinese herbal medicine', '中藥調理'): None,
-        ('Cupping', '拔罐'): None,
         ('Tui na massage', '推拿'): None,
         ('Pain and sports care', '痠痛與運動傷害'): None,
         ('Wellness visits', '日常養生'): None,
@@ -37,14 +36,11 @@ CLINIC = {
         ('Wellness visits', '日常養生'): ('Cosmetic acupuncture', 'Facial acupuncture, explained before your session.', '美容針灸', '臉部針灸，治療前先說明。'),
     },
     'dr-wang-s-acupuncture-clinic-fitchburg': {
-        ('Chinese herbal medicine', '中藥調理'): None,
-        ('Cupping', '拔罐'): None,
-        ('Tui na massage', '推拿'): None,
-        ('Pain and sports care', '痠痛與運動傷害'): None,
+        ('Pain and sports care', '痠痛與運動傷害'): ('Gua sha', 'Gua sha alongside acupuncture, explained before your session.', '刮痧', '搭配針灸的刮痧，治療前先說明。'),
         ('Wellness visits', '日常養生'): None,
     },
 }
-TEXT = {'yangming-acupuncture-louisville': {'en': [('Often combined with acupuncture or massage during the same visit.', 'Often combined with acupuncture during the same visit.')], 'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸安排在同一次療程。')]}}
+TEXT = {'yangming-acupuncture-louisville': {'en': [('Often combined with acupuncture or massage during the same visit.', 'Often combined with acupuncture during the same visit.')], 'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸安排在同一次療程。')]}, 'tcl-acupuncture-wellness-center-pittsburgh': {'en': [('Often combined with acupuncture or massage during the same visit.', 'Often combined with acupuncture during the same visit.')], 'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸安排在同一次療程。')]}, 'acupuncture-herbal-wellness-center-louisville': {'zh-TW': [('常和針灸或推拿安排在同一次療程。', '常和針灸或按摩安排在同一次療程。')]}}
 # 澳紐頁（12/5 查核部）：模板的保險說法是照美國寫的、Yelp 在澳紐少人用 → 改中性說法、只留 Google 地圖
 AUNZ = ()
 AUNZ_TEXT = {
