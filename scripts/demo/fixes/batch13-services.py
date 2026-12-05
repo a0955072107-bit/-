@@ -11,7 +11,7 @@
   另外中文頁尾「過去的案件結果不保證類似的結果」改成「不代表未來會有類似結果」
 - L0161 J. Michael Su：官網 Services 列 fillings、root canals、crowns、bridges、teeth whitening
 - L0162 ACU4U：官網列 acupuncture、herbal medicine、cupping、tui-na → 拿掉底稿的「痠痛與運動傷害」「日常養生」
-- （L0156 Wang、L0160 Christy、L0163 AQure 12/5 查核後不寄，預覽已刪）
+- （L0156 Wang、L0160 Christy、L0163 AQure 12/5 查核後不寄，預覽已刪；L0158 C.H. Wong、L0162 ACU4U 12/5 Google 評論不到 20 則，預覽已刪，腳本會略過）
 - L0154 Baldwin Louie、L0159 Lin Law 的中文名查不到官網出處，leads.csv 店名改成只有英文，預覽中文頁標題也是英文名
 """
 import pathlib, re, sys
@@ -139,4 +139,7 @@ def fix(slug):
 
 if __name__ == '__main__':
     for s in (sys.argv[1:] or list(CLINIC) + list(CONSULTING)):
+        if not (ROOT / 'demos' / s).is_dir():
+            print(f'- {s}：預覽已刪（12/5 評論不到 20 則，不寄），略過')
+            continue
         fix(s)
