@@ -89,6 +89,7 @@ CITY_ZH = {
     'richardson': '理查森', 'plano': '普萊諾', 'dallas': '達拉斯',
     'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北', 'penshurst': '彭斯赫斯特', 'eight mile plains': '八里平原', 'perth': '珀斯', 'shenton park': '申頓公園', 'goodwood': '古德伍德', 'somerton park': '薩默頓公園', 'st georges': '聖喬治', 'adelaide': '阿德雷德', 'austin': '奧斯汀', 'denver': '丹佛', 'lakewood': '雷克伍德', 'scottsdale': '斯科茨代爾', 'edina': '伊代納', 'columbus': '哥倫布', 'raleigh': '羅里',
     'auckland': '奧克蘭',
+    'troy': '特洛伊', 'altamonte springs': '阿爾塔蒙特斯普林斯', 'orlando': '奧蘭多', 'ballwin': '博爾溫', 'ann arbor': '安娜堡', 'huntersville': '杭特斯維爾',
 }
 DAYS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 DAYS_EN3 = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
