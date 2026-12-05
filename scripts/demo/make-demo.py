@@ -71,7 +71,10 @@ EXTRA_CSS = {  # per-template fixes for the banner offset
 TZ = {**{s: 'America/New_York' for s in 'NY NJ CT MA PA MD VA DC GA FL NC SC OH MI RI NH VT ME DE WV IN KY'.split()},
       **{s: 'America/Chicago' for s in 'TX IL MN WI MO IA LA AL MS AR OK KS NE TN ND SD'.split()},
       **{s: 'America/Denver' for s in 'CO UT NM MT WY ID'.split()},
-      'AZ': 'America/Phoenix', 'HI': 'Pacific/Honolulu', 'AK': 'America/Anchorage'}
+      'AZ': 'America/Phoenix', 'HI': 'Pacific/Honolulu', 'AK': 'America/Anchorage',
+      # outside the US: Australian states and New Zealand (state field holds the region code)
+      'NSW': 'Australia/Sydney', 'ACT': 'Australia/Sydney', 'VIC': 'Australia/Melbourne', 'TAS': 'Australia/Hobart',
+      'QLD': 'Australia/Brisbane', 'SA': 'Australia/Adelaide', 'NT': 'Australia/Darwin', 'WA_AU': 'Australia/Perth', 'NZ': 'Pacific/Auckland'}
 CITY_ZH = {
     'flushing': '法拉盛', 'new york': '紐約', 'brooklyn': '布魯克林', 'queens': '皇后區', 'manhattan': '曼哈頓', 'elmhurst': '艾姆赫斯特',
     'los angeles': '洛杉磯', 'san gabriel': '聖蓋博', 'arcadia': '阿凱迪亞', 'alhambra': '阿罕布拉', 'monterey park': '蒙特利公園市',
@@ -83,6 +86,9 @@ CITY_ZH = {
     'daly city': '戴利城', 'san mateo': '聖馬刁', 'millbrae': '密爾布瑞', 'dublin': '都柏林', 'pleasanton': '普萊森頓',
     'seattle': '西雅圖', 'bellevue': '貝爾維尤', 'redmond': '雷德蒙德', 'houston': '休士頓', 'sugar land': '糖城', 'katy': '凱蒂',
     'boston': '波士頓', 'quincy': '昆西', 'chicago': '芝加哥', 'philadelphia': '費城', 'las vegas': '拉斯維加斯',
+    'richardson': '理查森', 'plano': '普萊諾', 'dallas': '達拉斯',
+    'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北',
+    'auckland': '奧克蘭',
 }
 DAYS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 DAYS_EN3 = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
@@ -123,12 +129,23 @@ def parse_address(addr, city):
     m = re.match(r'^(?P<street>.+?),\s*(?P<city>[^,]+?),\s*(?P<state>[A-Z]{2})\.?\s+(?P<zip>\d{5}(?:-\d{4})?)(?:,\s*(?:USA|US|United States))?$', addr)
     if m:
         return m['street'], m['city'], m['state'], m['zip']
+    # Australia: "Unit 5/341 Victoria Ave, Chatswood NSW 2067, Australia"
+    m = re.match(r'^(?P<street>.+?),\s*(?P<city>[^,]+?)\s+(?P<state>NSW|VIC|QLD|SA|TAS|ACT|NT)\s+(?P<zip>\d{4})(?:,\s*Australia)?$', addr)
+    if m:
+        return m['street'], m['city'], m['state'], m['zip']
+    # New Zealand: "1958 Great North Road, Avondale, Auckland 1026, New Zealand"
+    m = re.match(r'^(?P<street>.+?),\s*(?:(?P<suburb>[^,]+?),\s*)?(?P<city>Auckland|Wellington|Christchurch|Hamilton)\s+(?P<zip>\d{4})(?:,\s*New Zealand)?$', addr)
+    if m:
+        street = m['street'] + (f', {m["suburb"]}' if m['suburb'] else '')
+        return street, m['city'], 'NZ', m['zip']
     m = re.search(r',\s*([A-Z]{2})\b', addr)
     return addr, city, (m.group(1) if m else ''), ''
 
 
 def format_phone(raw):
     d = re.sub(r'\D', '', raw or '')
+    if (raw or '').strip().startswith(('+61', '+64')):   # Australia / New Zealand: keep the number as written
+        return raw.strip(), '+' + d
     if len(d) == 11 and d[0] == '1':
         d = d[1:]
     if len(d) == 10:
@@ -394,7 +411,7 @@ def fill(page, lang, slug, variant, lead):
         'J_NAME': jstr(name), 'J_ALT': ('\n  "alternateName": ' + jstr(name_en if (zh and name_zh) else (name_zh or '')) + ',') if name_zh and name_zh != name_en else '',
         'J_DESC': jstr(desc), 'J_TEL': jstr(lead['tel'] or lead['phone']), 'J_MAP': jstr(lead['maps']),
         'J_ADDRESS': json.dumps({'@type': 'PostalAddress', 'streetAddress': lead['street'], 'addressLocality': lead['city'],
-                                 'addressRegion': lead['state'], 'postalCode': lead['zip'], 'addressCountry': 'US'}, ensure_ascii=False),
+                                 'addressRegion': (lead['city'] if lead['state'] == 'NZ' else lead['state']), 'postalCode': lead['zip'], 'addressCountry': lead.get('country', 'US')}, ensure_ascii=False),
         **{k: v for k, v in hours.items() if k.startswith('J_') or k == 'HOURS_JS'},
         **{k: v for k, v in hours.items() if not (k.startswith('J_') or k == 'HOURS_JS')},
     }
@@ -447,7 +464,8 @@ def prepare(row, notes_zh_arg=None):
     address = ' '.join((row.get('address') or '').split())
     lead = dict(name_en=name_en, name_zh=name_zh, street=street, city=city, state=state or '', zip=zipc, address=address,
                 phone=phone, tel=tel, notes_en=notes_en, notes_zh=notes_zh, week=parse_hours(row.get('hours', '')),
-                tz=TZ.get(state, 'America/Los_Angeles'))
+                tz=TZ.get(state, 'America/Los_Angeles'),
+                country=('AU' if state in ('NSW', 'VIC', 'QLD', 'SA', 'TAS', 'ACT', 'NT') else 'NZ' if state == 'NZ' else 'US'))
     lead['maps'] = safe_maps_url(row.get('google_maps_url', ''), address)
     lead['yelp'] = 'https://www.yelp.com/search?' + urllib.parse.urlencode({'find_desc': name_en, 'find_loc': f'{city}, {state}'.strip(', ')})
     return slug, variant, lead
