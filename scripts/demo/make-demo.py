@@ -84,7 +84,7 @@ CITY_ZH = {
     'san francisco': '舊金山', 'oakland': '奧克蘭', 'san jose': '聖荷西', 'cupertino': '庫比蒂諾', 'fremont': '佛利蒙',
     'milpitas': '苗必達', 'sunnyvale': '桑尼維爾', 'santa clara': '聖塔克拉拉', 'mountain view': '山景城', 'palo alto': '帕羅奧圖',
     'daly city': '戴利城', 'san mateo': '聖馬刁', 'millbrae': '密爾布瑞', 'dublin': '都柏林', 'pleasanton': '普萊森頓',
-    'seattle': '西雅圖', 'bellevue': '貝爾維尤', 'redmond': '雷德蒙德', 'houston': '休士頓', 'sugar land': '糖城', 'katy': '凱蒂', 'murrieta': '莫列塔',
+    'seattle': '西雅圖', 'bellevue': '貝爾維尤', 'redmond': '雷德蒙德', 'houston': '休士頓', 'sugar land': '糖城', 'katy': '凱蒂', 'murrieta': '莫列塔', 'georgetown': '喬治城', 'sarasota': '薩拉索塔', 'naples': '那不勒斯', 'apex': '埃佩克斯',
     'boston': '波士頓', 'quincy': '昆西', 'chicago': '芝加哥', 'philadelphia': '費城', 'las vegas': '拉斯維加斯',
     'richardson': '理查森', 'plano': '普萊諾', 'dallas': '達拉斯',
     'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北', 'penshurst': '彭斯赫斯特', 'eight mile plains': '八里平原', 'perth': '珀斯', 'shenton park': '申頓公園', 'goodwood': '古德伍德', 'somerton park': '薩默頓公園', 'st georges': '聖喬治', 'adelaide': '阿德雷德', 'austin': '奧斯汀', 'denver': '丹佛', 'lakewood': '雷克伍德', 'scottsdale': '斯科茨代爾', 'edina': '伊代納', 'columbus': '哥倫布', 'raleigh': '羅里',
