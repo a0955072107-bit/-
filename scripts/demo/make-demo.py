@@ -84,7 +84,7 @@ CITY_ZH = {
     'san francisco': '舊金山', 'oakland': '奧克蘭', 'san jose': '聖荷西', 'cupertino': '庫比蒂諾', 'fremont': '佛利蒙',
     'milpitas': '苗必達', 'sunnyvale': '桑尼維爾', 'santa clara': '聖塔克拉拉', 'mountain view': '山景城', 'palo alto': '帕羅奧圖',
     'daly city': '戴利城', 'san mateo': '聖馬刁', 'millbrae': '密爾布瑞', 'dublin': '都柏林', 'pleasanton': '普萊森頓',
-    'seattle': '西雅圖', 'bellevue': '貝爾維尤', 'redmond': '雷德蒙德', 'houston': '休士頓', 'sugar land': '糖城', 'katy': '凱蒂',
+    'seattle': '西雅圖', 'bellevue': '貝爾維尤', 'redmond': '雷德蒙德', 'houston': '休士頓', 'sugar land': '糖城', 'katy': '凱蒂', 'murrieta': '莫列塔', 'georgetown': '喬治城', 'sarasota': '薩拉索塔', 'naples': '那不勒斯', 'apex': '埃佩克斯', 'coral springs': '珊瑚泉', 'greenacres': '格林艾克斯', 'the woodlands': '伍德蘭茲', 'spring': '史普林', 'arlington': '阿靈頓', 'addison': '艾迪生', 'fort worth': '沃斯堡', 'missouri city': '密蘇里城', 'schaumburg': '紹姆堡', 'acton': '阿克頓', 'santa cruz': '聖塔克魯茲', 'burlington': '伯靈頓', 'san ramon': '聖拉蒙',
     'boston': '波士頓', 'quincy': '昆西', 'chicago': '芝加哥', 'philadelphia': '費城', 'las vegas': '拉斯維加斯',
     'richardson': '理查森', 'plano': '普萊諾', 'dallas': '達拉斯',
     'sydney': '雪梨', 'chatswood': '車士活', 'hurstville': '好市圍', 'melbourne': '墨爾本', 'box hill': '博士山', 'box hill north': '博士山北', 'penshurst': '彭斯赫斯特', 'eight mile plains': '八里平原', 'perth': '珀斯', 'shenton park': '申頓公園', 'goodwood': '古德伍德', 'somerton park': '薩默頓公園', 'st georges': '聖喬治', 'adelaide': '阿德雷德', 'austin': '奧斯汀', 'denver': '丹佛', 'lakewood': '雷克伍德', 'scottsdale': '斯科茨代爾', 'edina': '伊代納', 'columbus': '哥倫布', 'raleigh': '羅里',
@@ -92,7 +92,7 @@ CITY_ZH = {
     'troy': '特洛伊', 'altamonte springs': '阿爾塔蒙特斯普林斯', 'orlando': '奧蘭多', 'ballwin': '博爾溫', 'ann arbor': '安娜堡', 'huntersville': '杭特斯維爾',
     'pittsburgh': '匹茲堡', 'mason': '梅森', 'louisville': '路易斯維爾', 'madison': '麥迪遜', 'fitchburg': '菲奇堡',
     'boca raton': '博卡拉頓', 'south miami': '南邁阿密', 'miami': '邁阿密', 'plainsboro': '普蘭斯伯勒', 'san antonio': '聖安東尼奧', 'kansas city': '堪薩斯城',
-    'west chester': '西徹斯特', 'rockville': '羅克維爾', 'cambridge': '劍橋', 'vienna': '維也納', 'keller': '凱勒', 'tampa': '坦帕', 'milwaukee': '密爾瓦基', 'omaha': '奧馬哈', 'seattle': '西雅圖', 'portland': '波特蘭', 'albany': '奧爾巴尼', 'charlotte': '夏洛特', 'westport': '韋斯特波特', 'naperville': '內珀維爾', 'aurora': '奧羅拉',
+    'west chester': '西徹斯特', 'rockville': '羅克維爾', 'cambridge': '劍橋', 'vienna': '維也納', 'keller': '凱勒', 'tampa': '坦帕', 'milwaukee': '密爾瓦基', 'omaha': '奧馬哈', 'seattle': '西雅圖', 'portland': '波特蘭', 'albany': '奧爾巴尼', 'charlotte': '夏洛特', 'westport': '韋斯特波特', 'naperville': '內珀維爾', 'aurora': '奧羅拉', 'ellicott city': '埃利科特城', 'voorhees': '沃爾希斯', 'durham': '德罕', 'hicksville': '希克斯維爾', 'riverside': '里弗賽德', 'colorado springs': '科羅拉多泉', 'gardena': '加迪納', 'walnut creek': '核桃溪', 'amherst': '阿默斯特', 'university city': '大學城', 'wellington': '威靈頓', 'hamilton': '漢密爾頓', 'moonah': '穆納', 'queanbeyan': '昆比恩', 'southport': '紹斯波特', 'tauranga': '陶朗加', 'east maitland': '東梅特蘭', 'corrimal': '科里馬爾', 'oxenford': '奧克森福德', 'doncaster east': '東唐卡斯特', 'templestowe lower': '下坦普斯托', 'new farm': '新農場', 'hornsby': '霍恩斯比', 'parramatta': '帕拉馬塔', 'albury': '奧伯里', 'vermont': '佛蒙特', 'moonee ponds': '穆尼池', 'west melbourne': '西墨爾本', 'carlton': '卡爾頓', 'goodwood': '古德伍德', 'browns plains': '布朗斯平原', 'dianella': '迪亞內拉', 'epsom': '埃普索姆', 'highland park': '高地公園', 'new lynn': '新林恩', 'sunnybank': '桑尼班克',
 }
 DAYS_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
 DAYS_EN3 = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
@@ -138,7 +138,7 @@ def parse_address(addr, city):
     if m:
         return m['street'], m['city'], m['state'], m['zip']
     # New Zealand: "1958 Great North Road, Avondale, Auckland 1026, New Zealand"
-    m = re.match(r'^(?P<street>.+?),\s*(?:(?P<suburb>[^,]+?),\s*)?(?P<city>Auckland|Wellington|Christchurch|Hamilton)\s+(?P<zip>\d{4})(?:,\s*New Zealand)?$', addr)
+    m = re.match(r'^(?P<street>.+?),\s*(?:(?P<suburb>[^,]+?),\s*)?(?P<city>Auckland|Wellington|Christchurch|Hamilton|Tauranga|Dunedin|Palmerston North|Nelson|Napier|Rotorua)\s+(?P<zip>\d{4})(?:,\s*New Zealand)?$', addr)
     if m:
         street = m['street'] + (f', {m["suburb"]}' if m['suburb'] else '')
         return street, m['city'], 'NZ', m['zip']
