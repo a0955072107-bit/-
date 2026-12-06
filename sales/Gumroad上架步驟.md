@@ -1214,6 +1214,7 @@ Prefer a more information-first layout? See our Clinic template: https://polyglo
 > - 成本／時間：Gumroad Bundle 選兩個既有商品就好，約 15 分鐘，不用新檔案（封面可用兩張縮圖拼一張）。
 > - 風險：兩款單價看起來被打折、單款銷量可能被分走一點；Pinterest／說明裡的連結會多一個要維護。
 > - 建議時機：dental 上架後 2～4 週，看兩款各自有沒有被點擊再決定。**現在先不要上架。**
+> - **12/6 更新：使用者同意上架行業組合包，牙醫改成「診所 3 款 $79」（clinic＋dental＋tcm），見第 14 節。**
 
 ### 4-32. 中醫／針灸診所「本草堂」（11/28 新增）
 
@@ -1475,7 +1476,7 @@ Gumroad 可以建立 **Bundle**，把已上架的商品組合起來賣。如果�
 
 - **Name**：`All 35 Business Website Templates Bundle (English + 繁體 + 简体)`（線上如果已照 11 節改成 `(EN + 中文 + 日本語)`，就維持那個括號，只改數字）
 - **URL**：`website-templates-bundle`（不變）
-- **Price**：`249`（不變；單買合計 $1,365，約 1.8 折；上市優惠 $199）
+- **Price**：`249`（不變；單買合計 $1,365，約 1.8 折；上市優惠 $199）　**→ 12/6 改 $299，見第 14-B 節**
 - **Cover**：用 Canva 把多張封面拼成一張（不用換）
 - **Description**：
 ```
@@ -1731,3 +1732,70 @@ Cancel any time. Your site, domain and files always stay yours.
 客人介紹別的店家來成交，**介紹人得到 $50**，或維護月費免費 3 個月（二選一）。
 - 交件信和維護月費的每月更新信裡都提一次。
 - 用 Gumroad **Affiliates** 功能：給介紹人一個專屬連結，成交後自動分潤。不想用連結的客人，就請新客人下單時寫上介紹人的店名，你手動發獎勵。
+
+---
+
+## 14. 行業組合包＋全套漲價（12/6 使用者同意）
+
+> 12/6 決定：單款 $39 **不動**（0 銷售前看不出漲價效果，等累積約 10 筆銷售或 500 次瀏覽再測 $49）。先做兩件提高每筆金額的事：
+> - **A. 4 個行業組合包**（同行業 2 款 $59、3 款 $79）
+> - **B. 全套 35 款 $249 → $299**
+>
+> 上傳由使用者（或擴充功能）做；下面是步驟。封面已做好：`https://a0955072107-bit.github.io/-/covers/<名稱>-bundle-cover.png`（`scripts/covers/industry-bundles.py` 產生）。
+
+### 14-A. 行業組合包（4 個）
+
+Gumroad：Products → **New product** → 類型選 **Bundle** → 勾選下面的既有商品。子商品有 Standard／Extended 兩個版本時，選 **Standard license**。Category 和單款一樣：Design › UI & Web › HTML。不用上傳新檔案（Bundle 會把子商品的檔案一起給買家）。
+
+| # | Name | URL | 內含（既有商品 URL） | Price | 單買合計 | Cover |
+|---|---|---|---|---|---|---|
+| 1 | `Clinic Website Templates — 3 Styles (EN + 中文 + 日本語)` | `clinic-templates-bundle` | `clinic-website-template`、`dental-clinic-forest-template`、`tcm-acupuncture-clinic-template` | `79` | $117（省 $38） | `clinic-bundle-cover.png` |
+| 2 | `Salon & Barber Website Templates — 3 Styles (EN + 中文 + 日本語)` | `salon-templates-bundle` | `salon-website-template`、`hair-studio-template`、`barbershop-template` | `79` | $117（省 $38） | `salon-bundle-cover.png` |
+| 3 | `Restaurant Website Templates — 2 Styles (EN + 中文 + 日本語)` | `restaurant-templates-bundle` | `restaurant-website-template`、`cantonese-restaurant-template` | `59` | $78（省 $19） | `restaurant-bundle-cover.png` |
+| 4 | `Tutoring Center Website Templates — 2 Styles (EN + 中文 + 日本語)` | `tutoring-templates-bundle` | `tutoring-school-template`、`tutoring-center-template` | `59` | $78（省 $19） | `tutoring-bundle-cover.png` |
+
+**Summary**（每個都一樣，只換行業字）：`<N> one-page website templates for <行業英文>, each in English, 繁體中文, 简体中文 and 日本語. Pick the style that fits, or offer clients a choice. Buy once, no monthly fees.`
+（clinic → `clinics`；salon → `hair salons, nail salons and barbershops`；restaurant → `restaurants`；tutoring → `tutoring and learning centers`）
+
+**Description**（範例是 #1；其他照樣換行業、款名、金額）：
+```
+Three clinic website templates in one bundle, each a different style:
+• Dental & Medical Clinic: information-first, with today's hours and a clinic schedule
+• Dental Clinic, Forest Edition: calm and photo-led, with first-visit steps
+• Acupuncture & TCM Clinic: herb-cabinet look, practitioner schedule
+
+Every template is a single HTML page in English, 繁體中文, 简体中文 and 日本語 with a language switcher. No builder, no monthly fees. One licence per template per website (see LICENSE.md).
+
+$79 for all three, instead of $117 bought separately.
+
+──────────
+診所網站模板 3 款合購：一般／牙醫診所、牙醫森林風、中醫針灸。每款都是英文、繁中、簡中、日文四語一頁式網站，一次買斷，沒有月費。三款 $79（單買 $117）。
+
+[貼上「共用文字」]
+```
+#2 美業三款：`Hair & Nail Salon`（softer look, hair and nails）、`Hair Studio, Editorial Edition`（magazine-style layout）、`Barbershop`（classic-meets-modern）。
+#3 餐廳兩款：`Restaurant & Café`（live open/closed badge, tabbed menu, reservation form）、`Cantonese Restaurant`（bilingual tabbed menu, pickup order form, banquets）。
+#4 補習班兩款：`Tutoring School`（timetable-led）、`Tutoring & Learning Center, Grade Picker Edition`（parents pick a grade to see classes）。
+醫療類（#1）照 4-4 的規範：不寫療效、不放見證或前後對比。
+
+**Tags**（≤10 個、每個 ≤20 字元）：沿用該行業單款的前 6 個＋`template bundle`、`website template`、`html template`、`one page website`。
+
+**上架後**：
+1. 商店首頁把 4 個組合包放在全套組合包旁邊（同一個區塊）。
+2. 同行業單款的 Description 最後「See our … template」那句後面加一句：`Want both styles? Get the 2-template bundle for $59: https://polyglotpages.gumroad.com/l/<組合包 URL>`（3 款的寫 `all three … $79`）。
+3. 聯盟：組合包也要開 Affiliates（和模板一樣 40%）。
+
+### 14-B. 全套組合包 $249 → $299
+
+到 `website-templates-bundle` 商品頁：
+| 要改的地方 | 改成 |
+|---|---|
+| Price | `299` |
+| Description 第 1 段的 `Save over 80% versus buying separately.` | `Save over 75% versus buying separately.`（$299 ÷ $1,365 ≈ 21.9%，省 78.1%，**「80%」不成立了**） |
+| 中文段的 `比單買省超過八成` | `比單買省超過七成五` |
+| Studio license 版本（第 9 節） | 確認價格是 **$399**。原本寫「上市優惠 $299」，全套改 $299 後如果 Studio 還是 $299，就和標準版一樣價、等於免費升級 → 改成 $399 |
+| 若商品有「上市優惠 $199」之類的折扣碼或劃線價 | 先截圖給 Claude，不要自己刪 |
+
+Motion 組合包 $199、單款 $39、Extended $119 都不動。
+
+**改價前**：專案那邊（outreach）的聯盟邀請信寫的是「all 35 for $249」，要先請那邊把邀請信改成 $299，或改價等邀請信寄完再改，避免對方看到價格對不上。
