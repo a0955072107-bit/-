@@ -91,9 +91,10 @@
 <!-- ===== 數據 ===== -->
 <section class="page" id="page-stats">
   <div class="pagehead">
-    <h1>每週數據<small>每週一在「紀錄」填上週的數字</small></h1>
+    <h1>每週數據<small>開發信、Gumroad 銷售、YouTube 每天自動更新；其他每週一在「紀錄」填</small></h1>
     <div class="row"><a class="btn" href="#record" data-go="record">＋ 填這週數字</a></div>
   </div>
+  <div class="sub" id="autoNote" style="margin:-4px 0 12px;font-size:12.5px;color:var(--ink2)"></div>
   <section class="kpis" id="kpisStats"></section>
   <div class="grid" id="statCharts"></div>
   <div class="grid" style="margin-top:12px"><div class="card wide"><h2>每週紀錄</h2><div class="sub">最新的在上面</div><div class="tbl" id="tblWeeks"></div></div></div>
@@ -138,7 +139,7 @@
   </div>
   <div class="grid">
     <div class="card">
-      <h2>每週數字</h2><div class="sub">填上週（週一到週日）的數字；同一週再填一次會蓋掉</div>
+      <h2>每週數字</h2><div class="sub">填上週（週一到週日）的數字；同一週再填一次會蓋掉。YouTube、Gumroad 銷售有自動數字時會以自動為準，可以不填</div>
       <form id="fWeek" class="form" autocomplete="off">
         <div class="editbar" id="wEdit" hidden><span id="wEditTxt"></span><button class="btn ghost sm" type="button" id="wCancel">取消修改</button></div>
         <input type="hidden" name="id">
