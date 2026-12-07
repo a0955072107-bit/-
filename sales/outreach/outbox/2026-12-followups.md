@@ -247,19 +247,21 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 Hi <稱呼>, quick follow-up. Here's the preview again:
 <預覽網址>
 
-Two things that might help:
+A few things that might help:
+- The photos in the preview are just samples. I'll adjust the site to fit what you need and use real photos of your <clinic/salon/office>.
 - You pay nothing until you've approved the finished site.
 - If you'd rather keep your current site, I can just add Chinese pages to it (up to 5 pages, one-time $199).
 
-Should I add your photos so you can see it as the real thing? Just reply "yes". If it's not a fit, reply "no thanks" and I won't follow up again.
+Want to see it with your own photos first? Just reply "yes". If it's not a fit, reply "no thanks" and I won't follow up again.
 
 Best,
 Yang Shunfu
 Polyglot Pages · polyglotpages.studio@gmail.com
 
 ---
-您好，再跟您確認一下，預覽在上面的連結，網站做好、您確認滿意後才付款。如果不想重做網站，也可以只幫您現在的網站加中文頁（最多 5 頁，一次 $199）。想看換上自己照片的樣子，回「好」就可以；不需要的話回覆「不用了」，不會再打擾。
+您好，再跟您確認一下，預覽在上面的連結。預覽裡的照片只是示意圖，我們會依照您的需求調整內容，並換成貴<診所／店／事務所>的實拍照片；網站做好、您確認滿意後才付款。如果不想重做網站，也可以只幫您現在的網站加中文頁（最多 5 頁，一次 $199）。想看換上自己照片的樣子，回「好」就可以；不需要的話回覆「不用了」，不會再打擾。
 ```
+> `<clinic/salon/office>`：診所／牙醫寫 clinic，美髮寫 salon，保險、律師、公司寫 office（中文對應「診所／店／事務所或公司」）。
 > 澳紐的店價格寫 US$199、中文寫「199 美元」。網站不是 english_only（沒網站、網站舊）的店拿掉 $199 那一行和中文那句。
 > 還沒排進 Gmail 的舊批追問（第 10～13 批）也可改用這版；當初收到「不放連結」第一封的店，把 "Here's the preview again:" 改成 "Here's the free preview I mentioned:"。
 
