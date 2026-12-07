@@ -40,7 +40,7 @@ let S = load();
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} renderMeta(); }
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
-const state = { page: 'overview', sched: null, cal: null, sel: null, recFilter: 'weekly' };
+const state = { page: 'overview', sched: null, stats: null, cal: null, sel: null, recFilter: 'weekly' };
 const tip = $('#tip');
 function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1; const x = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8); tip.style.left = Math.max(8, x) + 'px'; tip.style.top = (e.clientY - 10 - tip.offsetHeight) + 'px'; }
 function hideTip() { tip.style.opacity = 0; }
@@ -85,10 +85,10 @@ function summaryText() {
   const lines = [`（後台數字，${t}）`, `Gumroad 已上架 ${k.gum}/${k.gumTotal}；Pinterest 已發 ${k.pins}；影片已發 ${k.vids}/${k.vidTotal}`];
   const L = leadCounts();
   lines.push(`開發：寄出 ${L.sent}、回覆 ${L.replied}、看過示範 ${L.demo}、成交 ${L.won}、不需要 ${L.lost}`);
-  const weeks = [...S.weekly].sort((a, b) => (a.week < b.week ? 1 : -1)).slice(0, 6);
+  const weeks = weeklyRows().sort((a, b) => (a.week < b.week ? 1 : -1)).slice(0, 6);
   if (weeks.length) {
-    lines.push('每週數字（週一｜Pinterest 曝光／外連點擊｜TikTok 平均觀看｜YouTube 觀看／訂閱｜Substack 訂閱｜Gumroad 瀏覽／銷售）：');
-    for (const w of weeks) lines.push(`${w.week}｜${v(w.pinImpr)}／${v(w.pinClicks)}｜${v(w.ttAvg)}｜${v(w.ytViews)}／${v(w.ytSubs)}｜${v(w.ssSubs)}｜${v(w.gumViews)}／${v(w.gumSales)}`);
+    lines.push('每週數字（週一｜開發信寄出／回覆｜Pinterest 曝光／外連點擊｜TikTok 平均觀看｜YouTube 觀看／訂閱｜Substack 訂閱｜Gumroad 瀏覽／銷售）：');
+    for (const w of weeks) lines.push(`${w.week}｜${v(w.sent)}／${v(w.replied)}｜${v(w.pinImpr)}／${v(w.pinClicks)}｜${v(w.ttAvg)}｜${v(w.ytViews)}／${v(w.ytSubs)}｜${v(w.ssSubs)}｜${v(w.gumViews)}／${v(w.gumSales)}${w.gumUsd ? `（${usd(w.gumUsd)}）` : ''}`);
   } else lines.push('每週數字：還沒記錄');
   const m = monthly();
   if (m.length) lines.push('每月收入：' + m.map((x) => `${x.month} ${usd(x.total)}（${Object.entries(x.by).map(([k2, v2]) => `${k2} ${usd(v2)}`).join('、')}）`).join('；'));
@@ -288,6 +288,8 @@ function barChart(el, keys, vals, color, unit, money = false) {
 
 // ---- 數據 ----
 const METRICS = [
+  ['sent', '開發信寄出', '封', 'bar', 'var(--k-lead)'],
+  ['replied', '開發信回覆', '封', 'bar', 'var(--k-lead)'],
   ['pinImpr', 'Pinterest 曝光', '次', 'bar', 'var(--k-pin)'],
   ['pinClicks', 'Pinterest 外連點擊', '次', 'bar', 'var(--k-pin)'],
   ['ttAvg', 'TikTok 每支平均觀看', '次', 'line', 'var(--k-video)'],
@@ -296,12 +298,33 @@ const METRICS = [
   ['ssSubs', 'Substack 訂閱', '人', 'line', 'var(--k-sub)'],
   ['gumViews', 'Gumroad 瀏覽', '次', 'bar', 'var(--k-shelf)'],
   ['gumSales', 'Gumroad 銷售', '筆', 'bar', 'var(--k-shelf)'],
+  ['gumUsd', 'Gumroad 銷售額', 'US$', 'bar', 'var(--k-shelf)'],
 ];
+// 自動數字：stats.json（scripts/admin/build-stats.py 每天由 GitHub Actions 產生）；有自動數字的欄位以自動為準
+const AUTO_LABEL = { leads: '開發信（leads.csv）', gumroad: 'Gumroad 銷售', youtube: 'YouTube' };
+const autoKeys = () => new Set(state.stats?.auto || []);
+const formKeys = () => METRICS.map((m) => m[0]).filter((k) => fWeek.elements[k]);
+function weeklyRows() {
+  const by = {};
+  for (const w of S.weekly) by[w.week] = { ...w };
+  for (const a of state.stats?.weeks || []) {
+    const r = (by[a.week] ||= { week: a.week });
+    for (const [k, val] of Object.entries(a)) if (k !== 'week' && val != null) { r[k] = val; (r._auto ||= {})[k] = true; }
+  }
+  return Object.values(by);
+}
+function autoNote() {
+  const st = state.stats; if (!st) return '';
+  const src = Object.entries(st.sources || {});
+  return `自動更新（${esc(st.generated)}）：` + src.map(([k, v]) => `${AUTO_LABEL[k] || k} ${v.ok ? '✓' : '✗ ' + esc(v.note)}`).join('、') + '。其他欄位在「紀錄」手動填。';
+}
 const num = (x) => (x === '' || x == null ? null : Number(x));
 function renderStats() {
-  const weeks = [...S.weekly].sort((a, b) => (a.week < b.week ? -1 : 1));
-  const last = weeks.at(-1), prev = weeks.at(-2);
-  const pick = ['pinImpr', 'pinClicks', 'ttAvg', 'ytSubs', 'ssSubs', 'gumSales'];
+  const weeks = weeklyRows().sort((a, b) => (a.week < b.week ? -1 : 1));
+  const done = weeks.filter((w) => w.week < mondayOf(tpeToday())), kw = done.length ? done : weeks;   // KPI 看已結束的那週
+  const last = kw.at(-1), prev = kw.at(-2);
+  const pick = ['sent', 'replied', 'gumSales', 'ytSubs', 'pinImpr', 'ttAvg'];
+  $('#autoNote').innerHTML = autoNote();
   $('#kpisStats').innerHTML = pick.map((k) => {
     const m = METRICS.find((x) => x[0] === k), a = num(last?.[k]), b = num(prev?.[k]);
     const dd = a != null && b != null ? a - b : null;
@@ -309,10 +332,13 @@ function renderStats() {
   }).join('');
   const keys = weeks.map((w) => mmdd(w.week));
   const box = $('#statCharts');
-  if (!box.children.length) box.innerHTML = METRICS.map(([k, l, u]) => `<div class="card"><h2>${l}</h2><div class="sub">每週，單位：${u}</div><div id="ch-${k}"></div></div>`).join('');
+  if (box.dataset.auto !== String(!!state.stats)) box.innerHTML = '';
+  box.dataset.auto = String(!!state.stats);
+  if (!box.children.length) box.innerHTML = METRICS.map(([k, l, u]) => `<div class="card"><h2>${l}</h2><div class="sub">每週，單位：${u}${autoKeys().has(k) ? '・自動更新' : ''}</div><div id="ch-${k}"></div></div>`).join('');
   for (const [k, , u, kind, color] of METRICS) {
     const el = $('#ch-' + k), vals = weeks.map((w) => num(w[k]));
     if (!weeks.length) { el.innerHTML = `<div class="empty">還沒有資料，到「紀錄」填第一週</div>`; continue; }
+    if (vals.every((x) => x == null)) { el.innerHTML = `<div class="empty">${autoKeys().has(k) ? '自動來源還沒有數字' : '還沒填，到「紀錄」填'}</div>`; continue; }
     (kind === 'line' ? lineChart : barChart)(el, keys, vals, color, u);
   }
   const rows = [...weeks].reverse(), v = (x) => (x == null || x === '' ? '—' : fmt(x));
@@ -405,7 +431,7 @@ function resetIncomeForm() { fIncome.reset(); fIncome.id.value = ''; fIncome.dat
 fWeek.onsubmit = (e) => {
   e.preventDefault();
   const v = formData(fWeek), h = $('#wHint');
-  const keys = METRICS.map((m) => m[0]);
+  const keys = formKeys();
   if (!keys.some((k) => v[k] !== '')) return hint(h, '至少要填一個數字', false);
   v.week = mondayOf(v.week);
   const row = { id: v.id || uid(), week: v.week }; for (const k of keys) row[k] = v[k] === '' ? null : Number(v[k]);
@@ -436,8 +462,8 @@ function renderRecords() {
     const rows = [...S.income].sort((a, b) => (a.date < b.date ? 1 : -1));
     el.innerHTML = rows.length ? `<table><thead><tr><th>日期</th><th>類型</th><th>品項</th><th class="num">金額</th><th>管道</th><th></th></tr></thead><tbody>${rows.map((r) => `<tr><td>${esc(r.date)}</td><td>${esc(r.type)}</td><td>${esc(r.item)}</td><td class="num">${usd(Number(r.amount) || 0)}</td><td>${esc(r.channel)}</td><td class="num"><button class="btn ghost sm" type="button" data-edit="income" data-id="${esc(r.id)}">修改</button> <button class="btn ghost sm danger" type="button" data-del="income" data-id="${esc(r.id)}">刪除</button></td></tr>`).join('')}</tbody></table>` : `<div class="empty">還沒有收入</div>`;
   } else {
-    const rows = [...S.weekly].sort((a, b) => (a.week < b.week ? 1 : -1));
-    el.innerHTML = rows.length ? `<table><thead><tr><th>週一</th>${METRICS.map((m) => `<th class="num">${m[1]}</th>`).join('')}<th></th></tr></thead><tbody>${rows.map((w) => `<tr><td>${esc(w.week)}</td>${METRICS.map((m) => `<td class="num">${v(w[m[0]])}</td>`).join('')}<td class="num"><button class="btn ghost sm" type="button" data-edit="weekly" data-id="${esc(w.id)}">修改</button> <button class="btn ghost sm danger" type="button" data-del="weekly" data-id="${esc(w.id)}">刪除</button></td></tr>`).join('')}</tbody></table>` : `<div class="empty">還沒有每週數字</div>`;
+    const rows = [...S.weekly].sort((a, b) => (a.week < b.week ? 1 : -1)), MM = METRICS.filter((m) => fWeek.elements[m[0]]);
+    el.innerHTML = rows.length ? `<table><thead><tr><th>週一</th>${MM.map((m) => `<th class="num">${m[1]}</th>`).join('')}<th></th></tr></thead><tbody>${rows.map((w) => `<tr><td>${esc(w.week)}</td>${MM.map((m) => `<td class="num">${v(w[m[0]])}</td>`).join('')}<td class="num"><button class="btn ghost sm" type="button" data-edit="weekly" data-id="${esc(w.id)}">修改</button> <button class="btn ghost sm danger" type="button" data-del="weekly" data-id="${esc(w.id)}">刪除</button></td></tr>`).join('')}</tbody></table>` : `<div class="empty">還沒有每週數字</div>`;
   }
 }
 $('#tblRecords').onclick = (e) => {
@@ -513,6 +539,11 @@ fetch('schedule.json?v=' + Date.now()).then((r) => { if (!r.ok) throw new Error(
   let day = tpeToday();
   setInterval(() => { if (tpeToday() !== day) { day = tpeToday(); state.sel = null; state.cal = null; renderAll(); } else renderKpis(); }, 60000);
 }).catch(() => { $('#meta').textContent = '讀不到排程'; $('#todayList').innerHTML = `<li class="empty">讀不到 schedule.json，連上網路後重新整理</li>`; });
+
+function loadStats() {
+  fetch('stats.json?v=' + Date.now()).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { state.stats = j; renderPage(); } }).catch(() => {});
+}
+loadStats(); setInterval(loadStats, 30 * 60e3);
 
 // ---- 安裝成 App ----
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
