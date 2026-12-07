@@ -234,10 +234,10 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 | L0132 | Yvette Teng, Realtor | yvette@everhomere.com | （不放連結：用「不放連結」追問句） | A |
 | L0134 | Yin's Acupuncture, Massage & Chinese Medicine Center | info@yinclinic.com | https://polyglotpages.github.io/demo/yin-s-acupuncture-massage-chinese-medicine-center-bellevue/ | A |
 
-## 12/6 新版時間表（第 12 批 Alan He、第 13～41 批還沒寄的 132 封；以這節為準）
+## 12/7 新版時間表（第 12 批 Alan He、第 13～45 批還沒排進 Gmail 的 150 封；以這節為準）
 
 > 12/6 使用者同意新版開發信（優惠：確認成品後才付 $299），並要求把排到 1～2 月的批次往前移。各批檔案裡舊的排程、24 小時合計、追問日期作廢。
-> **每日上限**（美國日期、含追問和聯盟信）：12/8～12/14 用 28（上限 30 留 2 封餘裕）、12/15 起用 38（上限 40 留 2 封）。澳紐的信（台灣早上）同時算進前一天和當天的美國日。已排定的 100 封、還沒排的舊追問、聯盟信都先算進去了（估計值），排進 Gmail 時照 README 再算一次 24 小時合計。
+> **12/7 使用者決定每天上限 25 封**（美國日期、含追問和聯盟信；信箱才開 2 週、每封都附連結，降低進垃圾信的風險）。12/6 版（每天 38）作廢。12/14、12/15 已排定和舊追問本來就有 26、30 封，沒有再加。澳紐的信（台灣早上）同時算進前一天和當天的美國日。已排定的 100 封、還沒排的舊追問、聯盟信都先算進去了（估計值），排進 Gmail 時照 README 再算一次 24 小時合計。
 > **12/24～1/3 不寄**（80 萬計畫行事曆），週末不寄；第一封寄出 ≥4 天、遇假日延到下一個工作日追問。時間都是台灣時間、當地早上 9:30～10:00 左右，跟原本一樣只換日期（同時段撞到就往後 5 分鐘）。
 > Gmail「已排定」上限 100 封：要在排程提醒（12/8、10、12、14）把空出來的格子依下表從最早的開始排；**12/14 之後沒有提醒**，12/16 起的信要另外安排排程時間。
 > 預覽網址寄前照例點開確認 200。
@@ -263,35 +263,35 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 > 澳紐的店價格寫 US$199、中文寫「199 美元」。網站不是 english_only（沒網站、網站舊）的店拿掉 $199 那一行和中文那句。
 > 還沒排進 Gmail 的舊批追問（第 10～13 批）也可改用這版；當初收到「不放連結」第一封的店，把 "Here's the preview again:" 改成 "Here's the free preview I mentioned:"。
 
+
 ### 每天幾封（美國日期）
 
 | 美國日期 | 新開發信 | 新版追問 |
 |---|---|---|
-| 12/11（五） | 7 | 0 |
-| 12/15（二） | 0 | 7 |
-| 12/16（三） | 28 | 0 |
-| 12/17（四） | 10 | 0 |
-| 12/18（五） | 36 | 0 |
-| 12/21（一） | 0 | 38 |
-| 12/22（二） | 0 | 36 |
-| 12/23（三） | 14 | 0 |
-| 1/4（一） | 24 | 14 |
-| 1/5（二） | 13 | 0 |
-| 1/8（五） | 0 | 24 |
-| 1/11（一） | 0 | 13 |
+| 12/16（三） | 21 | 0 |
+| 12/17（四） | 4 | 0 |
+| 12/18（五） | 16 | 0 |
+| 12/21（一） | 0 | 25 |
+| 12/22（二） | 0 | 16 |
+| 12/23（三） | 25 | 0 |
+| 1/4（一） | 0 | 25 |
+| 1/5（二） | 23 | 0 |
+| 1/6（三） | 2 | 0 |
+| 1/8（五） | 14 | 0 |
+| 1/11（一） | 0 | 25 |
+| 1/12（二） | 0 | 14 |
+| 1/13（三） | 12 | 0 |
+| 1/14（四） | 13 | 0 |
+| 1/15（五） | 12 | 0 |
+| 1/18（一） | 0 | 25 |
+| 1/19（二） | 0 | 12 |
+| 1/20（三） | 8 | 0 |
+| 1/25（一） | 0 | 8 |
 
 ### 逐封時間（台灣時間）
 
 | 編號 | 店名 | 收件人 | 第一封 | 追問 |
 |---|---|---|---|---|
-| L0176 | Greenhithe Acupuncture | ahedefuture@hotmail.com | 12/11（五）04:45 | 12/15（二）04:45 |
-| L0177 | Active Acupuncture | activeacupuncture.nz@gmail.com | 12/11（五）04:50 | 12/15（二）04:50 |
-| L0144 | Alan He Hair Studio | healan@hotmail.com | 12/12（六）01:40 | 12/16（三）01:40 |
-| L0154 | Baldwin Louie, DDS | info@blouieddsinc.com | 12/12（六）01:45 | 12/16（三）01:45 |
-| L0155 | Dream Dental | info@sfdreamdental.com | 12/12（六）01:50 | 12/16（三）01:50 |
-| L0157 | Jessica Liu Insurance | jessica@jlis.com | 12/12（六）01:55 | 12/16（三）01:55 |
-| L0159 | Lin Law Group | info@linlawgroup.com | 12/12（六）02:00 | 12/16（三）02:00 |
-| L0174 | Rainbow Chinese Medicine | rainbowchinesemedicine@hotmail.com | 12/16（三）06:45 | 12/21（一）06:45 |
 | L0165 | Super Acucare | superacucare2020@gmail.com | 12/16（三）22:45 | 12/21（一）22:45 |
 | L0191 | Advanced Acupuncture Center | info@wangacupuncture.com | 12/16（三）22:50 | 12/21（一）22:50 |
 | L0194 | Troy Acupuncture & Wellness Center | care@troyaw.com | 12/16（三）22:55 | 12/21（一）22:55 |
@@ -306,113 +306,139 @@ Polyglot Pages · polyglotpages.studio@gmail.com
 | L0203 | Acupuncture Herbal Wellness Center | Info@acuherbal-center.com | 12/16（三）23:40 | 12/21（一）23:40 |
 | L0199 | NC Acupuncture & Wellness Clinic | helloncaw@gmail.com | 12/16（三）23:45 | 12/21（一）23:45 |
 | L0164 | A Tooth Company | contact@atoothcompany.com | 12/16（三）23:50 | 12/21（一）23:50 |
-| L0173 | Ping's Clinic | jypbeijing@gmail.com | 12/16（三）23:55 | 12/22（二）00:00 |
-| L0186 | Dr. Qin Acupuncture | acupuncture@drqin.com | 12/17（四）00:00 | 12/22（二）00:05 |
-| L0190 | TCM Therapy Center | tcmtherapymn@gmail.com | 12/17（四）00:05 | 12/22（二）00:10 |
-| L0197 | Wellife Acupuncture & Herb Healing Center | tcmchen@gmail.com | 12/17（四）00:10 | 12/22（二）00:15 |
-| L0204 | China Spring Acupuncture & Herbal Medicine | QinYan@csAcupunctureHerb.com | 12/17（四）00:15 | 12/22（二）00:20 |
-| L0167 | CMCD | info@cmcdllc.com | 12/17（四）00:20 | 12/22（二）00:25 |
-| L0187 | Natural Care Acupuncture | yinghuali@live.com | 12/17（四）00:45 | 12/22（二）00:45 |
-| L0189 | Great Wall Chinese Medicine | gwcmreception@chinesedrs.com | 12/17（四）00:50 | 12/22（二）00:50 |
-| L0188 | Union Traditional Chinese Acupuncture | contact@unionacupuncture.org | 12/17（四）00:55 | 12/22（二）00:55 |
-| L0168 | Lake Hills Acupuncture | lakehillsaom@hotmail.com | 12/17（四）01:45 | 12/22（二）01:45 |
-| L0172 | Lok Acupuncture Clinic | lokclinic1818@lokacupunctureclinic.com | 12/17（四）01:50 | 12/22（二）01:50 |
-| L0169 | Integrated Oriental Medicine | drmen@drmenacupuncture.com | 12/17（四）01:55 | 12/22（二）01:55 |
-| L0171 | Kang Acupuncture | contacterkang@gmail.com | 12/17（四）02:00 | 12/22（二）02:00 |
-| L0178 | The Art of Health Centre | artofhealth.tcm@gmail.com | 12/17（四）06:45 | 12/21（一）06:50 |
-| L0175 | Healing Pond | hello@healingpond.com.au | 12/17（四）06:50 | 12/21（一）06:55 |
-| L0179 | Ethan Zhang Acupuncture | ethanztcm@outlook.com | 12/17（四）07:15 | 12/21（一）07:15 |
-| L0184 | Essential Acupuncture Clinic | contact@adelacupuncture.com.au | 12/17（四）07:20 | 12/21（一）07:20 |
-| L0180 | Dr Liu's Medical Acupuncture Clinic | acupunctureadelaide@gmail.com | 12/17（四）07:25 | 12/21（一）07:25 |
-| L0185 | Advanced Chinese Therapy | advancedchinesetherapy@gmail.com | 12/17（四）07:30 | 12/21（一）07:30 |
-| L0181 | Richard Pain Free Acupuncture | richardpainfreeclinic@gmail.com | 12/17（四）07:45 | 12/21（一）07:45 |
-| L0182 | Tao Acupuncture Perth | taoacuperth@gmail.com | 12/17（四）09:45 | 12/21（一）09:45 |
-| L0183 | Baolin Acupuncture & Chinese Medicine Centre | contact@tcmcentre.com.au | 12/17（四）09:50 | 12/21（一）09:50 |
-| L0205 | Dr. Wang's Acupuncture Clinic | wanghacu@gmail.com | 12/17（四）23:50 | 12/21（一）23:55 |
+| L0173 | Ping's Clinic | jypbeijing@gmail.com | 12/16（三）23:55 | 12/21（一）23:55 |
+| L0186 | Dr. Qin Acupuncture | acupuncture@drqin.com | 12/17（四）00:00 | 12/22（二）00:00 |
+| L0144 | Alan He Hair Studio | healan@hotmail.com | 12/17（四）01:40 | 12/22（二）01:40 |
+| L0154 | Baldwin Louie, DDS | info@blouieddsinc.com | 12/17（四）01:45 | 12/22（二）01:45 |
+| L0155 | Dream Dental | info@sfdreamdental.com | 12/17（四）01:50 | 12/22（二）01:50 |
+| L0157 | Jessica Liu Insurance | jessica@jlis.com | 12/17（四）01:55 | 12/22（二）01:55 |
+| L0159 | Lin Law Group | info@linlawgroup.com | 12/17（四）02:00 | 12/22（二）02:00 |
+| L0176 | Greenhithe Acupuncture | ahedefuture@hotmail.com | 12/17（四）04:45 | 12/21（一）04:45 |
+| L0177 | Active Acupuncture | activeacupuncture.nz@gmail.com | 12/17（四）04:50 | 12/21（一）04:50 |
+| L0174 | Rainbow Chinese Medicine | rainbowchinesemedicine@hotmail.com | 12/17（四）06:45 | 12/21（一）06:45 |
+| L0190 | TCM Therapy Center | tcmtherapymn@gmail.com | 12/18（五）00:05 | 12/22（二）00:05 |
 | L0206 | Derun Clinic | derunclinicllc@gmail.com | 12/18（五）22:45 | 12/22（二）22:45 |
 | L0212 | Dr. Chen Acupuncture & Traditional Chinese Medicine | drchenacupuncture19@gmail.com | 12/18（五）22:50 | 12/22（二）22:50 |
 | L0218 | Ming Yip Acupuncture & Herbal Therapy | bonnieherbgarden@comcast.net | 12/18（五）22:55 | 12/22（二）22:55 |
 | L0224 | Yarong Wang OMD | contact@ywacupuncture.com | 12/18（五）23:00 | 12/22（二）23:00 |
 | L0229 | Dr. Ma Acupuncture Centre | jmatcm8@gmail.com | 12/18（五）23:05 | 12/22（二）23:05 |
-| L0234 | Rehabilitation Medicine & Acupuncture | askdrxu@drxuacupuncture.co | 12/18（五）23:10 | 12/22（二）23:10 |
-| L0238 | Zhang's Acupuncture | zhangaccupuncture@gmail.com | 12/18（五）23:15 | 12/22（二）23:15 |
-| L0207 | Florida Sun Medical Center | acupuncturehe@gmail.com | 12/18（五）23:20 | 12/22（二）23:20 |
-| L0213 | All Natural Medicine Clinic | info@anmedicine.com | 12/18（五）23:25 | 12/22（二）23:25 |
-| L0219 | Bay Area Oriental Family Practice | dryalifan813@gmail.com | 12/18（五）23:30 | 12/22（二）23:30 |
-| L0225 | Wang's Acupuncture & Herbal Clinic | wangsacupunctureclinic@gmail.com | 12/18（五）23:35 | 12/22（二）23:35 |
-| L0230 | Jun Wang Acupuncture | junwang@acupuncturejun.com | 12/18（五）23:40 | 12/22（二）23:40 |
-| L0208 | TCM Acupuncture Miami | tcmacupunctureclinicus@gmail.com | 12/18（五）23:45 | 12/22（二）23:45 |
-| L0214 | Zhao Acupuncture & Herbal Clinic | zhaoacupunctureherb@gmail.com | 12/18（五）23:50 | 12/22（二）23:50 |
-| L0226 | Bo Acupuncture Healing | care@boacupuncture.com | 12/18（五）23:55 | 12/22（二）23:55 |
-| L0231 | Acupuncture & Oriental Health Care | myang@acupuncture-ohc.com | 12/19（六）00:00 | 12/23（三）00:00 |
-| L0209 | Acupuncture Tuina Center | acupuncturetuinacenter@ymail.com | 12/19（六）00:05 | 12/23（三）00:05 |
-| L0215 | Balance Art Acupuncture | info@balancearttcm.com | 12/19（六）00:10 | 12/23（三）00:10 |
-| L0232 | Ping Traditional Chinese Medicine | info@pingtcm.com | 12/19（六）00:15 | 12/23（三）00:15 |
-| L0216 | Perfect Union of Body & Mind | info@drxuperfectunion.com | 12/19（六）00:20 | 12/23（三）00:20 |
-| L0233 | Acupuncture Fertility Long Island | dryangacupuncture@yahoo.com | 12/19（六）00:25 | 12/23（三）00:25 |
-| L0210 | Acupuncture Dr. Luo Clinic | acdrluo@gmail.com | 12/19（六）00:30 | 12/23（三）00:30 |
-| L0217 | Kong's Acupuncture & Oriental Medicine | kongsacupuncture@gmail.com | 12/19（六）00:35 | 12/23（三）00:35 |
-| L0220 | Dr. Zhou's Acupuncture Wellness Center | appt@acupunctureus.com | 12/19（六）00:40 | 12/23（三）00:40 |
-| L0227 | Chinese Acupuncture Clinic | acu.liu@gmail.com | 12/19（六）00:45 | 12/23（三）00:45 |
-| L0239 | Authentic Chinese Herb & Acupuncture | dr-liu@herbs-acupuncture-stl.com | 12/19（六）00:50 | 12/23（三）00:50 |
-| L0211 | The Chinese Medicine Clinic | mary@maryzhang.com | 12/19（六）00:55 | 12/23（三）00:55 |
-| L0221 | Xu's Acupuncture & Integrative Care Clinic | lxuacupuncture@gmail.com | 12/19（六）01:00 | 12/23（三）01:00 |
-| L0228 | Jing's Acupuncture and Massage | junfu.aaaa@gmail.com | 12/19（六）01:05 | 12/23（三）01:05 |
-| L0235 | Nawei's Acupuncture Clinic | acupuncture@nawei.us | 12/19（六）01:10 | 12/23（三）01:10 |
-| L0222 | Dr. Wang Clinic | contact@drwangclinic.com | 12/19（六）01:45 | 12/23（三）01:45 |
-| L0236 | Ling's Acupuncture Clinic | lingsacupuncture2@gmail.com | 12/19（六）01:50 | 12/23（三）01:50 |
-| L0240 | Julie Hung Acupuncture | happysunnystork@gmail.com | 12/19（六）01:55 | 12/23（三）01:55 |
-| L0223 | Path Solaris | hello@pathsolaris.com | 12/19（六）02:00 | 12/23（三）02:00 |
-| L0237 | Xia TCM Acupuncture Clinic | xiatcm@gmail.com | 12/19（六）02:05 | 12/23（三）02:05 |
-| L0241 | Zheng Yuan Acupuncture | info@zhengyuanacupuncture.com | 12/19（六）02:10 | 12/23（三）02:10 |
-| L0242 | Chinza Health | chinza@xtra.co.nz | 12/23（三）04:45 | 1/4（一）04:45 |
-| L0243 | Centre of Balance | info@balancetcm.co.nz | 12/23（三）04:50 | 1/4（一）04:50 |
-| L0271 | Ming Acupuncture and Wellness | info@mingacuwell.com | 12/23（三）22:45 | 1/4（一）22:45 |
-| L0277 | AcuHerbal Wellness Center | acuherbalwc@gmail.com | 12/23（三）22:50 | 1/4（一）22:50 |
-| L0272 | Xiong's Acupuncture and Chinese Medicine | xiongsfrontoffice@gmail.com | 12/23（三）22:55 | 1/4（一）22:55 |
-| L0278 | AcuHealth Clinic | info@acuhealththerapy.com | 12/23（三）23:00 | 1/4（一）23:00 |
-| L0273 | Chang Cares Acupuncture Clinic | jay@changcares.com | 12/23（三）23:05 | 1/4（一）23:05 |
-| L0279 | Nature Power Acupuncture & Herbs | naturepoweracupuncture@gmail.com | 12/23（三）23:10 | 1/4（一）23:10 |
-| L0269 | Cinco Ranch Acupuncture Clinic | acuyyang@gmail.com | 12/23（三）23:45 | 1/4（一）23:45 |
-| L0274 | Pine Mountain Chinese Acupuncture & Herb Clinic | pinemountain01@gmail.com | 12/23（三）23:50 | 1/4（一）23:50 |
-| L0270 | Oriental Acupuncture & Herb Clinic | oahclinic@gmail.com | 12/23（三）23:55 | 1/4（一）23:55 |
-| L0275 | Acupuncture & Chinese Medical Center | dryuxinhe@yahoo.com | 12/24（四）00:00 | 1/5（二）00:00 |
-| L0276 | Chinese Acupuncture Clinic | info@cacuclinic.com | 12/24（四）00:05 | 1/5（二）00:05 |
-| L0268 | Lin Acupuncture | aculin7168@gmail.com | 12/24（四）01:45 | 1/5（二）01:45 |
-| L0247 | Taichi Acupuncture Clinic | taichiacupuncturenz@gmail.com | 1/4（一）04:45 | 1/8（五）04:45 |
-| L0265 | Miracle TCM Clinic | miracletcmcltd@outlook.com | 1/4（一）04:50 | 1/8（五）04:50 |
-| L0266 | Daisy Acupuncture | info@luckyholistichealth.co.nz | 1/4（一）04:55 | 1/8（五）04:55 |
-| L0267 | New Lynn Acupuncture | info@newlynnacupuncture.co.nz | 1/4（一）05:00 | 1/8（五）05:00 |
-| L0244 | Zen Chinese Medicine | bouquay1109@gmail.com | 1/4（一）06:45 | 1/8（五）06:45 |
-| L0248 | Greenhills Acupuncture and Herbal Medicine Clinic | hanson.tcm@hotmail.com | 1/4（一）06:50 | 1/8（五）06:50 |
-| L0251 | 909 Health | info@909health.com.au | 1/4（一）06:55 | 1/8（五）06:55 |
-| L0254 | Hornsby Acupuncture & Herbal Medicine Clinic | harry_wuyu@yahoo.com.au | 1/4（一）07:00 | 1/8（五）07:00 |
-| L0245 | Sun TCM | suntcm2620@gmail.com | 1/4（一）07:05 | 1/8（五）07:05 |
-| L0249 | AcuHolistics Chinese Medicine | contact@acuholistics.com.au | 1/4（一）07:10 | 1/8（五）07:10 |
-| L0252 | Healthway Acupuncture & Chinese Medicine Clinic | info@healthwayclinic.com.au | 1/4（一）07:15 | 1/8（五）07:15 |
-| L0255 | Y & Li Acupuncture Herbal Medicine Clinic | yli.tcmclinic@gmail.com | 1/4（一）07:20 | 1/8（五）07:20 |
-| L0256 | Rick Albury Acupuncture and Herbal Medicine Clinic | bordercmc@hotmail.com | 1/4（一）07:25 | 1/8（五）07:25 |
-| L0258 | John Acupuncture Clinic | tcm_chen@hotmail.com | 1/4（一）07:30 | 1/8（五）07:30 |
-| L0259 | Long Life Health | info@longlifehealth.com.au | 1/4（一）07:35 | 1/8（五）07:35 |
-| L0260 | Ru Xin Chinese Medicine | info@ruxinchinesemedicine.com.au | 1/4（一）07:40 | 1/8（五）07:40 |
-| L0261 | 5 Elements Acupuncture & Chinese Medicine Clinic | 5elementsacup@gmail.com | 1/4（一）07:45 | 1/8（五）07:45 |
-| L0246 | Golden Bridge Clinic | info@goldenbridgeclinic.com.au | 1/4（一）07:50 | 1/8（五）07:50 |
-| L0250 | KC Health Clinic | info@kchealthclinic.com.au | 1/4（一）07:55 | 1/8（五）07:55 |
-| L0253 | Chinese Medicine Brisbane | brisbanechinesemedicine@gmail.com | 1/4（一）08:00 | 1/8（五）08:00 |
-| L0257 | Jiang Man Acupuncture and Chinese Herbal Clinic | jiang_m@hotmail.com | 1/4（一）08:05 | 1/8（五）08:05 |
-| L0262 | Doctor Hsu Chinese Medical Clinic | info@welcomedoctorhsu.com.au | 1/4（一）08:10 | 1/8（五）08:10 |
-| L0263 | Junyu's Acupuncture Massage Clinic | junyustcm@hotmail.com | 1/4（一）08:15 | 1/8（五）08:15 |
-| L0264 | Long Health Care | info@longhealthcare.com | 1/4（一）09:45 | 1/8（五）09:45 |
-| L0289 | New Hope Acupuncture and Wellness Center | info@newhopeacucenter.com | 1/5（二）22:45 | 1/11（一）22:45 |
-| L0291 | Mingxia Acupuncture & Herbs | mxlu@mingxia-acupuncture.com | 1/5（二）22:50 | 1/11（一）22:50 |
-| L0280 | Palmbeach Acupuncture | dr.wei@palmbeach-acupuncture.com | 1/5（二）23:00 | 1/11（一）23:00 |
-| L0281 | The Woodlands Acupuncture & Herbal Clinic | woodlandsacu@gmail.com | 1/5（二）23:45 | 1/11（一）23:45 |
-| L0285 | Dr. Tai Acupuncture | edison@drtaiacu.com | 1/5（二）23:50 | 1/11（一）23:50 |
-| L0288 | Ginkgo Healing Chinese Medicine Center | ginkgohealingoffice@gmail.com | 1/5（二）23:55 | 1/11（一）23:55 |
-| L0282 | Spine & Joint Care TCM Clinic | drlihealing@gmail.com | 1/6（三）00:00 | 1/12（二）00:00 |
-| L0286 | China Acupuncture Clinic in Fort Worth | Acupuncturist.Lu@gmail.com | 1/6（三）00:05 | 1/12（二）00:05 |
-| L0283 | China Acupuncture Clinic | chinaacupunctureclinic@gmail.com | 1/6（三）00:10 | 1/12（二）00:10 |
-| L0287 | Healthy Primes China Acupuncture | riverstoneacu@gmail.com | 1/6（三）00:15 | 1/12（二）00:15 |
-| L0284 | Hwa Tow Acupuncture & Herbs | jefftsing@gmail.com | 1/6（三）00:20 | 1/12（二）00:20 |
-| L0290 | Nature's Balance Acupuncture | amy@amyzhangtcm.com | 1/6（三）01:45 | 1/12（二）01:45 |
-| L0292 | GUI Acupuncture and Wellness | info@guiacupuncturewellness.com | 1/6（三）01:50 | 1/12（二）01:50 |
+| L0205 | Dr. Wang's Acupuncture Clinic | wanghacu@gmail.com | 12/18（五）23:50 | 12/22（二）23:50 |
+| L0197 | Wellife Acupuncture & Herb Healing Center | tcmchen@gmail.com | 12/19（六）00:10 | 12/23（三）00:10 |
+| L0204 | China Spring Acupuncture & Herbal Medicine | QinYan@csAcupunctureHerb.com | 12/19（六）00:15 | 12/23（三）00:15 |
+| L0167 | CMCD | info@cmcdllc.com | 12/19（六）00:20 | 12/23（三）00:20 |
+| L0187 | Natural Care Acupuncture | yinghuali@live.com | 12/19（六）00:45 | 12/23（三）00:45 |
+| L0189 | Great Wall Chinese Medicine | gwcmreception@chinesedrs.com | 12/19（六）00:50 | 12/23（三）00:50 |
+| L0188 | Union Traditional Chinese Acupuncture | contact@unionacupuncture.org | 12/19（六）00:55 | 12/23（三）00:55 |
+| L0168 | Lake Hills Acupuncture | lakehillsaom@hotmail.com | 12/19（六）01:45 | 12/23（三）01:45 |
+| L0172 | Lok Acupuncture Clinic | lokclinic1818@lokacupunctureclinic.com | 12/19（六）01:50 | 12/23（三）01:50 |
+| L0169 | Integrated Oriental Medicine | drmen@drmenacupuncture.com | 12/19（六）01:55 | 12/23（三）01:55 |
+| L0171 | Kang Acupuncture | contacterkang@gmail.com | 12/19（六）02:00 | 12/23（三）02:00 |
+| L0178 | The Art of Health Centre | artofhealth.tcm@gmail.com | 12/23（三）06:45 | 1/4（一）06:45 |
+| L0175 | Healing Pond | hello@healingpond.com.au | 12/23（三）06:50 | 1/4（一）06:50 |
+| L0179 | Ethan Zhang Acupuncture | ethanztcm@outlook.com | 12/23（三）07:15 | 1/4（一）07:15 |
+| L0184 | Essential Acupuncture Clinic | contact@adelacupuncture.com.au | 12/23（三）07:20 | 1/4（一）07:20 |
+| L0180 | Dr Liu's Medical Acupuncture Clinic | acupunctureadelaide@gmail.com | 12/23（三）07:25 | 1/4（一）07:25 |
+| L0185 | Advanced Chinese Therapy | advancedchinesetherapy@gmail.com | 12/23（三）07:30 | 1/4（一）07:30 |
+| L0181 | Richard Pain Free Acupuncture | richardpainfreeclinic@gmail.com | 12/23（三）07:45 | 1/4（一）07:45 |
+| L0182 | Tao Acupuncture Perth | taoacuperth@gmail.com | 12/23（三）09:45 | 1/4（一）09:45 |
+| L0183 | Baolin Acupuncture & Chinese Medicine Centre | contact@tcmcentre.com.au | 12/23（三）09:50 | 1/4（一）09:50 |
+| L0234 | Rehabilitation Medicine & Acupuncture | askdrxu@drxuacupuncture.co | 12/23（三）23:10 | 1/4（一）23:10 |
+| L0238 | Zhang's Acupuncture | zhangaccupuncture@gmail.com | 12/23（三）23:15 | 1/4（一）23:15 |
+| L0207 | Florida Sun Medical Center | acupuncturehe@gmail.com | 12/23（三）23:20 | 1/4（一）23:20 |
+| L0213 | All Natural Medicine Clinic | info@anmedicine.com | 12/23（三）23:25 | 1/4（一）23:25 |
+| L0219 | Bay Area Oriental Family Practice | dryalifan813@gmail.com | 12/23（三）23:30 | 1/4（一）23:30 |
+| L0225 | Wang's Acupuncture & Herbal Clinic | wangsacupunctureclinic@gmail.com | 12/23（三）23:35 | 1/4（一）23:35 |
+| L0230 | Jun Wang Acupuncture | junwang@acupuncturejun.com | 12/23（三）23:40 | 1/4（一）23:40 |
+| L0208 | TCM Acupuncture Miami | tcmacupunctureclinicus@gmail.com | 12/23（三）23:45 | 1/4（一）23:45 |
+| L0214 | Zhao Acupuncture & Herbal Clinic | zhaoacupunctureherb@gmail.com | 12/23（三）23:50 | 1/4（一）23:50 |
+| L0226 | Bo Acupuncture Healing | care@boacupuncture.com | 12/23（三）23:55 | 1/4（一）23:55 |
+| L0231 | Acupuncture & Oriental Health Care | myang@acupuncture-ohc.com | 12/24（四）00:00 | 1/5（二）00:00 |
+| L0209 | Acupuncture Tuina Center | acupuncturetuinacenter@ymail.com | 12/24（四）00:05 | 1/5（二）00:05 |
+| L0215 | Balance Art Acupuncture | info@balancearttcm.com | 12/24（四）00:10 | 1/5（二）00:10 |
+| L0232 | Ping Traditional Chinese Medicine | info@pingtcm.com | 12/24（四）00:15 | 1/5（二）00:15 |
+| L0216 | Perfect Union of Body & Mind | info@drxuperfectunion.com | 12/24（四）00:20 | 1/5（二）00:20 |
+| L0233 | Acupuncture Fertility Long Island | dryangacupuncture@yahoo.com | 12/24（四）00:25 | 1/5（二）00:25 |
+| L0271 | Ming Acupuncture and Wellness | info@mingacuwell.com | 1/5（二）22:45 | 1/11（一）22:45 |
+| L0277 | AcuHerbal Wellness Center | acuherbalwc@gmail.com | 1/5（二）22:50 | 1/11（一）22:50 |
+| L0272 | Xiong's Acupuncture and Chinese Medicine | xiongsfrontoffice@gmail.com | 1/5（二）22:55 | 1/11（一）22:55 |
+| L0278 | AcuHealth Clinic | info@acuhealththerapy.com | 1/5（二）23:00 | 1/11（一）23:00 |
+| L0273 | Chang Cares Acupuncture Clinic | jay@changcares.com | 1/5（二）23:05 | 1/11（一）23:05 |
+| L0279 | Nature Power Acupuncture & Herbs | naturepoweracupuncture@gmail.com | 1/5（二）23:10 | 1/11（一）23:10 |
+| L0301 | Tang Acupuncture | tangacuatlanta@gmail.com | 1/5（二）23:15 | 1/11（一）23:15 |
+| L0302 | Beijing Acupuncture & Herbal Clinic | info@beijingacu.com | 1/5（二）23:20 | 1/11（一）23:20 |
+| L0210 | Acupuncture Dr. Luo Clinic | acdrluo@gmail.com | 1/6（三）00:30 | 1/12（二）00:30 |
+| L0217 | Kong's Acupuncture & Oriental Medicine | kongsacupuncture@gmail.com | 1/6（三）00:35 | 1/12（二）00:35 |
+| L0220 | Dr. Zhou's Acupuncture Wellness Center | appt@acupunctureus.com | 1/6（三）00:40 | 1/12（二）00:40 |
+| L0227 | Chinese Acupuncture Clinic | acu.liu@gmail.com | 1/6（三）00:45 | 1/12（二）00:45 |
+| L0239 | Authentic Chinese Herb & Acupuncture | dr-liu@herbs-acupuncture-stl.com | 1/6（三）00:50 | 1/12（二）00:50 |
+| L0211 | The Chinese Medicine Clinic | mary@maryzhang.com | 1/6（三）00:55 | 1/12（二）00:55 |
+| L0221 | Xu's Acupuncture & Integrative Care Clinic | lxuacupuncture@gmail.com | 1/6（三）01:00 | 1/12（二）01:00 |
+| L0228 | Jing's Acupuncture and Massage | junfu.aaaa@gmail.com | 1/6（三）01:05 | 1/12（二）01:05 |
+| L0235 | Nawei's Acupuncture Clinic | acupuncture@nawei.us | 1/6（三）01:10 | 1/12（二）01:10 |
+| L0222 | Dr. Wang Clinic | contact@drwangclinic.com | 1/6（三）01:45 | 1/12（二）01:45 |
+| L0236 | Ling's Acupuncture Clinic | lingsacupuncture2@gmail.com | 1/6（三）01:50 | 1/12（二）01:50 |
+| L0240 | Julie Hung Acupuncture | happysunnystork@gmail.com | 1/6（三）01:55 | 1/12（二）01:55 |
+| L0223 | Path Solaris | hello@pathsolaris.com | 1/6（三）02:00 | 1/12（二）02:00 |
+| L0237 | Xia TCM Acupuncture Clinic | xiatcm@gmail.com | 1/6（三）02:05 | 1/12（二）02:05 |
+| L0241 | Zheng Yuan Acupuncture | info@zhengyuanacupuncture.com | 1/6（三）02:10 | 1/12（二）02:10 |
+| L0242 | Chinza Health | chinza@xtra.co.nz | 1/6（三）04:45 | 1/11（一）04:45 |
+| L0243 | Centre of Balance | info@balancetcm.co.nz | 1/6（三）04:50 | 1/11（一）04:50 |
+| L0269 | Cinco Ranch Acupuncture Clinic | acuyyang@gmail.com | 1/8（五）23:45 | 1/12（二）23:45 |
+| L0274 | Pine Mountain Chinese Acupuncture & Herb Clinic | pinemountain01@gmail.com | 1/8（五）23:50 | 1/12（二）23:50 |
+| L0270 | Oriental Acupuncture & Herb Clinic | oahclinic@gmail.com | 1/8（五）23:55 | 1/12（二）23:55 |
+| L0275 | Acupuncture & Chinese Medical Center | dryuxinhe@yahoo.com | 1/9（六）00:00 | 1/13（三）00:00 |
+| L0276 | Chinese Acupuncture Clinic | info@cacuclinic.com | 1/9（六）00:05 | 1/13（三）00:05 |
+| L0268 | Lin Acupuncture | aculin7168@gmail.com | 1/9（六）01:45 | 1/13（三）01:45 |
+| L0293 | TCM Healing Center | contact@tcmhealingcenter.com | 1/9（六）01:50 | 1/13（三）01:50 |
+| L0294 | Art of Wellness Acupuncture & TCM | myartofwellness@gmail.com | 1/9（六）01:55 | 1/13（三）01:55 |
+| L0295 | Yaofeng Hu Acupuncture Clinic | yaofenghu@gmail.com | 1/9（六）02:00 | 1/13（三）02:00 |
+| L0296 | Derby Wellness Center | office@derbyho.com | 1/9（六）02:05 | 1/13（三）02:05 |
+| L0297 | Guan Yin Acupuncture | drlinchengspeer@verizon.net | 1/9（六）02:10 | 1/13（三）02:10 |
+| L0298 | Yu Dayi Chinese Medicine Clinic | yudayiheart@gmail.com | 1/9（六）02:15 | 1/13（三）02:15 |
+| L0299 | Yu Family Acupuncture Clinic | yufamilyoffice56@gmail.com | 1/9（六）02:20 | 1/13（三）02:20 |
+| L0300 | Allen Liu Acupuncture | allenliuacupuncture@gmail.com | 1/9（六）02:25 | 1/13（三）02:25 |
+| L0247 | Taichi Acupuncture Clinic | taichiacupuncturenz@gmail.com | 1/13（三）04:45 | 1/18（一）04:45 |
+| L0265 | Miracle TCM Clinic | miracletcmcltd@outlook.com | 1/13（三）04:50 | 1/18（一）04:50 |
+| L0266 | Daisy Acupuncture | info@luckyholistichealth.co.nz | 1/13（三）04:55 | 1/18（一）04:55 |
+| L0267 | New Lynn Acupuncture | info@newlynnacupuncture.co.nz | 1/13（三）05:00 | 1/18（一）05:00 |
+| L0244 | Zen Chinese Medicine | bouquay1109@gmail.com | 1/13（三）06:45 | 1/18（一）06:45 |
+| L0248 | Greenhills Acupuncture and Herbal Medicine Clinic | hanson.tcm@hotmail.com | 1/13（三）06:50 | 1/18（一）06:50 |
+| L0251 | 909 Health | info@909health.com.au | 1/13（三）06:55 | 1/18（一）06:55 |
+| L0254 | Hornsby Acupuncture & Herbal Medicine Clinic | harry_wuyu@yahoo.com.au | 1/13（三）07:00 | 1/18（一）07:00 |
+| L0245 | Sun TCM | suntcm2620@gmail.com | 1/13（三）07:05 | 1/18（一）07:05 |
+| L0249 | AcuHolistics Chinese Medicine | contact@acuholistics.com.au | 1/13（三）07:10 | 1/18（一）07:10 |
+| L0252 | Healthway Acupuncture & Chinese Medicine Clinic | info@healthwayclinic.com.au | 1/13（三）07:15 | 1/18（一）07:15 |
+| L0289 | New Hope Acupuncture and Wellness Center | info@newhopeacucenter.com | 1/13（三）22:45 | 1/18（一）22:45 |
+| L0255 | Y & Li Acupuncture Herbal Medicine Clinic | yli.tcmclinic@gmail.com | 1/14（四）07:20 | 1/18（一）07:20 |
+| L0256 | Rick Albury Acupuncture and Herbal Medicine Clinic | bordercmc@hotmail.com | 1/14（四）07:25 | 1/18（一）07:25 |
+| L0258 | John Acupuncture Clinic | tcm_chen@hotmail.com | 1/14（四）07:30 | 1/18（一）07:30 |
+| L0259 | Long Life Health | info@longlifehealth.com.au | 1/14（四）07:35 | 1/18（一）07:35 |
+| L0260 | Ru Xin Chinese Medicine | info@ruxinchinesemedicine.com.au | 1/14（四）07:40 | 1/18（一）07:40 |
+| L0261 | 5 Elements Acupuncture & Chinese Medicine Clinic | 5elementsacup@gmail.com | 1/14（四）07:45 | 1/18（一）07:45 |
+| L0246 | Golden Bridge Clinic | info@goldenbridgeclinic.com.au | 1/14（四）07:50 | 1/18（一）07:50 |
+| L0250 | KC Health Clinic | info@kchealthclinic.com.au | 1/14（四）07:55 | 1/18（一）07:55 |
+| L0253 | Chinese Medicine Brisbane | brisbanechinesemedicine@gmail.com | 1/14（四）08:00 | 1/18（一）08:00 |
+| L0257 | Jiang Man Acupuncture and Chinese Herbal Clinic | jiang_m@hotmail.com | 1/14（四）08:05 | 1/18（一）08:05 |
+| L0262 | Doctor Hsu Chinese Medical Clinic | info@welcomedoctorhsu.com.au | 1/14（四）08:10 | 1/18（一）08:10 |
+| L0263 | Junyu's Acupuncture Massage Clinic | junyustcm@hotmail.com | 1/14（四）08:15 | 1/18（一）08:15 |
+| L0264 | Long Health Care | info@longhealthcare.com | 1/14（四）09:45 | 1/18（一）09:45 |
+| L0291 | Mingxia Acupuncture & Herbs | mxlu@mingxia-acupuncture.com | 1/15（五）22:50 | 1/19（二）22:50 |
+| L0280 | Palmbeach Acupuncture | dr.wei@palmbeach-acupuncture.com | 1/15（五）23:00 | 1/19（二）23:00 |
+| L0281 | The Woodlands Acupuncture & Herbal Clinic | woodlandsacu@gmail.com | 1/15（五）23:45 | 1/19（二）23:45 |
+| L0285 | Dr. Tai Acupuncture | edison@drtaiacu.com | 1/15（五）23:50 | 1/19（二）23:50 |
+| L0288 | Ginkgo Healing Chinese Medicine Center | ginkgohealingoffice@gmail.com | 1/15（五）23:55 | 1/19（二）23:55 |
+| L0282 | Spine & Joint Care TCM Clinic | drlihealing@gmail.com | 1/16（六）00:00 | 1/20（三）00:00 |
+| L0286 | China Acupuncture Clinic in Fort Worth | Acupuncturist.Lu@gmail.com | 1/16（六）00:05 | 1/20（三）00:05 |
+| L0283 | China Acupuncture Clinic | chinaacupunctureclinic@gmail.com | 1/16（六）00:10 | 1/20（三）00:10 |
+| L0287 | Healthy Primes China Acupuncture | riverstoneacu@gmail.com | 1/16（六）00:15 | 1/20（三）00:15 |
+| L0284 | Hwa Tow Acupuncture & Herbs | jefftsing@gmail.com | 1/16（六）00:20 | 1/20（三）00:20 |
+| L0290 | Nature's Balance Acupuncture | amy@amyzhangtcm.com | 1/16（六）01:45 | 1/20（三）01:45 |
+| L0292 | GUI Acupuncture and Wellness | info@guiacupuncturewellness.com | 1/16（六）01:50 | 1/20（三）01:50 |
+| L0303 | LOGOS TCM Clinic | info@logostcm.com.au | 1/20（三）06:50 | 1/25（一）06:50 |
+| L0304 | Amitabha Acupuncture & Chinese Medicine | Amitabhaacupuncture@gmail.com | 1/20（三）06:55 | 1/25（一）06:55 |
+| L0305 | Royal Natural Therapy & Sports Clinic | info@royalclinic.com.au | 1/20（三）07:00 | 1/25（一）07:00 |
+| L0306 | Chadstone Acupuncture Centre | xiongdingwei@yahoo.com.au | 1/20（三）07:05 | 1/25（一）07:05 |
+| L0307 | Pivotal Chinese Medicine | info@pivotalchinesemedicine.com.au | 1/20（三）07:10 | 1/25（一）07:10 |
+| L0308 | Joyful TCM Clinic | info@joyfultcm.com | 1/20（三）07:15 | 1/25（一）07:15 |
+| L0309 | Brandon Lau Acupuncture | brandonlau.acu@gmail.com | 1/20（三）07:20 | 1/25（一）07:20 |
+| L0310 | Oriental Natural Therapy Centre | myacuclinic@hotmail.com | 1/20（三）07:25 | 1/25（一）07:25 |
