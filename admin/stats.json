@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 12:30",
+ "generated": "2026-12-08 19:00",
  "auto": [
   "sent",
   "replied",
@@ -18,8 +18,8 @@
    "note": "還沒設定 GUMROAD_TOKEN"
   },
   "youtube": {
-   "ok": false,
-   "note": "讀取失敗：URLError"
+   "ok": true,
+   "note": "訂閱 None、累計觀看 612"
   }
  },
  "weeks": [
