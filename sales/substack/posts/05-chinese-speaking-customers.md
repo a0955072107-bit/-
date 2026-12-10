@@ -39,6 +39,6 @@ All of our templates ship with English, 繁體中文 and 简体中文 versions a
 
 👉 [Browse the templates](https://polyglotpages.gumroad.com)
 
-If you'd rather we build it for your shop, with your text, photos and domain: [trilingual website service](https://polyglotpages.gumroad.com/l/trilingual-website-service).
+If you'd rather we build it for your shop, with your text, photos and domain: [founding client program — US$299, pay after approval](https://polyglotpages.github.io/#founding).
 
 *Subscribe for practical notes on small business websites, twice a week.*

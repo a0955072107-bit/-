@@ -140,12 +140,12 @@ Questions or custom work? / 有問題或想客製： polyglotpages.studio@gmail.
 
 **Description**
 ```
-Love one of our templates but don't have time to set it up? We'll do it for you.
+Love one of our templates but don't have time to set it up? We'll do it for you. (This is template customization in one language setup; for a full English + Traditional + Simplified Chinese site, see our Trilingual Business Website service, founding price US$299.)
 
 How it works
 1. Buy the service and pick any of our templates.
 2. We email you a short form: business name, text, photos, colours, links.
-3. We build and publish your site, usually within 5 business days after we receive your content.
+3. We build and publish your site, ready for review within 7 days after we receive your content.
 4. You review it and request changes (1 round on Basic, 2 on Plus).
 
 What's included
@@ -167,7 +167,7 @@ Questions before buying? Email polyglotpages.studio@gmail.com
 流程
 1. 購買服務，並選擇任一款模板。
 2. 我們會寄一份簡短表單給你，請你填寫店名、文字、照片、品牌色、連結。
-3. 收到資料後，通常 5 個工作天內完成並上線。
+3. 收到資料後，7 天內可看成品確認。
 4. 你確認後可以提出修改（Basic 1 次、Plus 2 次）。
 
 包含：換上你的內容、照片、品牌色；電話、LINE、地圖、預約按鈕串接；表單串接到你的 Email；部署到免費主機。Plus 方案另外包含自訂網域設定，以及多做一個區塊或頁面。
@@ -1580,7 +1580,7 @@ What's included
 - Connected to your own domain (bought in your name); free hosting, you own all the files
 - Pro: design tailored to your brand, text written for you, photo editing, Google Business Profile, search basics
 
-Payment: 50% to start, 50% after you approve the finished site. If we can't deliver, the deposit is refunded in full.
+Payment: Founding clients (first 5) pay nothing until they approve the finished site. Standard: 50% to start, 50% after approval. If we can't deliver, the deposit is refunded in full.
 
 Not included: domain purchase fees, photography, legal review of medical or financial claims.
 

@@ -45,6 +45,6 @@ Every Polyglot Pages template comes with a step-by-step guide for all of this, i
 
 👉 [Browse the templates](https://polyglotpages.gumroad.com)
 
-Would rather skip the afternoon? We'll do it with your text, photos and domain: [custom website service](https://polyglotpages.gumroad.com/l/website-customization).
+Would rather skip the afternoon? We'll do it with your text, photos and domain: [founding client program — US$299, pay after approval](https://polyglotpages.github.io/#founding).
 
 *Subscribe for practical notes on small business websites, twice a week.*

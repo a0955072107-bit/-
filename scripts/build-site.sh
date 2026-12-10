@@ -55,6 +55,9 @@ try:
     import opencc
     cn = opencc.OpenCC('tw2sp').convert(zh).replace('lang="zh-Hant"', 'lang="zh-Hans"').replace('Noto+Sans+TC', 'Noto+Sans+SC').replace('"Noto Sans TC"', '"Noto Sans SC"')
     cn = cn.replace('href="en/"', 'href="../en/"')
+    cn = cn.replace('rel="canonical" href="https://polyglotpages.github.io/templates/"', 'rel="canonical" href="https://polyglotpages.github.io/templates/zh-CN/"')
+    cn = cn.replace('property="og:url" content="https://polyglotpages.github.io/templates/"', 'property="og:url" content="https://polyglotpages.github.io/templates/zh-CN/"')
+    cn = cn.replace('img/dental-zh-TW.webp', 'img/dental-zh-CN.webp')
     (S / 'zh-CN').mkdir(exist_ok=True); (S / 'zh-CN' / 'index.html').write_text(fix(cn, '../', 'zh-CN'), encoding='utf-8')
 except ImportError:
     print('（沒有安裝 opencc，略過簡體展示頁）')
@@ -85,5 +88,30 @@ if [ -d admin ]; then
   mkdir -p _site/admin && cp -R admin/. _site/admin/
   echo "✓ 後台 → _site/admin/"
 fi
-printf 'User-agent: *\nDisallow: /demo/\nDisallow: /demos/\nDisallow: /admin/\n' > _site/robots.txt
+# sitemap.xml：官網三語頁＋模板展示頁＋各款各語言預覽頁（不含 demo/admin/pins/covers 與語言入口轉址頁）
+python3 - <<'PY'
+import pathlib
+from xml.sax.saxutils import escape
+BASE = 'https://polyglotpages.github.io'
+S = pathlib.Path('_site')
+urls = ['/', '/zh-TW/', '/zh-CN/', '/templates/', '/templates/en/']
+if (S / 'templates/zh-CN/index.html').exists():
+    urls.append('/templates/zh-CN/')
+langs = ('en', 'zh-TW', 'zh-CN', 'ja', 'es')
+for f in sorted((S / 'templates').rglob('index.html')):
+    parts = f.relative_to(S / 'templates').parts
+    if len(parts) >= 3 and parts[-2] in langs:  # <slug>/<lang>/ 或 motion/<slug>/<lang>/（排除展示頁 en/、zh-CN/）
+        urls.append('/templates/' + '/'.join(parts[:-1]) + '/')
+def prio(u):
+    if u == '/': return '1.0'
+    if u in ('/zh-TW/', '/zh-CN/', '/templates/', '/templates/en/', '/templates/zh-CN/'): return '0.9'
+    return '0.7' if '/en/' in u else '0.6'
+body = '\n'.join(f'  <url><loc>{escape(BASE + u)}</loc><priority>{prio(u)}</priority></url>' for u in urls)
+(S / 'sitemap.xml').write_text(
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n',
+    encoding='utf-8')
+print('✓ sitemap.xml', len(urls), '個網址')
+PY
+printf 'User-agent: *\nDisallow: /demo/\nDisallow: /demos/\nDisallow: /admin/\nSitemap: https://polyglotpages.github.io/sitemap.xml\n' > _site/robots.txt
 echo "✓ _site/ 建置完成"
