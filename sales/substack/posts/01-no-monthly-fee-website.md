@@ -47,6 +47,6 @@ That's what we make: one-page templates for restaurants, salons, clinics, studio
 
 👉 [Browse the templates](https://polyglotpages.gumroad.com)
 
-Or if you want it done for you, we'll set it up with your text, photos and domain: [custom website service](https://polyglotpages.gumroad.com/l/website-customization).
+Or if you want it done for you, we'll set it up with your text, photos and domain: [founding client program — US$299, pay after approval](https://polyglotpages.github.io/#founding).
 
 *Subscribe for one practical note a week, and get a free template.*
