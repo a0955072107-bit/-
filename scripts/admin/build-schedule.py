@@ -571,29 +571,31 @@ now = dt.datetime.now(TPE)
 us_today = (now - dt.timedelta(hours=16)).date().isoformat()     # leads.csv 的日期是美國日期（用太平洋時間算）
 L = {'total': 0, 'sent': 0, 'scheduled': 0, 'replied': 0, 'won': 0, 'lost': 0, 'hold': 0, 'todo': 0,
      'channel': {'email': 0, 'form': 0, 'instagram': 0, 'linkedin': 0}}
-with open(SALES / 'outreach' / 'leads.csv', encoding='utf-8') as f:
+leads_csv = SALES / 'outreach' / 'leads.csv'  # 已移出公開 repo（隱私）；不存在時數量以 0 計
+if leads_csv.exists():
+  with open(leads_csv, encoding='utf-8') as f:
     for r in csv.DictReader(f):
-        s_ = (r.get('status') or '').strip()
-        L['total'] += 1
-        if s_ in CONTACTED:
-            # 已在 Gmail 排程、還沒到寄出日的，leads.csv 也先記成 sent：分開算
-            if s_ == 'sent' and (r.get('sent_date') or '') > us_today:
-                L['scheduled'] += 1
-                continue
-            L['sent'] += 1
-            ch = (r.get('channel') or '').strip()
-            if ch in L['channel']:
-                L['channel'][ch] += 1
-            if s_ in ('replied', 'later', 'won') or (r.get('reply_date') or '').strip():
-                L['replied'] += 1
-            if s_ == 'won':
-                L['won'] += 1
-            if s_ in ('lost', 'optout'):
-                L['lost'] += 1
-        elif s_ in ('hold', 'skip'):
-            L['hold'] += 1
-        else:                                   # new、demo：還沒聯絡
-            L['todo'] += 1
+          s_ = (r.get('status') or '').strip()
+          L['total'] += 1
+          if s_ in CONTACTED:
+              # 已在 Gmail 排程、還沒到寄出日的，leads.csv 也先記成 sent：分開算
+              if s_ == 'sent' and (r.get('sent_date') or '') > us_today:
+                  L['scheduled'] += 1
+                  continue
+              L['sent'] += 1
+              ch = (r.get('channel') or '').strip()
+              if ch in L['channel']:
+                  L['channel'][ch] += 1
+              if s_ in ('replied', 'later', 'won') or (r.get('reply_date') or '').strip():
+                  L['replied'] += 1
+              if s_ == 'won':
+                  L['won'] += 1
+              if s_ in ('lost', 'optout'):
+                  L['lost'] += 1
+          elif s_ in ('hold', 'skip'):
+              L['hold'] += 1
+          else:                                   # new、demo：還沒聯絡
+              L['todo'] += 1
 LI = {'invited': 0, 'accepted': 0}
 li_csv = SALES / 'outreach' / 'linkedin.csv'
 if li_csv.exists():
