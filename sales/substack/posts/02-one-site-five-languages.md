@@ -50,6 +50,6 @@ We write Traditional Chinese first and convert to Simplified with OpenCC, which 
 Open any demo and tap the language button in the top corner:
 [Restaurant template demo](https://a0955072107-bit.github.io/-/templates/restaurant/en/)
 
-All 35 templates work this way: [polyglotpages.gumroad.com](https://polyglotpages.gumroad.com)
+All 40 templates work this way: [polyglotpages.gumroad.com](https://polyglotpages.gumroad.com)
 
-If you run a shop that serves customers in English and Chinese, we also build these for you: [trilingual website service](https://polyglotpages.gumroad.com/l/trilingual-website-service).
+If you run a shop that serves customers in English and Chinese, we also build these for you: [founding client program — US$299, pay after approval](https://polyglotpages.github.io/#founding).

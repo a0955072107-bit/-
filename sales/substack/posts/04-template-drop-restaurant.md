@@ -31,4 +31,4 @@ The guide inside walks through each step, in English, 中文, 日本語 and Espa
 
 **$39, one website, yours forever.** [Get the restaurant template](https://polyglotpages.gumroad.com/l/restaurant-website-template)
 
-Don't want to touch any code? We'll set it up with your menu, photos and domain: [custom website service](https://polyglotpages.gumroad.com/l/website-customization).
+Don't want to touch any code? We'll set it up with your menu, photos and domain: [founding client program — US$299, pay after approval](https://polyglotpages.github.io/#founding).

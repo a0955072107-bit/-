@@ -47,6 +47,6 @@ Every Polyglot Pages template includes this guide in English, 中文, 日本語 
 
 👉 [Browse the templates](https://polyglotpages.gumroad.com)
 
-Prefer not to do it yourself? We'll set it up with your text, photos and domain: [custom website service](https://polyglotpages.gumroad.com/l/website-customization).
+Prefer not to do it yourself? We'll set it up with your text, photos and domain: [founding client program — US$299, pay after approval](https://polyglotpages.github.io/#founding).
 
 *Subscribe for practical notes on small business websites, twice a week.*
