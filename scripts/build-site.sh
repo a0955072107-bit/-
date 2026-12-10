@@ -94,7 +94,7 @@ import pathlib
 from xml.sax.saxutils import escape
 BASE = 'https://polyglotpages.github.io'
 S = pathlib.Path('_site')
-urls = ['/', '/zh-TW/', '/zh-CN/', '/templates/', '/templates/en/']
+urls = ['/', '/zh-TW/', '/zh-CN/', '/dental-website/', '/tcm-website/', '/restaurant-website/', '/templates/', '/templates/en/']
 if (S / 'templates/zh-CN/index.html').exists():
     urls.append('/templates/zh-CN/')
 langs = ('en', 'zh-TW', 'zh-CN', 'ja', 'es')
@@ -105,6 +105,7 @@ for f in sorted((S / 'templates').rglob('index.html')):
 def prio(u):
     if u == '/': return '1.0'
     if u in ('/zh-TW/', '/zh-CN/', '/templates/', '/templates/en/', '/templates/zh-CN/'): return '0.9'
+    if u in ('/dental-website/', '/tcm-website/', '/restaurant-website/'): return '0.8'
     return '0.7' if '/en/' in u else '0.6'
 body = '\n'.join(f'  <url><loc>{escape(BASE + u)}</loc><priority>{prio(u)}</priority></url>' for u in urls)
 (S / 'sitemap.xml').write_text(
