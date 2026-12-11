@@ -45,9 +45,9 @@
 - 價格與條件見上；創始前 5 家滿意後付款，7 天交付，無月費，檔案歸客戶
 
 ## 待 Claude 寫的文案（奶茶更新）
-- [ ] 小紅書第 3 篇（12/13 發）：待 Claude 寫，寫好交奶茶審核
-- [ ] Substack 第 2 篇（12/15 發）：待 Claude 寫
-- [ ] LinkedIn 第 2 篇（12/15 發，合作夥伴角度）：待 Claude 寫
+- [x] 小紅書第 3 篇（12/13 發）：Claude 已寫，奶茶審核通過，檔案小紅書第3篇-Claude版-2026-12-12.md，排程已改用此版
+- [x] Substack 第 2 篇（12/15 發）：Claude 已寫，奶茶審核通過，檔案 Substack第2篇-Claude版-2026-12-12.md；小提醒：第 3 問提到 WeChat，Yang 沒有 WeChat，之後文案只寫 WhatsApp
+- [x] LinkedIn 第 2 篇（12/15 發，合作夥伴角度）：Claude 已寫，奶茶審核通過，檔案 LinkedIn第2篇-Claude版-2026-12-12.md；發文時補一句轉介紹獎勵「Referral reward: US$50 or 3 months of free Website Care for each client you refer.」（獎勵早已定，不是未定）
 
 ## 變更紀錄
 - 2026-12-12：建立同步區；Gumroad 基準：付費 0 筆、營收 US$0、免費下載 16 筆
