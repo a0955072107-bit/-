@@ -21,8 +21,9 @@
 ## Gumroad 現況（2026-12-12 01:18 查核，後台為準）
 - 帳號：Polyglot Pages（polyglotpages.gumroad.com），51 個產品、50 個已發布
 - 付費銷售 0 筆，營收 US$0，免費下載 16 筆，撥款 US$0，撥款門檻 US$100（進度 0%）
-- 定價：Basic US$299、Pro US$499、Care US$49/月、單款模板 US$39、全套 US$299
+- 定價：Basic US$299、Pro US$499、Care US$49/月（創始客戶首月免費）、單款模板 US$39、全套 US$299
 - 訂金：三語 Pro 訂金 US$250、尾款 US$249；客製 Plus 訂金 US$225、尾款 US$224
+- 付款方式：創始前 5 家不收訂金，滿意後再付款；第 6 家起收訂金（Pro 訂金 US$250、尾款 US$249）
 
 ## 文案分工（Claude 只寫文案）
 - Claude 寫：小紅書長文、Substack 長文、開發信主旨與開頭變體
