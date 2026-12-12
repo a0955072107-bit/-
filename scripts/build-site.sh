@@ -70,6 +70,36 @@ if [ -d demos ]; then
   # 舊訊息裡有 /demos/ 的連結（11/23 寫錯），兩個路徑都放，避免連結失效
   mkdir -p _site/demos && cp -R demos/. _site/demos/
   echo "✓ 示範站 $(find demos -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' ') 個 → _site/demo/"
+  # 示範頁加上 GTM（與官網同一 container）：開發信預覽連結被打開時 GA4 看得到，
+  # 分辨「沒打開」和「打開但沒回」。只注入建置產物，不改 demos/ 原始檔；
+  # 已有 GTM 的頁面（新產生器產生的）跳過，不重複注入。
+  python3 - <<'PY'
+import pathlib
+GTM_HEAD = """<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NXKVXX2W');</script>
+<!-- End Google Tag Manager -->
+"""
+GTM_BODY = """<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NXKVXX2W"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+"""
+n = 0
+for base in ('_site/demo', '_site/demos'):
+    for f in pathlib.Path(base).rglob('*.html'):
+        h = f.read_text(encoding='utf-8')
+        if 'GTM-NXKVXX2W' in h:
+            continue
+        h = h.replace('<head>\n', '<head>\n' + GTM_HEAD, 1)
+        h = h.replace('<body>\n', '<body>\n' + GTM_BODY, 1)
+        f.write_text(h, encoding='utf-8')
+        n += 1
+print('✓ 示範頁 GTM 注入', n, '頁')
+PY
 fi
 # Pinterest 批次上傳用的圖片：sales/pins/*.jpg → _site/pins/（Pinterest 依網址抓圖）
 if [ -d sales/pins ]; then
