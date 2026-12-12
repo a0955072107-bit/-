@@ -21,6 +21,33 @@ DEMOS = ROOT / 'demos'
 CONTACT = 'polyglotpages.studio@gmail.com'
 LANGS = ('en', 'zh-TW', 'zh-CN')
 
+# Google Tag Manager (same container as the official site, site/index.html).
+# Demo pages carry it so outreach preview opens are visible in GA4:
+# opened-but-no-reply vs never-opened. Injected here, not in base templates,
+# so sellable templates stay tracking-free.
+GTM_HEAD = """<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NXKVXX2W');</script>
+<!-- End Google Tag Manager -->
+"""
+GTM_BODY = """<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NXKVXX2W"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+"""
+
+
+def add_gtm(page):
+    if 'GTM-NXKVXX2W' in page:
+        return page
+    page = page.replace('<head>\n', '<head>\n' + GTM_HEAD, 1)
+    page = page.replace('<body>\n', '<body>\n' + GTM_BODY, 1)
+    return page
+
+
 try:
     import opencc
     TW2SP = opencc.OpenCC('tw2sp')   # same converter the base zh-CN pages were made with
@@ -483,7 +510,7 @@ def build(row, rows, notes_zh_arg=None, out_root=DEMOS):
     if shop in taken:
         shop = f'{shop}-{row["id"]}'
     out = out_root / shop
-    pages = {lang: fill((BASE / slug / lang / 'index.html').read_text(encoding='utf-8'), lang, slug, variant, lead) for lang in LANGS}
+    pages = {lang: add_gtm(fill((BASE / slug / lang / 'index.html').read_text(encoding='utf-8'), lang, slug, variant, lead)) for lang in LANGS}
     for lang, page in pages.items():   # write only after all three languages built without errors
         d = out / lang
         d.mkdir(parents=True, exist_ok=True)
@@ -494,7 +521,7 @@ def build(row, rows, notes_zh_arg=None, out_root=DEMOS):
     stamp = f'<!-- polyglot-demo lead={row["id"]} created={datetime.date.today().isoformat()} -->'
     t = idx.read_text(encoding='utf-8').replace('<meta name="viewport" content="width=device-width, initial-scale=1">',
                                                  '<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex,nofollow">\n' + stamp, 1)
-    idx.write_text(t, encoding='utf-8')
+    idx.write_text(add_gtm(t), encoding='utf-8')
     warn = []
     if lead['week'] is None:
         warn.append(f'營業時間看不懂（{row.get("hours", "")!r}），先放「請來電」的通用文字')
