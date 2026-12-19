@@ -70,7 +70,7 @@ if [ -d demos ]; then
   # 舊訊息裡有 /demos/ 的連結（11/23 寫錯），兩個路徑都放，避免連結失效
   mkdir -p _site/demos && cp -R demos/. _site/demos/
   echo "✓ 示範站 $(find demos -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' ') 個 → _site/demo/"
-  # 示範頁加上 GTM（與官網同一 container）：開發信預覽連結被打開時 GA4 看得到，
+  # 示範頁＋模板展示頁加上 GTM（與官網同一 container）：開發信預覽連結被打開時 GA4 看得到，
   # 分辨「沒打開」和「打開但沒回」。只注入建置產物，不改 demos/ 原始檔；
   # 已有 GTM 的頁面（新產生器產生的）跳過，不重複注入。
   python3 - <<'PY'
@@ -89,16 +89,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 """
 n = 0
-for base in ('_site/demo', '_site/demos'):
-    for f in pathlib.Path(base).rglob('*.html'):
-        h = f.read_text(encoding='utf-8')
-        if 'GTM-NXKVXX2W' in h:
-            continue
-        h = h.replace('<head>\n', '<head>\n' + GTM_HEAD, 1)
-        h = h.replace('<body>\n', '<body>\n' + GTM_BODY, 1)
-        f.write_text(h, encoding='utf-8')
-        n += 1
-print('✓ 示範頁 GTM 注入', n, '頁')
+files = [f for base in ('_site/demo', '_site/demos') for f in pathlib.Path(base).rglob('*.html')]
+# 模板展示頁三語版同樣注入（zh-CN 為建置產生頁，存在才處理）；只注入建置產物，不改 templates/ 原始檔
+files += [pathlib.Path(p) for p in ('_site/templates/index.html', '_site/templates/en/index.html', '_site/templates/zh-CN/index.html')]
+for f in files:
+    if not f.exists():
+        continue
+    h = f.read_text(encoding='utf-8')
+    if 'GTM-NXKVXX2W' in h:
+        continue
+    h = h.replace('<head>\n', '<head>\n' + GTM_HEAD, 1)
+    h = h.replace('<body>\n', '<body>\n' + GTM_BODY, 1)
+    f.write_text(h, encoding='utf-8')
+    n += 1
+print('✓ 示範頁＋模板展示頁 GTM 注入', n, '頁')
 PY
 fi
 # Pinterest 批次上傳用的圖片：sales/pins/*.jpg → _site/pins/（Pinterest 依網址抓圖）
